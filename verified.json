@@ -6,5 +6,6 @@
   "block-titlebar": "blockmd-plugins/block-titlebar",
   "block-tarot": "blockmd-plugins/block-tarot",
   "block-copy-path": "blockmd-plugins/block-copy-path",
-  "block-file-icons": "blockmd-plugins/block-file-icons"
+  "block-file-icons": "blockmd-plugins/block-file-icons",
+  "block-warm-paper": "blockmd-plugins/block-warm-paper"
 }
