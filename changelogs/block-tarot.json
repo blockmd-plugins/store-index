@@ -3,9 +3,30 @@
   "schema_version": 1,
   "id": "block-tarot",
   "repo": "blockmd-plugins/block-tarot",
-  "updated_at": "2026-12-01T15:40:20Z",
-  "latest_version": "1.0.30",
+  "updated_at": "2026-12-01T17:27:32Z",
+  "latest_version": "1.0.33",
   "releases": [
+    {
+      "version": "1.0.33",
+      "tag": "v1.0.33",
+      "published_at": "2026-12-01T17:27:07Z",
+      "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.33",
+      "zh": {
+        "fixes": [
+          "顶栏现在会避开窗口控制按钮。",
+          "塔罗舞台的间距现在会正确应用内边距设置。",
+          "牌面现在能完整显示在桌面区域内，过大的控件也已缩小。"
+        ]
+      },
+      "en": {
+        "fixes": [
+          "The top bar now stays clear of the window controls.",
+          "Tarot stage spacing now uses the correct inset settings.",
+          "Cards now fit within the table, and oversized controls are smaller."
+        ]
+      },
+      "body": "## English\n\n### Fixes\n\n- The top bar now stays clear of the window controls.\n- Tarot stage spacing now uses the correct inset settings.\n- Cards now fit within the table, and oversized controls are smaller.\n\n---\n\n## 中文\n\n### 修复\n\n- 顶栏现在会避开窗口控制按钮。\n- 塔罗舞台的间距现在会正确应用内边距设置。\n- 牌面现在能完整显示在桌面区域内，过大的控件也已缩小。"
+    },
     {
       "version": "1.0.30",
       "tag": "v1.0.30",

@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-01T15:40:20Z",
+  "updated_at": "2026-12-01T17:27:32Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-titlebar/releases/download/v1.1.43/block-titlebar-v1.1.43.tar.gz",
       "sha256": "dd0f24958985dd04d854f8857813fb76c3e2799d0134b470d06d8587d2c95382",
-      "downloads": 182,
+      "downloads": 184,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T16:37:42Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 181,
+      "downloads": 183,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -395,19 +395,19 @@
         "zh": "塔罗模式",
         "en": "Tarot Mode"
       },
-      "version": "1.0.30",
+      "version": "1.0.33",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-tarot",
       "summary": {
         "zh": "复古暗金塔罗主题与灵感抽卡工具，为写作换装并附带每日一牌与三张牌阵",
         "en": "Retro dark-gold Tarot theme with daily card prompts and a 3-card spread for writing inspiration"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.30/block-tarot-v1.0.30.tar.gz",
-      "sha256": "1405b4da2726e79a1fecbd031a0d29ddd68ce26c7776d6e8953892e5c568c1d6",
-      "downloads": 144,
+      "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.33/block-tarot-v1.0.33.tar.gz",
+      "sha256": "7a465f6f5b0c10b992dd182268d1a03fdc8f7ed4631cbfbc1976b91127742d5b",
+      "downloads": 147,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-11-27T18:56:07Z",
+      "updated_at": "2026-12-01T17:27:07Z",
       "permissions": [
         "storage",
         "ui:titlebar",
@@ -478,6 +478,26 @@
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-tarot.json",
       "changelog": [
         {
+          "version": "1.0.33",
+          "tag": "v1.0.33",
+          "published_at": "2026-12-01T17:27:07Z",
+          "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.33",
+          "zh": {
+            "fixes": [
+              "顶栏现在会避开窗口控制按钮。",
+              "塔罗舞台的间距现在会正确应用内边距设置。",
+              "牌面现在能完整显示在桌面区域内，过大的控件也已缩小。"
+            ]
+          },
+          "en": {
+            "fixes": [
+              "The top bar now stays clear of the window controls.",
+              "Tarot stage spacing now uses the correct inset settings.",
+              "Cards now fit within the table, and oversized controls are smaller."
+            ]
+          }
+        },
+        {
           "version": "1.0.30",
           "tag": "v1.0.30",
           "published_at": "2026-11-27T18:56:07Z",
@@ -542,22 +562,6 @@
               "The plugin now handles unexpected errors during startup and interface rendering more reliably, preventing launch crashes and display failures."
             ]
           }
-        },
-        {
-          "version": "1.0.23",
-          "tag": "v1.0.23",
-          "published_at": "2026-11-24T06:02:02Z",
-          "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.23",
-          "zh": {
-            "fixes": [
-              "塔罗模式现已重新启用旧版存储与界面权限，恢复了在较旧版本主程序中的正常运行与数据保存支持。"
-            ]
-          },
-          "en": {
-            "fixes": [
-              "Tarot Mode now reinstates legacy storage and interface permissions, restoring normal operation and data saving on older versions of the host application."
-            ]
-          }
         }
       ]
     },
@@ -577,7 +581,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.13/block-file-icons-v1.0.13.tar.gz",
       "sha256": "26bf4f6108f5846593801dd222b6bd658d05dc4b8dc009a1ad5001a2710ea0c1",
-      "downloads": 61,
+      "downloads": 63,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T05:05:49Z",
@@ -699,7 +703,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.0/block-warm-paper-v1.0.0.tar.gz",
       "sha256": "14dcf67cd502cb218802bf14de65fee1c9f445441f3d2d1d2d167ef46c2f0031",
-      "downloads": 0,
+      "downloads": 4,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-01T15:35:11Z",
@@ -769,7 +773,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 10,
+      "downloads": 12,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -1209,7 +1213,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
       "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
-      "downloads": 142,
+      "downloads": 144,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:06:36Z",
@@ -1410,7 +1414,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 101,
+      "downloads": 103,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",
