@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-01T15:36:01Z",
+  "updated_at": "2026-12-01T15:40:20Z",
   "apps": [
     {
       "app": "blockmd",
@@ -685,6 +685,76 @@
     },
     {
       "app": "blockmd",
+      "id": "block-warm-paper",
+      "name": {
+        "zh": "温暖纸质",
+        "en": "Warm Paper"
+      },
+      "version": "1.0.0",
+      "author": "Block Community",
+      "repo": "blockmd-plugins/block-warm-paper",
+      "summary": {
+        "zh": "将写作界面换上柔和的暖纸底色与暖陶土点缀，提供经典暖纸与柔光书纸两款纸面色调，久写更护眼",
+        "en": "Wrap your editor in warm paper tones with terracotta accents, featuring Classic Paper and Soft Book Paper presets for comfortable reading"
+      },
+      "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.0/block-warm-paper-v1.0.0.tar.gz",
+      "sha256": "14dcf67cd502cb218802bf14de65fee1c9f445441f3d2d1d2d167ef46c2f0031",
+      "downloads": 0,
+      "stars": 0,
+      "verified": true,
+      "updated_at": "2026-12-01T15:35:11Z",
+      "permissions": [
+        "ui:appearance"
+      ],
+      "surfaces": [
+        "settings_page"
+      ],
+      "icon": {
+        "view_box": "0 0 24 24",
+        "fill_paths": [
+          "M5 4.5A1.5 1.5 0 0 1 6.5 3h8.25L19 7.25V19.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-15Z"
+        ],
+        "stroke_paths": [
+          "M5 4.5A1.5 1.5 0 0 1 6.5 3h8.25L19 7.25V19.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-15Z",
+          "M14.5 3v4.5H19",
+          "M8.5 11.5h7",
+          "M8.5 15h5"
+        ],
+        "accent_paths": [
+          "M14.5 3L19 7.5h-4.5V3Z"
+        ]
+      },
+      "category": "appearance",
+      "permission_reasons": {
+        "ui:appearance": {
+          "zh": "为应用界面应用温暖纸质配色主题，并在经典暖纸与柔光书纸间实时切换",
+          "en": "Apply the Warm Paper color theme to the app interface and switch between Classic Paper and Soft Book Paper"
+        }
+      },
+      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-warm-paper.json",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "tag": "v1.0.0",
+          "published_at": "2026-12-01T15:35:11Z",
+          "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.0",
+          "zh": {
+            "new": [
+              "新增「温暖纸质」主题插件，提供「经典暖纸」与「柔光书纸」两套暖纸陶土色板，完整适配浅色与深色模式下的全界面元素。",
+              "提供简洁的设置页用于即时切换纸面色调或一键恢复默认，开启插件自动生效，关闭后自动还原。"
+            ]
+          },
+          "en": {
+            "new": [
+              "Added the Warm Paper theme plugin with two warm paper-and-terracotta presets: Classic Paper and Soft Book Paper, supporting both light and dark modes across the entire interface.",
+              "Added a minimal Settings page to switch between paper tones or reset to defaults, applying immediately upon activation and restoring cleanly when disabled."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "app": "blockmd",
       "id": "block-tag-manager",
       "name": {
         "zh": "标签管理",
@@ -747,76 +817,6 @@
               "在右侧标签面板浏览笔记本全部多级标签分组，点击标签或分组下的「全部笔记」即可筛选并打开对应笔记。",
               "支持查看当前笔记 YAML 属性，添加、重命名或移除标签，输入时实时联想已有标签。",
               "基于 Block 内置 JS 沙盒运行，无需额外安装 Python；只局部修改 `tags` 字段，保留其余 YAML 属性、注释与正文。"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "app": "blockmd",
-      "id": "block-warm-paper",
-      "name": {
-        "zh": "温暖纸质",
-        "en": "Warm Paper"
-      },
-      "version": "1.0.0",
-      "author": "Block Community",
-      "repo": "blockmd-plugins/block-warm-paper",
-      "summary": {
-        "zh": "将写作界面换上柔和的暖纸底色与暖陶土点缀，提供经典暖纸与柔光书纸两款纸面色调，久写更护眼",
-        "en": "Wrap your editor in warm paper tones with terracotta accents, featuring Classic Paper and Soft Book Paper presets for comfortable reading"
-      },
-      "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.0/block-warm-paper-v1.0.0.tar.gz",
-      "sha256": "14dcf67cd502cb218802bf14de65fee1c9f445441f3d2d1d2d167ef46c2f0031",
-      "downloads": 0,
-      "stars": 0,
-      "verified": false,
-      "updated_at": "2026-12-01T15:35:11Z",
-      "permissions": [
-        "ui:appearance"
-      ],
-      "surfaces": [
-        "settings_page"
-      ],
-      "icon": {
-        "view_box": "0 0 24 24",
-        "fill_paths": [
-          "M5 4.5A1.5 1.5 0 0 1 6.5 3h8.25L19 7.25V19.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-15Z"
-        ],
-        "stroke_paths": [
-          "M5 4.5A1.5 1.5 0 0 1 6.5 3h8.25L19 7.25V19.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-15Z",
-          "M14.5 3v4.5H19",
-          "M8.5 11.5h7",
-          "M8.5 15h5"
-        ],
-        "accent_paths": [
-          "M14.5 3L19 7.5h-4.5V3Z"
-        ]
-      },
-      "category": "appearance",
-      "permission_reasons": {
-        "ui:appearance": {
-          "zh": "为应用界面应用温暖纸质配色主题，并在经典暖纸与柔光书纸间实时切换",
-          "en": "Apply the Warm Paper color theme to the app interface and switch between Classic Paper and Soft Book Paper"
-        }
-      },
-      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-warm-paper.json",
-      "changelog": [
-        {
-          "version": "1.0.0",
-          "tag": "v1.0.0",
-          "published_at": "2026-12-01T15:35:11Z",
-          "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.0",
-          "zh": {
-            "new": [
-              "新增「温暖纸质」主题插件，提供「经典暖纸」与「柔光书纸」两套暖纸陶土色板，完整适配浅色与深色模式下的全界面元素。",
-              "提供简洁的设置页用于即时切换纸面色调或一键恢复默认，开启插件自动生效，关闭后自动还原。"
-            ]
-          },
-          "en": {
-            "new": [
-              "Added the Warm Paper theme plugin with two warm paper-and-terracotta presets: Classic Paper and Soft Book Paper, supporting both light and dark modes across the entire interface.",
-              "Added a minimal Settings page to switch between paper tones or reset to defaults, applying immediately upon activation and restoring cleanly when disabled."
             ]
           }
         }
