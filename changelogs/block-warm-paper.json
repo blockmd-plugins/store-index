@@ -1,0 +1,29 @@
+{
+  "app": "blockmd",
+  "schema_version": 1,
+  "id": "block-warm-paper",
+  "repo": "blockmd-plugins/block-warm-paper",
+  "updated_at": "2026-12-01T15:36:01Z",
+  "latest_version": "1.0.0",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "published_at": "2026-12-01T15:35:11Z",
+      "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.0",
+      "zh": {
+        "new": [
+          "新增「温暖纸质」主题插件，提供「经典暖纸」与「柔光书纸」两套暖纸陶土色板，完整适配浅色与深色模式下的全界面元素。",
+          "提供简洁的设置页用于即时切换纸面色调或一键恢复默认，开启插件自动生效，关闭后自动还原。"
+        ]
+      },
+      "en": {
+        "new": [
+          "Added the Warm Paper theme plugin with two warm paper-and-terracotta presets: Classic Paper and Soft Book Paper, supporting both light and dark modes across the entire interface.",
+          "Added a minimal Settings page to switch between paper tones or reset to defaults, applying immediately upon activation and restoring cleanly when disabled."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- Added the Warm Paper theme plugin with two warm paper-and-terracotta presets: Classic Paper and Soft Book Paper, supporting both light and dark modes across the entire interface.\n- Added a minimal Settings page to switch between paper tones or reset to defaults, applying immediately upon activation and restoring cleanly when disabled.\n\n---\n\n## 中文\n\n### 新功能\n\n- 新增「温暖纸质」主题插件，提供「经典暖纸」与「柔光书纸」两套暖纸陶土色板，完整适配浅色与深色模式下的全界面元素。\n- 提供简洁的设置页用于即时切换纸面色调或一键恢复默认，开启插件自动生效，关闭后自动还原。"
+    }
+  ]
+}
