@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-tarot",
   "repo": "blockmd-plugins/block-tarot",
-  "updated_at": "2026-12-01T17:27:32Z",
-  "latest_version": "1.0.33",
+  "updated_at": "2026-12-01T17:30:25Z",
+  "latest_version": "1.0.34",
   "releases": [
+    {
+      "version": "1.0.34",
+      "tag": "v1.0.34",
+      "published_at": "2026-12-01T17:29:47Z",
+      "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.34",
+      "zh": {
+        "improvements": [
+          "塔罗模式的按钮采用了更简洁的视觉样式，让界面看起来更加清爽。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Tarot Mode buttons now use a simpler visual style for a cleaner interface."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Tarot Mode buttons now use a simpler visual style for a cleaner interface.\n\n---\n\n## 中文\n\n### 改进\n\n- 塔罗模式的按钮采用了更简洁的视觉样式，让界面看起来更加清爽。"
+    },
     {
       "version": "1.0.33",
       "tag": "v1.0.33",
