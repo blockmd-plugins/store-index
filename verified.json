@@ -3,9 +3,8 @@
   "block-poop-everywhere": "blockmd-plugins/block-poop-everywhere",
   "block-image-host": "blockmd-plugins/block-image-host",
   "block-canvas-dots": "blockmd-plugins/block-canvas-dots",
-  "block-titlebar": "blockmd-plugins/block-titlebar",
   "block-tarot": "blockmd-plugins/block-tarot",
   "block-copy-path": "blockmd-plugins/block-copy-path",
-  "block-file-icons": "blockmd-plugins/block-file-icons",
-  "block-warm-paper": "blockmd-plugins/block-warm-paper"
+  "block-warm-paper": "blockmd-plugins/block-warm-paper",
+  "block-solid-shell": "blockmd-plugins/block-solid-shell"
 }
