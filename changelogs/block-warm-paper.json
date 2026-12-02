@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-warm-paper",
   "repo": "blockmd-plugins/block-warm-paper",
-  "updated_at": "2026-12-01T19:17:42Z",
-  "latest_version": "1.0.0",
+  "updated_at": "2026-12-02T06:32:26Z",
+  "latest_version": "1.0.3",
   "releases": [
+    {
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "published_at": "2026-12-02T06:31:58Z",
+      "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.3",
+      "zh": {
+        "fixes": [
+          "深色模式现在沿用 Block 原有的深色背景，同时保留陶土强调色。"
+        ]
+      },
+      "en": {
+        "fixes": [
+          "Dark mode now keeps Block’s original dark background while retaining the terracotta accent color."
+        ]
+      },
+      "body": "## English\n\n### Fixes\n\n- Dark mode now keeps Block’s original dark background while retaining the terracotta accent color.\n\n---\n\n## 中文\n\n### 修复\n\n- 深色模式现在沿用 Block 原有的深色背景，同时保留陶土强调色。"
+    },
     {
       "version": "1.0.0",
       "tag": "v1.0.0",

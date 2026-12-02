@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-01T19:17:42Z",
+  "updated_at": "2026-12-02T06:32:26Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-titlebar/releases/download/v1.1.43/block-titlebar-v1.1.43.tar.gz",
       "sha256": "dd0f24958985dd04d854f8857813fb76c3e2799d0134b470d06d8587d2c95382",
-      "downloads": 187,
+      "downloads": 189,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T16:37:42Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 186,
+      "downloads": 187,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -404,7 +404,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.34/block-tarot-v1.0.34.tar.gz",
       "sha256": "0897c1e89d2ce5120c1a40a1d0dd6b91263de61ce0388b7a78a6697ff130d2c0",
-      "downloads": 154,
+      "downloads": 155,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-01T17:29:47Z",
@@ -581,7 +581,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.13/block-file-icons-v1.0.13.tar.gz",
       "sha256": "26bf4f6108f5846593801dd222b6bd658d05dc4b8dc009a1ad5001a2710ea0c1",
-      "downloads": 66,
+      "downloads": 67,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T05:05:49Z",
@@ -694,19 +694,19 @@
         "zh": "温暖纸质",
         "en": "Warm Paper"
       },
-      "version": "1.0.0",
+      "version": "1.0.3",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-warm-paper",
       "summary": {
         "zh": "将写作界面换上柔和的暖纸底色与暖陶土点缀，提供经典暖纸与柔光书纸两款纸面色调，久写更护眼",
         "en": "Wrap your editor in warm paper tones with terracotta accents, featuring Classic Paper and Soft Book Paper presets for comfortable reading"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.0/block-warm-paper-v1.0.0.tar.gz",
-      "sha256": "14dcf67cd502cb218802bf14de65fee1c9f445441f3d2d1d2d167ef46c2f0031",
-      "downloads": 7,
+      "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.3/block-warm-paper-v1.0.3.tar.gz",
+      "sha256": "db119c606e66ce9283fbb7b34dec810919f60f7439bb6b081c34195fdb4df35d",
+      "downloads": 8,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-01T15:35:11Z",
+      "updated_at": "2026-12-02T06:31:58Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -737,6 +737,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-warm-paper.json",
       "changelog": [
+        {
+          "version": "1.0.3",
+          "tag": "v1.0.3",
+          "published_at": "2026-12-02T06:31:58Z",
+          "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.3",
+          "zh": {
+            "fixes": [
+              "深色模式现在沿用 Block 原有的深色背景，同时保留陶土强调色。"
+            ]
+          },
+          "en": {
+            "fixes": [
+              "Dark mode now keeps Block’s original dark background while retaining the terracotta accent color."
+            ]
+          }
+        },
         {
           "version": "1.0.0",
           "tag": "v1.0.0",
@@ -773,7 +789,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 16,
+      "downloads": 17,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -1213,7 +1229,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
       "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
-      "downloads": 147,
+      "downloads": 148,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:06:36Z",
@@ -1414,7 +1430,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 106,
+      "downloads": 108,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",
