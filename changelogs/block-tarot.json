@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-tarot",
   "repo": "blockmd-plugins/block-tarot",
-  "updated_at": "2026-12-02T10:41:50Z",
-  "latest_version": "1.0.40",
+  "updated_at": "2026-12-02T12:45:37Z",
+  "latest_version": "1.0.42",
   "releases": [
+    {
+      "version": "1.0.42",
+      "tag": "v1.0.42",
+      "published_at": "2026-12-02T12:45:13Z",
+      "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.42",
+      "zh": {
+        "fixes": [
+          "打开塔罗界面时不再弹出多余的提示消息。"
+        ]
+      },
+      "en": {
+        "fixes": [
+          "Opening the Tarot view no longer triggers an unnecessary pop-up notification."
+        ]
+      },
+      "body": "## English\n\n### Fixes\n\n- Opening the Tarot view no longer triggers an unnecessary pop-up notification.\n\n---\n\n## 中文\n\n### 修复\n\n- 打开塔罗界面时不再弹出多余的提示消息。"
+    },
     {
       "version": "1.0.40",
       "tag": "v1.0.40",
