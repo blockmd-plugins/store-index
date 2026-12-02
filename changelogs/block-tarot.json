@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-tarot",
   "repo": "blockmd-plugins/block-tarot",
-  "updated_at": "2026-12-02T10:32:21Z",
-  "latest_version": "1.0.38",
+  "updated_at": "2026-12-02T10:40:52Z",
+  "latest_version": "1.0.40",
   "releases": [
+    {
+      "version": "1.0.40",
+      "tag": "v1.0.40",
+      "published_at": "2026-12-02T10:40:28Z",
+      "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.40",
+      "zh": {
+        "improvements": [
+          "重新设计了塔罗模式的顶部栏，采用自适应胶囊式控件并收紧了垂直间距，使界面布局更加紧凑。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "The Tarot Mode top bar has been redesigned with adaptive capsule controls and tighter vertical spacing for a more compact layout."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- The Tarot Mode top bar has been redesigned with adaptive capsule controls and tighter vertical spacing for a more compact layout.\n\n---\n\n## 中文\n\n### 改进\n\n- 重新设计了塔罗模式的顶部栏，采用自适应胶囊式控件并收紧了垂直间距，使界面布局更加紧凑。"
+    },
     {
       "version": "1.0.38",
       "tag": "v1.0.38",

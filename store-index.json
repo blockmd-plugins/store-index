@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-02T10:32:21Z",
+  "updated_at": "2026-12-02T10:40:52Z",
   "apps": [
     {
       "app": "blockmd",
@@ -395,19 +395,19 @@
         "zh": "塔罗模式",
         "en": "Tarot Mode"
       },
-      "version": "1.0.38",
+      "version": "1.0.40",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-tarot",
       "summary": {
         "zh": "复古暗金塔罗主题与灵感抽卡工具，为写作换装并附带每日一牌与三张牌阵",
         "en": "Retro dark-gold Tarot theme with daily card prompts and a 3-card spread for writing inspiration"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.38/block-tarot-v1.0.38.tar.gz",
-      "sha256": "cf333ff0e7089aea360d785b8503b7e6421f194f3945813c654b4497a1410747",
+      "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.40/block-tarot-v1.0.40.tar.gz",
+      "sha256": "83ccaf26744ce830414dc8f7efcee1dd7cdd23f30bca8bfa4e28024e1c5854a0",
       "downloads": 157,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-02T10:31:34Z",
+      "updated_at": "2026-12-02T10:40:28Z",
       "permissions": [
         "ui:appearance",
         "events:workspace",
@@ -457,6 +457,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-tarot.json",
       "changelog": [
+        {
+          "version": "1.0.40",
+          "tag": "v1.0.40",
+          "published_at": "2026-12-02T10:40:28Z",
+          "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.40",
+          "zh": {
+            "improvements": [
+              "重新设计了塔罗模式的顶部栏，采用自适应胶囊式控件并收紧了垂直间距，使界面布局更加紧凑。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "The Tarot Mode top bar has been redesigned with adaptive capsule controls and tighter vertical spacing for a more compact layout."
+            ]
+          }
+        },
         {
           "version": "1.0.38",
           "tag": "v1.0.38",
@@ -524,24 +540,6 @@
           "en": {
             "improvements": [
               "Code blocks now use softer parchment colors, and tooltips better match the Tarot theme."
-            ]
-          }
-        },
-        {
-          "version": "1.0.29",
-          "tag": "v1.0.29",
-          "published_at": "2026-11-27T18:21:55Z",
-          "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.29",
-          "zh": {
-            "new": [
-              "商店页面现已展示专属图标和主题插画，突出塔罗模式的特色。",
-              "点击月亮按钮进入塔罗模式时，现会直接打开牌桌。"
-            ]
-          },
-          "en": {
-            "new": [
-              "The store listing now features a dedicated icon and artwork that showcase Tarot Mode.",
-              "Entering Tarot Mode from the moon button now opens the card table directly."
             ]
           }
         }
@@ -839,11 +837,11 @@
         "en": "Disable the Liquid Glass shell and restore the classic solid Ocean Paper interface with Classic Solid and High-Contrast presets"
       },
       "download_url": "https://codeload.github.com/blockmd-plugins/block-solid-shell/tar.gz/main",
-      "sha256": "2a6aedee36e8eed398586f1ec9c52fd21250a4c2c314a508df791e50f235670f",
+      "sha256": "305664b18e379f9de670b3fe1f9eaa2877fb25aa6ea906d594395dd4fd6ae419",
       "downloads": 0,
       "stars": 0,
       "verified": false,
-      "updated_at": "2026-12-02T06:45:27Z",
+      "updated_at": "2026-12-02T10:40:28Z",
       "permissions": [
         "ui:appearance"
       ],
