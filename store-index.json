@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-02T06:32:26Z",
+  "updated_at": "2026-12-02T10:32:21Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-titlebar/releases/download/v1.1.43/block-titlebar-v1.1.43.tar.gz",
       "sha256": "dd0f24958985dd04d854f8857813fb76c3e2799d0134b470d06d8587d2c95382",
-      "downloads": 189,
+      "downloads": 191,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T16:37:42Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 187,
+      "downloads": 189,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -395,24 +395,20 @@
         "zh": "塔罗模式",
         "en": "Tarot Mode"
       },
-      "version": "1.0.34",
+      "version": "1.0.38",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-tarot",
       "summary": {
         "zh": "复古暗金塔罗主题与灵感抽卡工具，为写作换装并附带每日一牌与三张牌阵",
         "en": "Retro dark-gold Tarot theme with daily card prompts and a 3-card spread for writing inspiration"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.34/block-tarot-v1.0.34.tar.gz",
-      "sha256": "0897c1e89d2ce5120c1a40a1d0dd6b91263de61ce0388b7a78a6697ff130d2c0",
-      "downloads": 155,
+      "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.38/block-tarot-v1.0.38.tar.gz",
+      "sha256": "cf333ff0e7089aea360d785b8503b7e6421f194f3945813c654b4497a1410747",
+      "downloads": 157,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-01T17:29:47Z",
+      "updated_at": "2026-12-02T10:31:34Z",
       "permissions": [
-        "storage",
-        "ui:titlebar",
-        "ui:commands",
-        "ui:notify",
         "ui:appearance",
         "events:workspace",
         "events:note_saved",
@@ -438,29 +434,13 @@
       },
       "category": "appearance",
       "permission_reasons": {
-        "storage": {
-          "zh": "记住你是否开启了塔罗模式，下次打开软件时自动恢复",
-          "en": "Remember whether Tarot Mode is on so it restores next time you open Block"
-        },
-        "ui:titlebar": {
-          "zh": "在顶栏放一颗月亮按钮，点一下就能切换塔罗模式",
-          "en": "Add a moon button to the top bar to switch Tarot Mode on or off"
-        },
-        "ui:commands": {
-          "zh": "在命令面板加入快捷入口，直接打开牌桌、每日一牌或牌册",
-          "en": "Add Command Palette shortcuts to toggle Tarot Mode or open the card views"
-        },
-        "ui:notify": {
-          "zh": "开启、关闭塔罗模式或切换画面时给出简短提示",
-          "en": "Show a brief notice when switching Tarot Mode or opening a card view"
-        },
         "ui:appearance": {
           "zh": "为编辑区、侧栏、AI 区域和速记小窗换上复古暗金塔罗主题皮肤",
           "en": "Apply the Midnight Copperplate theme skin to the editor, sidebar, AI area, and Quick Note"
         },
         "events:workspace": {
-          "zh": "切换中英文或主题颜色时，让塔罗按钮和界面同步更新",
-          "en": "Keep the Tarot button and views in sync when you switch language or theme"
+          "zh": "打开笔记或切换语言时同步更新牌桌，跟随午夜铜版皮肤状态",
+          "en": "Keep the table in sync when you open a note or change language, and track the Midnight Copperplate skin"
         },
         "events:note_saved": {
           "zh": "保存笔记时自动收录对应的大阿卡纳牌面并刷新牌册收集进度",
@@ -471,12 +451,30 @@
           "en": "Read note titles and excerpts for card draws, Daily Card, and Deck without modifying notes"
         },
         "ai:complete": {
-          "zh": "按需为你串讲三张牌阵的写作启发，或在每日一牌提出反方追问",
-          "en": "Generate writing insights for your 3-card spread or devil's advocate questions on your Daily Card"
+          "zh": "按需解读牌阵，并为每日一牌生成反方追问",
+          "en": "Generate writing insights for your spread or devil's advocate questions for your Daily Card"
         }
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-tarot.json",
       "changelog": [
+        {
+          "version": "1.0.38",
+          "tag": "v1.0.38",
+          "published_at": "2026-12-02T10:31:34Z",
+          "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.38",
+          "zh": {
+            "fixes": [
+              "塔罗设置更简洁易用，选牌流程也更加连贯一致。",
+              "顶栏现在与系统窗口控件高度对齐。"
+            ]
+          },
+          "en": {
+            "fixes": [
+              "Tarot settings are simpler to navigate, and card selection flows behave more consistently.",
+              "The top bar now aligns with the system window controls."
+            ]
+          }
+        },
         {
           "version": "1.0.34",
           "tag": "v1.0.34",
@@ -546,22 +544,6 @@
               "Entering Tarot Mode from the moon button now opens the card table directly."
             ]
           }
-        },
-        {
-          "version": "1.0.27",
-          "tag": "v1.0.27",
-          "published_at": "2026-11-27T09:24:32Z",
-          "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.27",
-          "zh": {
-            "improvements": [
-              "塔罗模式现已迁移至笔记应用内置的脚本沙箱中运行，提升了插件的安全隔离性与整体运行稳定性。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "Tarot Mode now runs within the note application's built-in JavaScript sandbox, improving security isolation and overall runtime stability."
-            ]
-          }
         }
       ]
     },
@@ -581,7 +563,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.13/block-file-icons-v1.0.13.tar.gz",
       "sha256": "26bf4f6108f5846593801dd222b6bd658d05dc4b8dc009a1ad5001a2710ea0c1",
-      "downloads": 67,
+      "downloads": 69,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T05:05:49Z",
@@ -703,7 +685,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.3/block-warm-paper-v1.0.3.tar.gz",
       "sha256": "db119c606e66ce9283fbb7b34dec810919f60f7439bb6b081c34195fdb4df35d",
-      "downloads": 8,
+      "downloads": 12,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T06:31:58Z",
@@ -789,7 +771,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 17,
+      "downloads": 19,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -841,6 +823,54 @@
           }
         }
       ]
+    },
+    {
+      "app": "blockmd",
+      "id": "block-solid-shell",
+      "name": {
+        "zh": "经典实心",
+        "en": "Classic Solid"
+      },
+      "version": "1.0.0",
+      "author": "Block Community",
+      "repo": "blockmd-plugins/block-solid-shell",
+      "summary": {
+        "zh": "关闭液态玻璃外壳，切回经典实心 Ocean Paper 界面，提供经典实心与高对比实心两套外观，禁用即恢复玻璃",
+        "en": "Disable the Liquid Glass shell and restore the classic solid Ocean Paper interface with Classic Solid and High-Contrast presets"
+      },
+      "download_url": "https://codeload.github.com/blockmd-plugins/block-solid-shell/tar.gz/main",
+      "sha256": "2a6aedee36e8eed398586f1ec9c52fd21250a4c2c314a508df791e50f235670f",
+      "downloads": 0,
+      "stars": 0,
+      "verified": false,
+      "updated_at": "2026-12-02T06:45:27Z",
+      "permissions": [
+        "ui:appearance"
+      ],
+      "surfaces": [
+        "settings_page"
+      ],
+      "icon": {
+        "view_box": "0 0 24 24",
+        "fill_paths": [
+          "M4.5 5.5A2 2 0 0 1 6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13Z"
+        ],
+        "stroke_paths": [
+          "M4.5 5.5A2 2 0 0 1 6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13Z",
+          "M9.25 3.5v17",
+          "M4.5 8h15"
+        ],
+        "accent_paths": [
+          "M4.5 5.5A2 2 0 0 1 6.5 3.5h2.75V20.5H6.5a2 2 0 0 1-2-2v-13Z"
+        ]
+      },
+      "category": "appearance",
+      "permission_reasons": {
+        "ui:appearance": {
+          "zh": "将应用界面切换为经典实心外壳，并在经典实心与高对比实心外观间实时切换",
+          "en": "Switch the app chrome to the classic solid shell and toggle between Classic Solid and High-Contrast presets"
+        }
+      }
     }
   ],
   "system_apps": [
@@ -1229,7 +1259,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
       "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
-      "downloads": 148,
+      "downloads": 149,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:06:36Z",
@@ -1430,7 +1460,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 108,
+      "downloads": 109,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",
