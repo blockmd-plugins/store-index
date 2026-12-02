@@ -1,0 +1,46 @@
+{
+  "app": "blockmd",
+  "schema_version": 1,
+  "id": "block-dot-matrix",
+  "repo": "maotiaosan/block-dot-matrix",
+  "updated_at": "2026-12-02T17:34:46Z",
+  "latest_version": "1.2.0",
+  "releases": [
+    {
+      "version": "1.2.0",
+      "tag": "v1.2.0",
+      "published_at": "2026-11-19T15:18:59Z",
+      "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.2.0",
+      "zh": {
+        "other": [
+          "feat: 精简设置页，点阵四周留白对称 (v1.2.0) (`e3098fa`)"
+        ]
+      },
+      "body": "## Changes\n\n- feat: 精简设置页，点阵四周留白对称 (v1.2.0) (`e3098fa`)"
+    },
+    {
+      "version": "1.1.0",
+      "tag": "v1.1.0",
+      "published_at": "2026-11-19T13:12:43Z",
+      "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.1.0",
+      "en": {
+        "other": [
+          "feat: switch to Thinkly-style Off/Grid/Dots canvas without Braille (v1.1.0) (`5cbece0`)"
+        ]
+      },
+      "body": "## Changes\n\n- feat: switch to Thinkly-style Off/Grid/Dots canvas without Braille (v1.1.0) (`5cbece0`)"
+    },
+    {
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "published_at": "2026-11-19T12:58:51Z",
+      "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.0.0",
+      "en": {
+        "other": [
+          "Automated release from `bc02532`."
+        ]
+      },
+      "body": "## Changes\n\n- Automated release from `bc02532`."
+    }
+  ]
+}

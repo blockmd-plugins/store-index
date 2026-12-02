@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-02T17:32:56Z",
+  "updated_at": "2026-12-02T17:34:46Z",
   "apps": [
     {
       "app": "blockmd",
@@ -85,155 +85,6 @@
               "fix(webdav): keep placeholder on unknown PUT transport outcome (`43f731b`)",
               "fix(git): support .git pointer markers and enforce strict tracked file listing (`63cf680`)",
               "fix(sync): verify physical target directory identities before mirror/git writes (`1745e12`)"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "app": "blockmd",
-      "id": "block-titlebar",
-      "name": {
-        "zh": "顶栏图标",
-        "en": "Titlebar Icons"
-      },
-      "version": "1.1.43",
-      "author": "Block Community",
-      "repo": "blockmd-plugins/block-titlebar",
-      "summary": {
-        "zh": "像整理浏览器工具栏一样，收起右上角用不上的按钮，让顶栏更清爽",
-        "en": "Declutter the top-right titlebar like a browser toolbar by hiding buttons you rarely use"
-      },
-      "download_url": "https://github.com/blockmd-plugins/block-titlebar/releases/download/v1.1.43/block-titlebar-v1.1.43.tar.gz",
-      "sha256": "dd0f24958985dd04d854f8857813fb76c3e2799d0134b470d06d8587d2c95382",
-      "downloads": 197,
-      "stars": 0,
-      "verified": true,
-      "updated_at": "2026-11-27T16:37:42Z",
-      "permissions": [
-        "storage",
-        "ui:titlebar"
-      ],
-      "surfaces": [
-        "settings_page"
-      ],
-      "icon": {
-        "view_box": "0 0 24 24",
-        "fill_paths": [
-          "M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4H4V6Z"
-        ],
-        "stroke_paths": [
-          "M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Z",
-          "M4 10h16",
-          "M7.5 14h6",
-          "M7.5 17h4"
-        ],
-        "accent_paths": [
-          "M11 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M14 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M17 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
-        ]
-      },
-      "category": "appearance",
-      "permission_reasons": {
-        "storage": {
-          "zh": "记住你隐藏了哪些顶栏按钮",
-          "en": "Remember which titlebar buttons you chose to hide"
-        },
-        "ui:titlebar": {
-          "zh": "读取右上角按钮列表并按你的开关显示或隐藏它们",
-          "en": "Read the top-right buttons and show or hide them per your settings"
-        }
-      },
-      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-titlebar.json",
-      "changelog": [
-        {
-          "version": "1.1.43",
-          "tag": "v1.1.43",
-          "published_at": "2026-11-27T16:37:42Z",
-          "html_url": "https://github.com/blockmd-plugins/block-titlebar/releases/tag/v1.1.43",
-          "zh": {
-            "new": [
-              "插件商店现已提供专属图标和精选展示图片。",
-              "顶栏分组及其预览现会根据宿主应用提供的元数据呈现。"
-            ],
-            "fixes": [
-              "收到格式错误的项目响应时，插件现会报告协议错误，并且不再预留显示按钮的位置。",
-              "设置现会校验顶栏布尔选项，在英文界面中避免显示中日韩文字标签，并将“显示全部”固定在最后一张设置卡片上。"
-            ]
-          },
-          "en": {
-            "new": [
-              "The plugin now has a store icon and featured artwork.",
-              "Titlebar groups and their previews now reflect metadata provided by the host application."
-            ],
-            "fixes": [
-              "The plugin now reports protocol errors when it receives malformed item responses and no longer reserves a reveal slot.",
-              "The settings now validate titlebar boolean options, avoid Chinese, Japanese, and Korean labels in the English interface, and keep “Show all” on the last settings card."
-            ]
-          }
-        },
-        {
-          "version": "1.0.39",
-          "tag": "v1.0.39",
-          "published_at": "2026-11-27T09:23:47Z",
-          "html_url": "https://github.com/blockmd-plugins/block-titlebar/releases/tag/v1.0.39",
-          "zh": {
-            "improvements": [
-              "顶栏图标的管理逻辑已迁移至应用内置的脚本沙盒中运行，提升了运行时的安全性与整体稳定性。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "Titlebar icon management now runs inside the application's built-in JavaScript sandbox, improving runtime security and overall stability."
-            ]
-          }
-        },
-        {
-          "version": "1.0.36",
-          "tag": "v1.0.36",
-          "published_at": "2026-11-24T08:14:59Z",
-          "html_url": "https://github.com/blockmd-plugins/block-titlebar/releases/tag/v1.0.36",
-          "zh": {
-            "improvements": [
-              "顶栏图标设置中的插槽名称现显示为“AI Agent”，原名称“AI Assistant”已替换。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "The titlebar icon slot label now says “AI Agent” instead of “AI Assistant.”"
-            ]
-          }
-        },
-        {
-          "version": "1.0.35",
-          "tag": "v1.0.35",
-          "published_at": "2026-11-24T06:01:59Z",
-          "html_url": "https://github.com/blockmd-plugins/block-titlebar/releases/tag/v1.0.35",
-          "zh": {
-            "fixes": [
-              "恢复了对旧版本主程序的兼容支持，重新补齐旧版存储与界面权限，确保在旧版本中能够正常自定义与隐藏顶栏按钮。"
-            ]
-          },
-          "en": {
-            "fixes": [
-              "The plugin now restores compatibility with older versions of the app by reinstating legacy storage and interface permissions, ensuring titlebar buttons can be customized and hidden properly."
-            ]
-          }
-        },
-        {
-          "version": "1.0.34",
-          "tag": "v1.0.34",
-          "published_at": "2026-11-24T03:52:35Z",
-          "html_url": "https://github.com/blockmd-plugins/block-titlebar/releases/tag/v1.0.34",
-          "zh": {
-            "other": [
-              "插件不再申请非必要的存储与界面访问权限，精简了运行所需的权限范围。"
-            ]
-          },
-          "en": {
-            "other": [
-              "The plugin no longer requests unnecessary storage and user interface permissions, minimizing the access privileges required to run."
             ]
           }
         }
@@ -547,128 +398,6 @@
     },
     {
       "app": "blockmd",
-      "id": "block-file-icons",
-      "name": {
-        "zh": "自定义图标",
-        "en": "Custom Icons"
-      },
-      "version": "1.0.13",
-      "author": "Block Community",
-      "repo": "blockmd-plugins/block-file-icons",
-      "summary": {
-        "zh": "像 Notion 一样给笔记本、文件夹和笔记换上多彩小图标，在侧栏一眼认出它们",
-        "en": "Give notebooks, folders, and notes custom icons and colors like Notion so you spot them fast"
-      },
-      "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.13/block-file-icons-v1.0.13.tar.gz",
-      "sha256": "26bf4f6108f5846593801dd222b6bd658d05dc4b8dc009a1ad5001a2710ea0c1",
-      "downloads": 76,
-      "stars": 0,
-      "verified": true,
-      "updated_at": "2026-11-28T05:05:49Z",
-      "permissions": [
-        "storage",
-        "ui:sidebar"
-      ],
-      "surfaces": [
-        "settings_page"
-      ],
-      "icon": {
-        "view_box": "0 0 24 24",
-        "fill_paths": [
-          "M5 4.25H13.5L17.75 8.5V18.25A1.5 1.5 0 0 1 16.25 19.75H5A1.5 1.5 0 0 1 3.5 18.25V5.75A1.5 1.5 0 0 1 5 4.25Z"
-        ],
-        "stroke_paths": [
-          "M5 4.25H13.5L17.75 8.5V18.25A1.5 1.5 0 0 1 16.25 19.75H5A1.5 1.5 0 0 1 3.5 18.25V5.75A1.5 1.5 0 0 1 5 4.25Z",
-          "M13.5 4.25V8.5H17.75",
-          "M7 12.25H12",
-          "M7 15.5H10.5"
-        ],
-        "accent_paths": [
-          "M18.25 12.25V16.75M16 14.5H20.5",
-          "M18.25 4.25L18.85 5.65L20.25 6.25L18.85 6.85L18.25 8.25L17.65 6.85L16.25 6.25L17.65 5.65Z"
-        ]
-      },
-      "category": "appearance",
-      "permission_reasons": {
-        "storage": {
-          "zh": "记住点击更换图标和同步标签页图标的开关状态",
-          "en": "Remember your click-to-pick and tab icon sync settings"
-        },
-        "ui:sidebar": {
-          "zh": "读取并更换笔记本、侧栏笔记和文件夹的自定义图标",
-          "en": "Read and update custom icons for notebooks, sidebar notes, and folders"
-        }
-      },
-      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-file-icons.json",
-      "changelog": [
-        {
-          "version": "1.0.13",
-          "tag": "v1.0.13",
-          "published_at": "2026-11-28T05:05:49Z",
-          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.13",
-          "zh": {
-            "new": [
-              "插件商店页面现已展示自定义图标和精选宣传图。"
-            ]
-          },
-          "en": {
-            "new": [
-              "The plugin store listing now includes a custom icon and featured artwork."
-            ]
-          }
-        },
-        {
-          "version": "1.0.12",
-          "tag": "v1.0.12",
-          "published_at": "2026-11-27T11:21:02Z",
-          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.12",
-          "zh": {
-            "new": [
-              "现在可以为每个笔记本选择图标，并在笔记本摘要中查看所选图标。"
-            ],
-            "fixes": [
-              "旧版宿主现在可以使用插件所需的存储和界面权限。"
-            ],
-            "other": [
-              "插件现在不再申请可豁免的存储和界面权限。",
-              "README 现已加入图标选择器的动态演示。",
-              "插件现在通过内置的 JavaScript 沙箱运行区块图标功能。"
-            ]
-          },
-          "en": {
-            "new": [
-              "You can now choose an icon for each notebook and see the selected icon in notebook summaries."
-            ],
-            "fixes": [
-              "Older hosts can now access the storage and UI permissions required by the plugin."
-            ],
-            "other": [
-              "The plugin no longer requests exempt storage and UI permissions.",
-              "The README now includes animated demonstrations of the icon picker.",
-              "The plugin now runs block icon features in the built-in JavaScript sandbox."
-            ]
-          }
-        },
-        {
-          "version": "1.0.3",
-          "tag": "v1.0.3",
-          "published_at": "2026-11-23T18:28:51Z",
-          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.3",
-          "zh": {
-            "other": [
-              "本次为维护版本，没有面向用户的变化。"
-            ]
-          },
-          "en": {
-            "other": [
-              "This is a maintenance release with no user-facing changes."
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "app": "blockmd",
       "id": "block-warm-paper",
       "name": {
         "zh": "温暖纸质",
@@ -771,6 +500,54 @@
     },
     {
       "app": "blockmd",
+      "id": "block-solid-shell",
+      "name": {
+        "zh": "经典实心",
+        "en": "Classic Solid"
+      },
+      "version": "1.0.0",
+      "author": "Block Community",
+      "repo": "blockmd-plugins/block-solid-shell",
+      "summary": {
+        "zh": "关闭液态玻璃外壳，切回经典实心 Ocean Paper 界面，提供经典实心与高对比实心两套外观，禁用即恢复玻璃",
+        "en": "Disable the Liquid Glass shell and restore the classic solid Ocean Paper interface with Classic Solid and High-Contrast presets"
+      },
+      "download_url": "https://codeload.github.com/blockmd-plugins/block-solid-shell/tar.gz/main",
+      "sha256": "305664b18e379f9de670b3fe1f9eaa2877fb25aa6ea906d594395dd4fd6ae419",
+      "downloads": 0,
+      "stars": 0,
+      "verified": true,
+      "updated_at": "2026-12-02T10:40:28Z",
+      "permissions": [
+        "ui:appearance"
+      ],
+      "surfaces": [
+        "settings_page"
+      ],
+      "icon": {
+        "view_box": "0 0 24 24",
+        "fill_paths": [
+          "M4.5 5.5A2 2 0 0 1 6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13Z"
+        ],
+        "stroke_paths": [
+          "M4.5 5.5A2 2 0 0 1 6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13Z",
+          "M9.25 3.5v17",
+          "M4.5 8h15"
+        ],
+        "accent_paths": [
+          "M4.5 5.5A2 2 0 0 1 6.5 3.5h2.75V20.5H6.5a2 2 0 0 1-2-2v-13Z"
+        ]
+      },
+      "category": "appearance",
+      "permission_reasons": {
+        "ui:appearance": {
+          "zh": "将应用界面切换为经典实心外壳，并在经典实心与高对比实心外观间实时切换",
+          "en": "Switch the app chrome to the classic solid shell and toggle between Classic Solid and High-Contrast presets"
+        }
+      }
+    },
+    {
+      "app": "blockmd",
       "id": "block-tag-manager",
       "name": {
         "zh": "标签管理",
@@ -840,26 +617,27 @@
     },
     {
       "app": "blockmd",
-      "id": "block-solid-shell",
+      "id": "block-dot-matrix",
       "name": {
-        "zh": "经典实心",
-        "en": "Classic Solid"
+        "zh": "画布点阵",
+        "en": "Canvas Dots"
       },
-      "version": "1.0.0",
-      "author": "Block Community",
-      "repo": "blockmd-plugins/block-solid-shell",
+      "version": "1.2.0",
+      "author": "maotiaosan",
+      "repo": "maotiaosan/block-dot-matrix",
       "summary": {
-        "zh": "关闭液态玻璃外壳，切回经典实心 Ocean Paper 界面，提供经典实心与高对比实心两套外观，禁用即恢复玻璃",
-        "en": "Disable the Liquid Glass shell and restore the classic solid Ocean Paper interface with Classic Solid and High-Contrast presets"
+        "zh": "为笔记铺上与行高对齐的点阵或方格，帮助弱视读者稳定追踪每一行",
+        "en": "Line-aligned dot or grid canvas for notes, helping low-vision readers track each line"
       },
-      "download_url": "https://codeload.github.com/blockmd-plugins/block-solid-shell/tar.gz/main",
-      "sha256": "305664b18e379f9de670b3fe1f9eaa2877fb25aa6ea906d594395dd4fd6ae419",
-      "downloads": 0,
+      "download_url": "https://github.com/maotiaosan/block-dot-matrix/releases/download/v1.2.0/block-dot-matrix-v1.2.0.tar.gz",
+      "sha256": "abbfcf98c9812d8fae724696787430e45c23c619feebcebad5f1a1a174a37676",
+      "downloads": 7,
       "stars": 0,
       "verified": false,
-      "updated_at": "2026-12-02T10:40:28Z",
+      "updated_at": "2026-11-19T15:18:59Z",
       "permissions": [
-        "ui:appearance"
+        "storage",
+        "notes:read"
       ],
       "surfaces": [
         "settings_page"
@@ -867,24 +645,59 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M4.5 5.5A2 2 0 0 1 6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13Z"
+          "M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z"
         ],
         "stroke_paths": [
-          "M4.5 5.5A2 2 0 0 1 6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13Z",
-          "M9.25 3.5v17",
-          "M4.5 8h15"
+          "M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z",
+          "M8.5 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "M12 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "M15.5 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "M8.5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "M15.5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "M8.5 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "M12 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "M15.5 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
         ],
         "accent_paths": [
-          "M4.5 5.5A2 2 0 0 1 6.5 3.5h2.75V20.5H6.5a2 2 0 0 1-2-2v-13Z"
+          "M12 12m-1.2 0a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
         ]
       },
-      "category": "appearance",
-      "permission_reasons": {
-        "ui:appearance": {
-          "zh": "将应用界面切换为经典实心外壳，并在经典实心与高对比实心外观间实时切换",
-          "en": "Switch the app chrome to the classic solid shell and toggle between Classic Solid and High-Contrast presets"
+      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-dot-matrix.json",
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "tag": "v1.2.0",
+          "published_at": "2026-11-19T15:18:59Z",
+          "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.2.0",
+          "zh": {
+            "other": [
+              "feat: 精简设置页，点阵四周留白对称 (v1.2.0) (`e3098fa`)"
+            ]
+          }
+        },
+        {
+          "version": "1.1.0",
+          "tag": "v1.1.0",
+          "published_at": "2026-11-19T13:12:43Z",
+          "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.1.0",
+          "en": {
+            "other": [
+              "feat: switch to Thinkly-style Off/Grid/Dots canvas without Braille (v1.1.0) (`5cbece0`)"
+            ]
+          }
+        },
+        {
+          "version": "1.0.0",
+          "tag": "v1.0.0",
+          "published_at": "2026-11-19T12:58:51Z",
+          "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.0.0",
+          "en": {
+            "other": [
+              "Automated release from `bc02532`."
+            ]
+          }
         }
-      }
+      ]
     }
   ],
   "system_apps": [
