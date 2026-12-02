@@ -1,5 +1,7 @@
 [
-  "maotiaosan/block-dot-matrix",
+  "block-file-icons",
   "block-lang-gomod",
-  "block-lang-plist"
+  "block-lang-plist",
+  "block-mindmap",
+  "block-titlebar"
 ]
