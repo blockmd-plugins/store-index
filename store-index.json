@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-02T17:34:46Z",
+  "updated_at": "2026-12-03T09:05:04Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 196,
+      "downloads": 199,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.42/block-tarot-v1.0.42.tar.gz",
       "sha256": "74ad2e5f61080f9f46dca0b53fac96dbdb84823f2065c755a0c231e296d204bc",
-      "downloads": 169,
+      "downloads": 172,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T12:45:13Z",
@@ -398,6 +398,128 @@
     },
     {
       "app": "blockmd",
+      "id": "block-file-icons",
+      "name": {
+        "zh": "自定义图标",
+        "en": "Custom Icons"
+      },
+      "version": "1.0.13",
+      "author": "Block Community",
+      "repo": "blockmd-plugins/block-file-icons",
+      "summary": {
+        "zh": "像 Notion 一样给笔记本、文件夹和笔记换上多彩小图标，在侧栏一眼认出它们",
+        "en": "Give notebooks, folders, and notes custom icons and colors like Notion so you spot them fast"
+      },
+      "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.13/block-file-icons-v1.0.13.tar.gz",
+      "sha256": "26bf4f6108f5846593801dd222b6bd658d05dc4b8dc009a1ad5001a2710ea0c1",
+      "downloads": 79,
+      "stars": 0,
+      "verified": true,
+      "updated_at": "2026-11-28T05:05:49Z",
+      "permissions": [
+        "storage",
+        "ui:sidebar"
+      ],
+      "surfaces": [
+        "settings_page"
+      ],
+      "icon": {
+        "view_box": "0 0 24 24",
+        "fill_paths": [
+          "M5 4.25H13.5L17.75 8.5V18.25A1.5 1.5 0 0 1 16.25 19.75H5A1.5 1.5 0 0 1 3.5 18.25V5.75A1.5 1.5 0 0 1 5 4.25Z"
+        ],
+        "stroke_paths": [
+          "M5 4.25H13.5L17.75 8.5V18.25A1.5 1.5 0 0 1 16.25 19.75H5A1.5 1.5 0 0 1 3.5 18.25V5.75A1.5 1.5 0 0 1 5 4.25Z",
+          "M13.5 4.25V8.5H17.75",
+          "M7 12.25H12",
+          "M7 15.5H10.5"
+        ],
+        "accent_paths": [
+          "M18.25 12.25V16.75M16 14.5H20.5",
+          "M18.25 4.25L18.85 5.65L20.25 6.25L18.85 6.85L18.25 8.25L17.65 6.85L16.25 6.25L17.65 5.65Z"
+        ]
+      },
+      "category": "appearance",
+      "permission_reasons": {
+        "storage": {
+          "zh": "记住点击更换图标和同步标签页图标的开关状态",
+          "en": "Remember your click-to-pick and tab icon sync settings"
+        },
+        "ui:sidebar": {
+          "zh": "读取并更换笔记本、侧栏笔记和文件夹的自定义图标",
+          "en": "Read and update custom icons for notebooks, sidebar notes, and folders"
+        }
+      },
+      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-file-icons.json",
+      "changelog": [
+        {
+          "version": "1.0.13",
+          "tag": "v1.0.13",
+          "published_at": "2026-11-28T05:05:49Z",
+          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.13",
+          "zh": {
+            "new": [
+              "插件商店页面现已展示自定义图标和精选宣传图。"
+            ]
+          },
+          "en": {
+            "new": [
+              "The plugin store listing now includes a custom icon and featured artwork."
+            ]
+          }
+        },
+        {
+          "version": "1.0.12",
+          "tag": "v1.0.12",
+          "published_at": "2026-11-27T11:21:02Z",
+          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.12",
+          "zh": {
+            "new": [
+              "现在可以为每个笔记本选择图标，并在笔记本摘要中查看所选图标。"
+            ],
+            "fixes": [
+              "旧版宿主现在可以使用插件所需的存储和界面权限。"
+            ],
+            "other": [
+              "插件现在不再申请可豁免的存储和界面权限。",
+              "README 现已加入图标选择器的动态演示。",
+              "插件现在通过内置的 JavaScript 沙箱运行区块图标功能。"
+            ]
+          },
+          "en": {
+            "new": [
+              "You can now choose an icon for each notebook and see the selected icon in notebook summaries."
+            ],
+            "fixes": [
+              "Older hosts can now access the storage and UI permissions required by the plugin."
+            ],
+            "other": [
+              "The plugin no longer requests exempt storage and UI permissions.",
+              "The README now includes animated demonstrations of the icon picker.",
+              "The plugin now runs block icon features in the built-in JavaScript sandbox."
+            ]
+          }
+        },
+        {
+          "version": "1.0.3",
+          "tag": "v1.0.3",
+          "published_at": "2026-11-23T18:28:51Z",
+          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.3",
+          "zh": {
+            "other": [
+              "本次为维护版本，没有面向用户的变化。"
+            ]
+          },
+          "en": {
+            "other": [
+              "This is a maintenance release with no user-facing changes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "app": "blockmd",
       "id": "block-warm-paper",
       "name": {
         "zh": "温暖纸质",
@@ -412,7 +534,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.6/block-warm-paper-v1.0.6.tar.gz",
       "sha256": "9623f840ebdcfd1164a657fe114adf2049287fcd77efa6676af389553c5e02c0",
-      "downloads": 21,
+      "downloads": 25,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T15:32:12Z",
@@ -562,7 +684,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 25,
+      "downloads": 28,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -631,7 +753,7 @@
       },
       "download_url": "https://github.com/maotiaosan/block-dot-matrix/releases/download/v1.2.0/block-dot-matrix-v1.2.0.tar.gz",
       "sha256": "abbfcf98c9812d8fae724696787430e45c23c619feebcebad5f1a1a174a37676",
-      "downloads": 7,
+      "downloads": 8,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-19T15:18:59Z",
@@ -1086,7 +1208,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
       "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
-      "downloads": 155,
+      "downloads": 159,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:06:36Z",
@@ -1287,7 +1409,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 115,
+      "downloads": 118,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",
