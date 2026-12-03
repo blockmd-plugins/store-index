@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-03T09:05:04Z",
+  "updated_at": "2026-12-03T10:45:17Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 199,
+      "downloads": 200,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.42/block-tarot-v1.0.42.tar.gz",
       "sha256": "74ad2e5f61080f9f46dca0b53fac96dbdb84823f2065c755a0c231e296d204bc",
-      "downloads": 172,
+      "downloads": 173,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T12:45:13Z",
@@ -403,19 +403,19 @@
         "zh": "自定义图标",
         "en": "Custom Icons"
       },
-      "version": "1.0.13",
+      "version": "1.0.16",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-file-icons",
       "summary": {
         "zh": "像 Notion 一样给笔记本、文件夹和笔记换上多彩小图标，在侧栏一眼认出它们",
         "en": "Give notebooks, folders, and notes custom icons and colors like Notion so you spot them fast"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.13/block-file-icons-v1.0.13.tar.gz",
-      "sha256": "26bf4f6108f5846593801dd222b6bd658d05dc4b8dc009a1ad5001a2710ea0c1",
-      "downloads": 79,
+      "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.16/block-file-icons-v1.0.16.tar.gz",
+      "sha256": "f65c8cd3790a57d7b1184aa3df3514f7132177feb345e147c5015e021f2ade6c",
+      "downloads": 81,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-11-28T05:05:49Z",
+      "updated_at": "2026-12-03T10:44:55Z",
       "permissions": [
         "storage",
         "ui:sidebar"
@@ -452,6 +452,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-file-icons.json",
       "changelog": [
+        {
+          "version": "1.0.16",
+          "tag": "v1.0.16",
+          "published_at": "2026-12-03T10:44:55Z",
+          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.16",
+          "zh": {
+            "new": [
+              "插件设置中新增了清除所有笔记本图标的按钮，执行清除前会进行二次确认。"
+            ]
+          },
+          "en": {
+            "new": [
+              "Plugin settings now include a button to clear all notebook icons, with a confirmation prompt before clearing."
+            ]
+          }
+        },
         {
           "version": "1.0.13",
           "tag": "v1.0.13",
@@ -534,7 +550,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.6/block-warm-paper-v1.0.6.tar.gz",
       "sha256": "9623f840ebdcfd1164a657fe114adf2049287fcd77efa6676af389553c5e02c0",
-      "downloads": 25,
+      "downloads": 26,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T15:32:12Z",
@@ -684,7 +700,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 28,
+      "downloads": 29,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -753,7 +769,7 @@
       },
       "download_url": "https://github.com/maotiaosan/block-dot-matrix/releases/download/v1.2.0/block-dot-matrix-v1.2.0.tar.gz",
       "sha256": "abbfcf98c9812d8fae724696787430e45c23c619feebcebad5f1a1a174a37676",
-      "downloads": 8,
+      "downloads": 9,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-19T15:18:59Z",
@@ -1208,7 +1224,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
       "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
-      "downloads": 159,
+      "downloads": 160,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:06:36Z",
@@ -1409,7 +1425,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 118,
+      "downloads": 119,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",
