@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-03T18:10:17Z",
+  "updated_at": "2026-12-04T07:35:00Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 201,
+      "downloads": 202,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.42/block-tarot-v1.0.42.tar.gz",
       "sha256": "74ad2e5f61080f9f46dca0b53fac96dbdb84823f2065c755a0c231e296d204bc",
-      "downloads": 174,
+      "downloads": 175,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T12:45:13Z",
@@ -412,7 +412,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.16/block-file-icons-v1.0.16.tar.gz",
       "sha256": "f65c8cd3790a57d7b1184aa3df3514f7132177feb345e147c5015e021f2ade6c",
-      "downloads": 83,
+      "downloads": 85,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-03T10:44:55Z",
@@ -550,7 +550,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.6/block-warm-paper-v1.0.6.tar.gz",
       "sha256": "9623f840ebdcfd1164a657fe114adf2049287fcd77efa6676af389553c5e02c0",
-      "downloads": 27,
+      "downloads": 29,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T15:32:12Z",
@@ -651,11 +651,11 @@
         "en": "Disable the Liquid Glass shell and restore the classic solid Ocean Paper interface with Classic Solid and High-Contrast presets"
       },
       "download_url": "https://codeload.github.com/blockmd-plugins/block-solid-shell/tar.gz/main",
-      "sha256": "305664b18e379f9de670b3fe1f9eaa2877fb25aa6ea906d594395dd4fd6ae419",
+      "sha256": "253f1b590d57ff4b788f920f2c3e1777d11bc4e42f0b0490037f0c0db82f4b52",
       "downloads": 0,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-02T10:40:28Z",
+      "updated_at": "2026-12-04T07:33:56Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -700,7 +700,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 30,
+      "downloads": 31,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -748,90 +748,6 @@
               "在右侧标签面板浏览笔记本全部多级标签分组，点击标签或分组下的「全部笔记」即可筛选并打开对应笔记。",
               "支持查看当前笔记 YAML 属性，添加、重命名或移除标签，输入时实时联想已有标签。",
               "基于 Block 内置 JS 沙盒运行，无需额外安装 Python；只局部修改 `tags` 字段，保留其余 YAML 属性、注释与正文。"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "app": "blockmd",
-      "id": "block-dot-matrix",
-      "name": {
-        "zh": "画布点阵",
-        "en": "Canvas Dots"
-      },
-      "version": "1.2.0",
-      "author": "maotiaosan",
-      "repo": "maotiaosan/block-dot-matrix",
-      "summary": {
-        "zh": "为笔记铺上与行高对齐的点阵或方格，帮助弱视读者稳定追踪每一行",
-        "en": "Line-aligned dot or grid canvas for notes, helping low-vision readers track each line"
-      },
-      "download_url": "https://github.com/maotiaosan/block-dot-matrix/releases/download/v1.2.0/block-dot-matrix-v1.2.0.tar.gz",
-      "sha256": "abbfcf98c9812d8fae724696787430e45c23c619feebcebad5f1a1a174a37676",
-      "downloads": 10,
-      "stars": 0,
-      "verified": false,
-      "updated_at": "2026-11-19T15:18:59Z",
-      "permissions": [
-        "storage",
-        "notes:read"
-      ],
-      "surfaces": [
-        "settings_page"
-      ],
-      "icon": {
-        "view_box": "0 0 24 24",
-        "fill_paths": [
-          "M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z"
-        ],
-        "stroke_paths": [
-          "M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z",
-          "M8.5 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M12 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M15.5 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M8.5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M15.5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M8.5 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M12 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M15.5 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
-        ],
-        "accent_paths": [
-          "M12 12m-1.2 0a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
-        ]
-      },
-      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-dot-matrix.json",
-      "changelog": [
-        {
-          "version": "1.2.0",
-          "tag": "v1.2.0",
-          "published_at": "2026-11-19T15:18:59Z",
-          "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.2.0",
-          "zh": {
-            "other": [
-              "feat: 精简设置页，点阵四周留白对称 (v1.2.0) (`e3098fa`)"
-            ]
-          }
-        },
-        {
-          "version": "1.1.0",
-          "tag": "v1.1.0",
-          "published_at": "2026-11-19T13:12:43Z",
-          "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.1.0",
-          "en": {
-            "other": [
-              "feat: switch to Thinkly-style Off/Grid/Dots canvas without Braille (v1.1.0) (`5cbece0`)"
-            ]
-          }
-        },
-        {
-          "version": "1.0.0",
-          "tag": "v1.0.0",
-          "published_at": "2026-11-19T12:58:51Z",
-          "html_url": "https://github.com/maotiaosan/block-dot-matrix/releases/tag/v1.0.0",
-          "en": {
-            "other": [
-              "Automated release from `bc02532`."
             ]
           }
         }
@@ -1224,7 +1140,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
       "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
-      "downloads": 161,
+      "downloads": 162,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:06:36Z",
@@ -1425,7 +1341,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 120,
+      "downloads": 122,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",
