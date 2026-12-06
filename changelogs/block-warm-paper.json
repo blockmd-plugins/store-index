@@ -3,9 +3,51 @@
   "schema_version": 1,
   "id": "block-warm-paper",
   "repo": "blockmd-plugins/block-warm-paper",
-  "updated_at": "2026-12-06T08:52:14Z",
-  "latest_version": "1.0.6",
+  "updated_at": "2026-12-06T09:25:07Z",
+  "latest_version": "1.0.11",
   "releases": [
+    {
+      "version": "1.0.11",
+      "tag": "v1.0.11",
+      "published_at": "2026-12-06T09:24:44Z",
+      "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.11",
+      "zh": {
+        "improvements": [
+          "深色模式现在与 Block 的界面层次保持一致：纸面颜色最深，外壳和卡片则亮一档。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Dark mode now follows Block’s visual hierarchy, with the paper as the darkest surface and the app shell and cards one shade lighter."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Dark mode now follows Block’s visual hierarchy, with the paper as the darkest surface and the app shell and cards one shade lighter.\n\n---\n\n## 中文\n\n### 改进\n\n- 深色模式现在与 Block 的界面层次保持一致：纸面颜色最深，外壳和卡片则亮一档。"
+    },
+    {
+      "version": "1.0.10",
+      "tag": "v1.0.10",
+      "published_at": "2026-12-06T09:13:01Z",
+      "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.10",
+      "zh": {
+        "improvements": [
+          "深色模式现在采用暖炭色纸面，两款预设也各有不同的呈现效果。"
+        ],
+        "fixes": [
+          "经典暖纸在深色模式下现在拥有完整的暖炭配色。",
+          "柔光书纸在深色模式下现在拥有完整的暖棕配色。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Dark mode now uses a warm charcoal paper surface, with a distinct look for each preset."
+        ],
+        "fixes": [
+          "Classic Paper now has a complete warm charcoal palette in dark mode.",
+          "Soft Book Paper now has a complete warm brown palette in dark mode."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Dark mode now uses a warm charcoal paper surface, with a distinct look for each preset.\n\n### Fixes\n\n- Classic Paper now has a complete warm charcoal palette in dark mode.\n- Soft Book Paper now has a complete warm brown palette in dark mode.\n\n---\n\n## 中文\n\n### 改进\n\n- 深色模式现在采用暖炭色纸面，两款预设也各有不同的呈现效果。\n\n### 修复\n\n- 经典暖纸在深色模式下现在拥有完整的暖炭配色。\n- 柔光书纸在深色模式下现在拥有完整的暖棕配色。"
+    },
     {
       "version": "1.0.6",
       "tag": "v1.0.6",
