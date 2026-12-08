@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-file-icons",
   "repo": "blockmd-plugins/block-file-icons",
-  "updated_at": "2026-12-08T08:12:32Z",
-  "latest_version": "1.0.16",
+  "updated_at": "2026-12-08T08:28:29Z",
+  "latest_version": "1.0.17",
   "releases": [
+    {
+      "version": "1.0.17",
+      "tag": "v1.0.17",
+      "published_at": "2026-12-08T08:28:05Z",
+      "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.17",
+      "zh": {
+        "new": [
+          "现在可以在设置中隐藏侧栏右键菜单里的「更换图标」选项。"
+        ]
+      },
+      "en": {
+        "new": [
+          "You can now hide the “Change Icon” option from the sidebar context menu in settings."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- You can now hide the “Change Icon” option from the sidebar context menu in settings.\n\n---\n\n## 中文\n\n### 新功能\n\n- 现在可以在设置中隐藏侧栏右键菜单里的「更换图标」选项。"
+    },
     {
       "version": "1.0.16",
       "tag": "v1.0.16",
