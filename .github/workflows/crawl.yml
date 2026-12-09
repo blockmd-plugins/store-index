@@ -38,3 +38,8 @@ jobs:
               curl -fsSL "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/${path}" || true
             done
           fi
+
+      - name: Health check store routes and alert on issues
+        env:
+          STORE_HEALTH_TOKEN: ${{ secrets.STORE_HEALTH_TOKEN }}
+        run: python3 scripts/healthcheck.py
