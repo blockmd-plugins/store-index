@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-09T05:46:49Z",
+  "updated_at": "2026-12-09T07:42:38Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 219,
+      "downloads": 220,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.42/block-tarot-v1.0.42.tar.gz",
       "sha256": "74ad2e5f61080f9f46dca0b53fac96dbdb84823f2065c755a0c231e296d204bc",
-      "downloads": 191,
+      "downloads": 192,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T12:45:13Z",
@@ -412,7 +412,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.17/block-file-icons-v1.0.17.tar.gz",
       "sha256": "b4930fb233c051096d1f83c216dd9ed721c802f7e542644b3bc426671e3db021",
-      "downloads": 107,
+      "downloads": 108,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-08T08:28:05Z",
@@ -566,7 +566,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.11/block-warm-paper-v1.0.11.tar.gz",
       "sha256": "6eac28322231105eb77943ab275eaf1e6899a66bba320efa7ae8030bfaf5223b",
-      "downloads": 49,
+      "downloads": 50,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-06T09:24:44Z",
@@ -706,12 +706,12 @@
         "zh": "关闭液态玻璃外壳，切回经典实心 Ocean Paper 界面，提供经典实心与高对比实心两套外观，禁用即恢复玻璃",
         "en": "Disable the Liquid Glass shell and restore the classic solid Ocean Paper interface with Classic Solid and High-Contrast presets"
       },
-      "download_url": "https://codeload.github.com/blockmd-plugins/block-solid-shell/tar.gz/main",
-      "sha256": "253f1b590d57ff4b788f920f2c3e1777d11bc4e42f0b0490037f0c0db82f4b52",
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.0/block-solid-shell-v1.0.0.tar.gz",
+      "sha256": "f6f55c546e3c85b700b2c7b56e40a3f2e68eb068577531bf3bfe7ece5236425b",
       "downloads": 0,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-04T07:33:56Z",
+      "updated_at": "2026-12-09T07:42:29Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -738,7 +738,26 @@
           "zh": "将应用界面切换为经典实心外壳，并在经典实心与高对比实心外观间实时切换",
           "en": "Switch the app chrome to the classic solid shell and toggle between Classic Solid and High-Contrast presets"
         }
-      }
+      },
+      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "tag": "v1.0.0",
+          "published_at": "2026-12-09T07:42:29Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.0",
+          "zh": {
+            "new": [
+              "Initial official release of the Classic Solid appearance plugin, disabling the Liquid Glass shell to restore the classic solid Ocean Paper interface.",
+              "Includes Classic Solid and High-Contrast Solid presets with instant switching in plugin settings; disabling the plugin automatically restores Liquid Glass."
+            ],
+            "other": [
+              "发布「经典实心」外观插件首个正式版本，关闭液态玻璃外壳，恢复经典实心 Ocean Paper 界面。",
+              "提供「经典实心」与「高对比实心」两套外观预设，在插件设置页即时切换，禁用插件即自动恢复玻璃外观。"
+            ]
+          }
+        }
+      ]
     },
     {
       "app": "blockmd",
@@ -756,7 +775,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 48,
+      "downloads": 49,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -1196,7 +1215,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
       "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
-      "downloads": 178,
+      "downloads": 179,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:06:36Z",
@@ -1397,7 +1416,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 139,
+      "downloads": 140,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",

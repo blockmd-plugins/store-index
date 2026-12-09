@@ -1,0 +1,27 @@
+{
+  "app": "blockmd",
+  "schema_version": 1,
+  "id": "block-solid-shell",
+  "repo": "blockmd-plugins/block-solid-shell",
+  "updated_at": "2026-12-09T07:42:38Z",
+  "latest_version": "1.0.0",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "published_at": "2026-12-09T07:42:29Z",
+      "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.0",
+      "zh": {
+        "new": [
+          "Initial official release of the Classic Solid appearance plugin, disabling the Liquid Glass shell to restore the classic solid Ocean Paper interface.",
+          "Includes Classic Solid and High-Contrast Solid presets with instant switching in plugin settings; disabling the plugin automatically restores Liquid Glass."
+        ],
+        "other": [
+          "发布「经典实心」外观插件首个正式版本，关闭液态玻璃外壳，恢复经典实心 Ocean Paper 界面。",
+          "提供「经典实心」与「高对比实心」两套外观预设，在插件设置页即时切换，禁用插件即自动恢复玻璃外观。"
+        ]
+      },
+      "body": "## 更新说明\n\n### 新增\n- 发布「经典实心」外观插件首个正式版本，关闭液态玻璃外壳，恢复经典实心 Ocean Paper 界面。\n- 提供「经典实心」与「高对比实心」两套外观预设，在插件设置页即时切换，禁用插件即自动恢复玻璃外观。\n\n## What's New\n\n### New\n- Initial official release of the Classic Solid appearance plugin, disabling the Liquid Glass shell to restore the classic solid Ocean Paper interface.\n- Includes Classic Solid and High-Contrast Solid presets with instant switching in plugin settings; disabling the plugin automatically restores Liquid Glass."
+    }
+  ]
+}
