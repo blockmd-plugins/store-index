@@ -39,7 +39,17 @@ jobs:
             done
           fi
 
+      - name: Sync store index, changelogs, and archives to Tencent Cloud COS
+        env:
+          COS_SECRET_ID: ${{ secrets.COS_SECRET_ID }}
+          COS_SECRET_KEY: ${{ secrets.COS_SECRET_KEY }}
+          COS_BUCKET: ${{ secrets.COS_BUCKET }}
+          COS_REGION: ${{ secrets.COS_REGION }}
+        run: python3 scripts/sync_cos.py
+
       - name: Health check store routes and alert on issues
         env:
           STORE_HEALTH_TOKEN: ${{ secrets.STORE_HEALTH_TOKEN }}
+          COS_BUCKET: ${{ secrets.COS_BUCKET }}
+          COS_REGION: ${{ secrets.COS_REGION }}
         run: python3 scripts/healthcheck.py

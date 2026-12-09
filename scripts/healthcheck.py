@@ -16,6 +16,12 @@ import zipfile
 from datetime import datetime, timezone
 
 EDGE_BASE = os.environ.get("STORE_EDGE_BASE", "https://block.cooool.top/api/store").rstrip("/")
+COS_BUCKET = os.environ.get("COS_BUCKET", "").strip()
+COS_REGION = os.environ.get("COS_REGION", "").strip()
+CN_BASE = os.environ.get(
+    "STORE_CN_BASE",
+    f"https://{COS_BUCKET}.cos.{COS_REGION}.myqcloud.com/api/store" if (COS_BUCKET and COS_REGION) else "",
+).rstrip("/")
 HEALTH_TOKEN = os.environ.get("STORE_HEALTH_TOKEN", "").strip()
 RUN_URL = ""
 if os.environ.get("GITHUB_SERVER_URL") and os.environ.get("GITHUB_REPOSITORY") and os.environ.get("GITHUB_RUN_ID"):
@@ -162,6 +168,62 @@ def check_archive(url, expected_sha, expected_id, validate_manifest=False):
     return False, elapsed_ms, last_err or "unknown error", {}
 
 
+def check_cn_index(issues):
+    if not CN_BASE:
+        return
+    last_err = None
+    for attempt in range(2):
+        try:
+            status, _, data = http_fetch(f"{CN_BASE}/index.json", timeout=15)
+            if status != 200:
+                last_err = f"HTTP {status}"
+            else:
+                parsed = json.loads(data.decode("utf-8"))
+                if len(load_all_entries(parsed)) > 0:
+                    return
+                last_err = "CN COS index returned 0 plugins"
+        except Exception as err:
+            last_err = str(err)
+        if attempt == 0:
+            time.sleep(2)
+    issues.append({
+        "id": "store-index",
+        "check": "cn_index",
+        "detail": f"腾讯云广州 COS 索引不可用 ({CN_BASE}/index.json): {last_err}",
+    })
+
+
+def check_cn_archive(url, expected_sha, expected_id, full_download=False):
+    started = time.monotonic()
+    if full_download:
+        ok, ms, err, _ = check_archive(url, expected_sha, expected_id, validate_manifest=False)
+        return ok, ms, err
+    last_err = None
+    for attempt in range(2):
+        try:
+            status, headers, _ = http_fetch(url, timeout=15, method="HEAD")
+            elapsed_ms = int((time.monotonic() - started) * 1000)
+            lower = {k.lower(): v for k, v in headers.items()}
+            if status != 200:
+                last_err = f"HTTP {status}"
+                continue
+            clen = int(lower.get("content-length") or "0")
+            if clen <= 0:
+                return False, elapsed_ms, "empty content-length"
+            got_sha = lower.get("x-cos-meta-sha256", "").strip().lower()
+            if expected_sha and got_sha != expected_sha.lower():
+                return False, elapsed_ms, f"meta sha256 mismatch (expected {expected_sha[:12]}, got {got_sha[:12]})"
+            return True, elapsed_ms, ""
+        except urllib.error.HTTPError as err:
+            last_err = f"HTTP {err.code}"
+        except Exception as err:
+            last_err = str(err)
+        if attempt == 0:
+            time.sleep(1.5)
+    elapsed_ms = int((time.monotonic() - started) * 1000)
+    return False, elapsed_ms, last_err or "unknown error"
+
+
 def report_health(payload):
     if not HEALTH_TOKEN:
         print("STORE_HEALTH_TOKEN is not set; skipping remote health report.")
@@ -205,8 +267,9 @@ def main():
     local_updated_at = str(index_data.get("updated_at") or "")
     issues = []
 
-    # 1. Verify edge store-index.json availability & freshness.
+    # 1. Verify edge & CN COS store-index.json availability & freshness.
     refresh_and_check_edge_index(local_updated_at, issues)
+    check_cn_index(issues)
 
     # 2. Verify all verified official plugins exist and publish formal GitHub Releases.
     for vid, vrepo in sorted(verified.items()):
@@ -228,9 +291,10 @@ def main():
                 "detail": f"官方插件未发布正式 GitHub Release，当前退化为 {dl_url}",
             })
 
-    # 3. Real download + SHA-256 + archive integrity checks across edge and origin.
+    # 3. Real download + SHA-256 + archive integrity checks across edge, CN COS, and origin.
     summary_rows = []
     checked_plugins = 0
+    cn_full_checked = False
     for entry in entries:
         pid = entry["id"]
         ver = str(entry.get("version") or "").strip()
@@ -243,6 +307,21 @@ def main():
         edge_ok, edge_ms, edge_err, edge_headers = check_archive(edge_url, sha, pid, validate_manifest=True)
         origin_ok, origin_ms, origin_err, _ = check_archive(dl_url, sha, pid, validate_manifest=False)
         edge_via = edge_headers.get("x-block-store-via", edge_headers.get("X-Block-Store-Via", "-"))
+
+        cn_col = "disabled"
+        if CN_BASE:
+            cn_url = f"{CN_BASE}/archive/{pid}/{urllib.parse.quote(ver, safe='')}"
+            do_full = (pid == "block-solid-shell") or (not cn_full_checked and checked_plugins == len(entries))
+            cn_ok, cn_ms, cn_err = check_cn_archive(cn_url, sha, pid, full_download=do_full)
+            if do_full:
+                cn_full_checked = True
+            if not cn_ok:
+                issues.append({
+                    "id": pid,
+                    "check": "cn_archive",
+                    "detail": f"腾讯云广州 COS 下载校验失败 ({cn_url}): {cn_err}",
+                })
+            cn_col = f"OK ({cn_ms}ms, {'GET' if do_full else 'HEAD'})" if cn_ok else f"FAIL ({cn_err})"
 
         if not edge_ok:
             issues.append({
@@ -260,6 +339,7 @@ def main():
         summary_rows.append((
             pid,
             ver,
+            cn_col,
             f"OK ({edge_ms}ms, {edge_via})" if edge_ok else f"FAIL ({edge_err})",
             f"OK ({origin_ms}ms)" if origin_ok else f"FAIL ({origin_err})",
         ))
@@ -281,11 +361,11 @@ def main():
         f"- Checked plugins: **{checked_plugins}**",
         f"- Issues: **{len(issues)}**",
         "",
-        "| Plugin | Version | Edge (`block.cooool.top`) | Origin |",
-        "| --- | --- | --- | --- |",
+        "| Plugin | Version | CN COS (`ap-guangzhou`) | Edge (`block.cooool.top`) | Origin |",
+        "| --- | --- | --- | --- | --- |",
     ]
-    for pid, ver, edge_col, origin_col in summary_rows:
-        summary_lines.append(f"| `{pid}` | `{ver}` | {edge_col} | {origin_col} |")
+    for pid, ver, cn_col, edge_col, origin_col in summary_rows:
+        summary_lines.append(f"| `{pid}` | `{ver}` | {cn_col} | {edge_col} | {origin_col} |")
     if issues:
         summary_lines.append("")
         summary_lines.append("#### Issues")
