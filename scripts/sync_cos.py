@@ -57,9 +57,25 @@ def cos_request(host: str, secret_id: str, secret_key: str, method: str, key: st
         headers.update(extra_headers)
     if body is not None:
         headers["Content-Length"] = str(len(body))
-    req = urllib.request.Request(url, data=body, headers=headers, method=method)
-    with urllib.request.urlopen(req, timeout=45) as resp:
-        return resp.status, {k.lower(): v for k, v in resp.headers.items()}
+    # GitHub runners -> COS Guangzhou occasionally stall on the TLS handshake; retry transient failures.
+    last_err = None
+    for attempt in range(5):
+        if attempt:
+            time.sleep(2 ** attempt)
+        # Re-sign each attempt so a long backoff never outlives the signature.
+        headers["Authorization"] = cos_sign(secret_id, secret_key, method, clean_key, host)
+        req = urllib.request.Request(url, data=body, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                return resp.status, {k.lower(): v for k, v in resp.headers.items()}
+        except urllib.error.HTTPError as err:
+            if err.code < 500 and err.code != 429:
+                raise
+            last_err = err
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as err:
+            last_err = err
+        print(f"[retry] {method} {clean_key} attempt {attempt + 1} failed: {last_err}")
+    raise last_err
 
 
 def cos_head_sha256(host: str, secret_id: str, secret_key: str, key: str) -> str:
@@ -143,23 +159,11 @@ def main():
     host = f"{bucket}.cos.{region}.myqcloud.com"
     stats = {"uploaded": 0, "skipped": 0}
 
-    # 1. Sync store-index.json -> api/store/index.json
     with open("store-index.json", "rb") as f:
         index_bytes = f.read()
     index_data = json.loads(index_bytes.decode("utf-8"))
-    res = cos_put_if_changed(
-        host,
-        secret_id,
-        secret_key,
-        "api/store/index.json",
-        index_bytes,
-        "application/json; charset=utf-8",
-        "public, max-age=300",
-    )
-    stats[res] += 1
-    print(f"[index] api/store/index.json -> {res} ({len(index_bytes)} bytes)")
 
-    # 2. Sync changelogs/*.json -> api/store/changelogs/<file>
+    # 1. Sync changelogs/*.json -> api/store/changelogs/<file>
     if os.path.isdir("changelogs"):
         for name in sorted(os.listdir("changelogs")):
             if not name.endswith(".json"):
@@ -182,7 +186,7 @@ def main():
             stats[res] += 1
             print(f"[changelog] {key} -> {res}")
 
-    # 3. Incrementally sync plugin archives -> api/store/archive/<id>/<version>
+    # 2. Incrementally sync plugin archives -> api/store/archive/<id>/<version>
     for entry in load_all_entries(index_data):
         pid = str(entry.get("id") or "").strip()
         ver = str(entry.get("version") or "").strip()
@@ -212,6 +216,20 @@ def main():
         )
         stats["uploaded"] += 1
         print(f"[archive] {key} -> uploaded ({len(data)} bytes)")
+
+    # 3. Sync store-index.json last -> api/store/index.json, so clients never see a version
+    #    whose changelog or archive has not reached COS yet.
+    res = cos_put_if_changed(
+        host,
+        secret_id,
+        secret_key,
+        "api/store/index.json",
+        index_bytes,
+        "application/json; charset=utf-8",
+        "public, max-age=300",
+    )
+    stats[res] += 1
+    print(f"[index] api/store/index.json -> {res} ({len(index_bytes)} bytes)")
 
     print(f"COS sync complete: uploaded={stats['uploaded']}, skipped={stats['skipped']}")
 
