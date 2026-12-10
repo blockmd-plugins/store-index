@@ -3,9 +3,34 @@
   "schema_version": 1,
   "id": "block-sync",
   "repo": "blockmd-plugins/block-sync",
-  "updated_at": "2026-12-10T09:38:47Z",
-  "latest_version": "1.4.147",
+  "updated_at": "2026-12-10T14:56:16Z",
+  "latest_version": "1.4.154",
   "releases": [
+    {
+      "version": "1.4.154",
+      "tag": "v1.4.154",
+      "published_at": "2026-12-10T14:55:37Z",
+      "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.154",
+      "zh": {
+        "new": [
+          "Sync 现在可以根据冲突策略处理与远程仓库分歧的未推送 Git 提交，并用中文说明常见错误。",
+          "Sync 现在支持双向冲突策略、自定义同步间隔和多行忽略规则。"
+        ],
+        "fixes": [
+          "Sync 现在会以兼容主机允许列表的方式传递 Git 设置，使推送能够正常进行。"
+        ]
+      },
+      "en": {
+        "new": [
+          "Sync now reconciles unpushed Git commits that have diverged from the remote according to your conflict policy, and explains common errors in Chinese.",
+          "Sync now supports a two-way conflict policy, custom sync intervals, and multi-line ignore rules."
+        ],
+        "fixes": [
+          "Sync now passes Git settings in a way that lets pushes work with host allowlists."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- Sync now reconciles unpushed Git commits that have diverged from the remote according to your conflict policy, and explains common errors in Chinese.\n- Sync now supports a two-way conflict policy, custom sync intervals, and multi-line ignore rules.\n\n### Fixes\n\n- Sync now passes Git settings in a way that lets pushes work with host allowlists.\n\n---\n\n## 中文\n\n### 新功能\n\n- Sync 现在可以根据冲突策略处理与远程仓库分歧的未推送 Git 提交，并用中文说明常见错误。\n- Sync 现在支持双向冲突策略、自定义同步间隔和多行忽略规则。\n\n### 修复\n\n- Sync 现在会以兼容主机允许列表的方式传递 Git 设置，使推送能够正常进行。"
+    },
     {
       "version": "1.4.147",
       "tag": "v1.4.147",
@@ -398,18 +423,6 @@
         ]
       },
       "body": "## English\n\n### Other\n\n- This is a maintenance release with no user-facing changes.\n\n---\n\n## 中文\n\n### 其他\n\n- 本次为维护版本，没有面向用户的变化。"
-    },
-    {
-      "version": "1.3.100",
-      "tag": "v1.3.100",
-      "published_at": "2026-11-21T09:16:40Z",
-      "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.3.100",
-      "en": {
-        "other": [
-          "feat(sync): record scheduled no-op checks and render timeline quiet spans (`63d5689`)"
-        ]
-      },
-      "body": "## Changes\n\n- feat(sync): record scheduled no-op checks and render timeline quiet spans (`63d5689`)"
     }
   ]
 }

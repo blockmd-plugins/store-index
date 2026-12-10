@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-10T09:38:47Z",
+  "updated_at": "2026-12-10T14:56:16Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 228,
+      "downloads": 230,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.42/block-tarot-v1.0.42.tar.gz",
       "sha256": "74ad2e5f61080f9f46dca0b53fac96dbdb84823f2065c755a0c231e296d204bc",
-      "downloads": 201,
+      "downloads": 203,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T12:45:13Z",
@@ -412,7 +412,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.17/block-file-icons-v1.0.17.tar.gz",
       "sha256": "b4930fb233c051096d1f83c216dd9ed721c802f7e542644b3bc426671e3db021",
-      "downloads": 115,
+      "downloads": 118,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-08T08:28:05Z",
@@ -566,7 +566,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.11/block-warm-paper-v1.0.11.tar.gz",
       "sha256": "6eac28322231105eb77943ab275eaf1e6899a66bba320efa7ae8030bfaf5223b",
-      "downloads": 59,
+      "downloads": 62,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-06T09:24:44Z",
@@ -708,7 +708,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.0/block-solid-shell-v1.0.0.tar.gz",
       "sha256": "f6f55c546e3c85b700b2c7b56e40a3f2e68eb068577531bf3bfe7ece5236425b",
-      "downloads": 12,
+      "downloads": 14,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-09T07:42:29Z",
@@ -775,7 +775,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 57,
+      "downloads": 60,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -837,19 +837,19 @@
         "zh": "同步",
         "en": "Sync"
       },
-      "version": "1.4.147",
+      "version": "1.4.154",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-sync",
       "summary": {
         "zh": "把笔记自动同步到自有云盘、WebDAV 网盘或 Git 仓库，无需买会员",
         "en": "Auto-sync notes to your own cloud folder, WebDAV, or Git repo with no extra subscription"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-sync/releases/download/v1.4.147/block-sync-v1.4.147.tar.gz",
-      "sha256": "aff2167447b2a3d3318a69cca8d82f162117552dda99731581b42396b30df7f8",
+      "download_url": "https://github.com/blockmd-plugins/block-sync/releases/download/v1.4.154/block-sync-v1.4.154.tar.gz",
+      "sha256": "5adeae474cc346b78e7716f2a8041b415bf127ed8827eafd43065aea13cbba69",
       "downloads": 1281,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-11-27T22:32:49Z",
+      "updated_at": "2026-12-10T14:55:37Z",
       "permissions": [
         "storage",
         "notes:read",
@@ -930,6 +930,30 @@
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-sync.json",
       "changelog": [
         {
+          "version": "1.4.154",
+          "tag": "v1.4.154",
+          "published_at": "2026-12-10T14:55:37Z",
+          "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.154",
+          "zh": {
+            "new": [
+              "Sync 现在可以根据冲突策略处理与远程仓库分歧的未推送 Git 提交，并用中文说明常见错误。",
+              "Sync 现在支持双向冲突策略、自定义同步间隔和多行忽略规则。"
+            ],
+            "fixes": [
+              "Sync 现在会以兼容主机允许列表的方式传递 Git 设置，使推送能够正常进行。"
+            ]
+          },
+          "en": {
+            "new": [
+              "Sync now reconciles unpushed Git commits that have diverged from the remote according to your conflict policy, and explains common errors in Chinese.",
+              "Sync now supports a two-way conflict policy, custom sync intervals, and multi-line ignore rules."
+            ],
+            "fixes": [
+              "Sync now passes Git settings in a way that lets pushes work with host allowlists."
+            ]
+          }
+        },
+        {
           "version": "1.4.147",
           "tag": "v1.4.147",
           "published_at": "2026-11-27T22:32:49Z",
@@ -990,22 +1014,6 @@
           "en": {
             "fixes": [
               "Sync now guards Git deletion pushes, merges partial sync baselines, and checks that the root identity matches the expected value."
-            ]
-          }
-        },
-        {
-          "version": "1.4.143",
-          "tag": "v1.4.143",
-          "published_at": "2026-11-27T19:13:23Z",
-          "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.143",
-          "zh": {
-            "fixes": [
-              "同步现在会核对笔记本身份，在迁移时保护已有基线，并更安全地清理恢复过程中的数据。"
-            ]
-          },
-          "en": {
-            "fixes": [
-              "Sync now verifies notebook identity, protects existing baselines during migrations, and handles recovery cleanup more safely."
             ]
           }
         }
@@ -1215,7 +1223,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
       "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
-      "downloads": 187,
+      "downloads": 189,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:06:36Z",
@@ -1416,7 +1424,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 146,
+      "downloads": 149,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",
