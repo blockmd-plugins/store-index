@@ -3,7 +3,7 @@
   "schema_version": 1,
   "id": "block-sync",
   "repo": "blockmd-plugins/block-sync",
-  "updated_at": "2026-12-10T15:28:08Z",
+  "updated_at": "2026-12-10T15:33:20Z",
   "latest_version": "1.4.154",
   "releases": [
     {
@@ -13,23 +13,23 @@
       "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.154",
       "zh": {
         "new": [
-          "Sync 现在可以根据冲突策略处理与远程仓库分歧的未推送 Git 提交，并用中文说明常见错误。",
-          "Sync 现在支持双向冲突策略、自定义同步间隔和多行忽略规则。"
+          "Git 同步：本机和远端都有改动时会自动合并，冲突处按你选的一方为准；常见报错改用中文说明。",
+          "设置页：冲突处理只保留「本地优先 / 远端优先」，同步间隔可以自定义，忽略规则改为一行一条。"
         ],
         "fixes": [
-          "Sync 现在会以兼容主机允许列表的方式传递 Git 设置，使推送能够正常进行。"
+          "Git 同步：修复推送时因 Git 设置被拦截而失败的问题。"
         ]
       },
       "en": {
         "new": [
-          "Sync now reconciles unpushed Git commits that have diverged from the remote according to your conflict policy, and explains common errors in Chinese.",
-          "Sync now supports a two-way conflict policy, custom sync intervals, and multi-line ignore rules."
+          "Git Sync: When this device and the remote have both changed, Sync now merges them automatically and keeps the side your conflict setting prefers, and common errors are explained in plain language.",
+          "Settings: Conflicts now offer just two choices, Local first or Remote first; the sync interval accepts a custom value, and ignore rules take one rule per line."
         ],
         "fixes": [
-          "Sync now passes Git settings in a way that lets pushes work with host allowlists."
+          "Git Sync: Pushing no longer fails with a blocked Git setting."
         ]
       },
-      "body": "## English\n\n### New\n\n- Sync now reconciles unpushed Git commits that have diverged from the remote according to your conflict policy, and explains common errors in Chinese.\n- Sync now supports a two-way conflict policy, custom sync intervals, and multi-line ignore rules.\n\n### Fixes\n\n- Sync now passes Git settings in a way that lets pushes work with host allowlists.\n\n---\n\n## 中文\n\n### 新功能\n\n- Sync 现在可以根据冲突策略处理与远程仓库分歧的未推送 Git 提交，并用中文说明常见错误。\n- Sync 现在支持双向冲突策略、自定义同步间隔和多行忽略规则。\n\n### 修复\n\n- Sync 现在会以兼容主机允许列表的方式传递 Git 设置，使推送能够正常进行。"
+      "body": "## English\n\n### New\n\n- Git Sync: When this device and the remote have both changed, Sync now merges them automatically and keeps the side your conflict setting prefers, and common errors are explained in plain language.\n- Settings: Conflicts now offer just two choices, Local first or Remote first; the sync interval accepts a custom value, and ignore rules take one rule per line.\n\n### Fixes\n\n- Git Sync: Pushing no longer fails with a blocked Git setting.\n\n---\n\n## 中文\n\n### 新功能\n\n- Git 同步：本机和远端都有改动时会自动合并，冲突处按你选的一方为准；常见报错改用中文说明。\n- 设置页：冲突处理只保留「本地优先 / 远端优先」，同步间隔可以自定义，忽略规则改为一行一条。\n\n### 修复\n\n- Git 同步：修复推送时因 Git 设置被拦截而失败的问题。"
     },
     {
       "version": "1.4.147",
