@@ -1,0 +1,148 @@
+"""Publish a bounded, double-buffered desktop mirror without touching api/store."""
+import base64
+import concurrent.futures
+import hashlib
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.request
+
+from sync_cos import cos_request, sha256_hex
+
+REPO = 'eachann1024/block'
+HOST = f"{os.environ['COS_BUCKET']}.cos.{os.environ['COS_REGION']}.myqcloud.com"
+COS = (HOST, os.environ['COS_SECRET_ID'], os.environ['COS_SECRET_KEY'])
+FILES = {'block-macos-arm64.dmg', 'block-macos-x64.dmg', 'block-windows-x64-setup.exe',
+         'block-linux-x64.AppImage', 'block-linux-x64.deb'}
+CHANNELS = {'stable': 'feed.json', 'nightly': 'nightly-feed.json'}
+
+
+def get(url, limit, api=False):
+    headers = {'User-Agent': 'Block-Desktop-Sync'}
+    if api:
+        url = f'https://api.github.com/repos/{REPO}/{url}'
+        headers['Authorization'] = 'Bearer ' + os.environ['GH_TOKEN']
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=45) as r:
+                data = r.read(limit + 1)
+                if len(data) > limit:
+                    raise ValueError('response too large')
+                return data
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404 or attempt == 3:
+                raise
+        except OSError:
+            if attempt == 3:
+                raise
+        time.sleep(2 ** attempt)
+
+
+def github(path):
+    return json.loads(get(path, 4 << 20, api=True))
+
+
+def put(key, data, digest, filename=None):
+    headers = {'x-cos-meta-sha256': digest, 'Cache-Control': 'no-cache',
+               'Content-MD5': base64.b64encode(hashlib.md5(data).digest()).decode(),
+               'Content-Type': 'application/json; charset=utf-8'}
+    if filename:
+        headers.update({'Content-Disposition': f'attachment; filename="{filename}"',
+                        'Content-Type': 'application/octet-stream'})
+    cos_request(*COS, 'PUT', key, data, headers)
+    if not matches(key, digest, len(data)):
+        raise ValueError(f'COS verification failed for {key}')
+
+
+def matches(key, digest, size):
+    try:
+        _, h = cos_request(*COS, 'HEAD', key)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            return False
+        raise
+    return h.get('x-cos-meta-sha256') == digest and int(h['content-length']) == size
+
+
+def upload(asset):
+    key = 'api/block/' + asset['cos_path']
+    size, digest = asset['size'], asset['sha256']
+    if matches(key, digest, size):
+        return
+    data = get(asset['browser_download_url'], size)
+    if len(data) != size or sha256_hex(data) != digest:
+        raise ValueError(f'GitHub digest mismatch: {key}')
+    put(key, data, digest, asset['name'])
+    print(f"Verified {asset['name']} ({size} bytes)", flush=True)
+
+
+def version(tag):
+    if not re.fullmatch(r'v\d+\.\d+\.\d+', tag):
+        raise ValueError('invalid tag')
+    return tuple(map(int, tag[1:].split('.')))
+
+
+def sync(channel, filename, blob):
+    key = f'api/block/updates/{filename}'
+    try:
+        current = json.loads(get(f'https://{HOST}/{key}', 4 << 20))
+    except urllib.error.HTTPError as exc:
+        if exc.code != 404:
+            raise
+        current = {}
+    # Recheck all objects daily, even when no new commit arrived.
+    if current.get('cos_source') == blob and time.time() - current.get('cos_checked', 0) < 86400:
+        print(f'{channel} up to date')
+        return
+    feed = json.loads(base64.b64decode(github('git/blobs/' + blob)['content']))
+    entry = feed['releases'][0]
+    tag = entry['tag']
+    if current and version(tag) < version(current['latest_tag']):
+        raise ValueError('refusing mirror rollback')
+    version(tag)
+    release = github(f'releases/tags/{tag}')
+    if (release['draft'] or release['tag_name'] != tag or feed['repo'] != REPO
+            or feed['latest_tag'] != tag or release['prerelease'] != entry.get('prerelease', False)
+            or (channel == 'stable' and release['prerelease'])):
+        raise ValueError('wrong release channel or tag')
+    official = {a['name']: a for a in release['assets']}
+    full, patches = entry['assets'], entry.get('deltas', [])
+    if len(full) != len(FILES) or {a['name'] for a in full} != FILES or len(patches) > 40:
+        raise ValueError('unexpected desktop inventory')
+    # Write only the inactive slot until every byte is ready. Reuse the active
+    # slot for a daily integrity check of the identical manifest.
+    slot = current.get('cos_slot', 'b')
+    if current.get('cos_source') != blob:
+        slot = 'b' if slot == 'a' else 'a'
+    for i, a in enumerate(full + patches):
+        name = a['name']
+        if i >= len(full) and not re.fullmatch(r'block-(?:macos-(?:arm64|x64)|(?:linux|windows)-x64)-delta-\d+\.\d+\.\d+-to-\d+\.\d+\.\d+\.bpatch', name):
+            raise ValueError('invalid patch name')
+        ref = official[name]
+        if (not re.fullmatch('[0-9a-f]{64}', a['sha256']) or ref['digest'] != 'sha256:' + a['sha256']
+                or not 0 < a['size'] == ref['size'] <= 64 << 20
+                or a['browser_download_url'] != f'https://github.com/{REPO}/releases/download/{tag}/{name}'):
+            raise ValueError(f'invalid asset {name}')
+        target = name if i < len(full) else f'delta-{i - len(full)}.bpatch'
+        a['cos_path'] = f'{channel}/{slot}/{target}'
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+        list(pool.map(upload, full + patches))
+    feed.update(cos_slot=slot, cos_source=blob, cos_checked=int(time.time()))
+    data = json.dumps(feed, ensure_ascii=False, separators=(',', ':')).encode()
+    put(key, data, sha256_hex(data))
+    print(f"Published {channel} {tag}: {len(full)} installers and {len(patches)} patches")
+
+
+if __name__ == '__main__':
+    files = {f['name']: f['sha'] for f in github('contents/updates?ref=main')}
+    failures = []
+    for channel, name in CHANNELS.items():
+        try:
+            sync(channel, name, files[name])
+        except Exception as exc:
+            print(f'::error::{channel}: {exc}', flush=True)
+            failures.append(channel)
+    if failures:
+        raise SystemExit('Failed: ' + ', '.join(failures))
