@@ -5,7 +5,7 @@ on:
     - cron: '8,23,38,53 * * * *'
 
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: block-desktop-cos
   cancel-in-progress: false
@@ -16,8 +16,6 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - name: Verify and publish stable and nightly independently
         env:
           COS_SECRET_ID: ${{ secrets.COS_SECRET_ID }}
@@ -27,3 +25,14 @@ jobs:
           DESKTOP_SIGNING_SEED: ${{ secrets.DESKTOP_SIGNING_SEED }}
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/sync_desktop.py
+      - name: Publish verified stable locator for overseas edge nodes
+        if: ${{ !cancelled() }}
+        run: |
+          if [ ! -s desktop-latest.json ]; then exit 0; fi
+          git add -f desktop-latest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh verified Block desktop download locations'
+          git pull --rebase origin main
+          git push origin HEAD:main

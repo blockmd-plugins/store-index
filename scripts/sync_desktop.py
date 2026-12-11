@@ -4,6 +4,7 @@ import concurrent.futures
 import hashlib
 import json
 import os
+from pathlib import Path
 import re
 import subprocess
 import time
@@ -96,6 +97,14 @@ def version(tag):
     return tuple(map(int, tag[1:].split('.')))
 
 
+def publish_locator(entry):
+    # Cloudflare's overseas PoPs can't always reach Guangzhou. Replicate only
+    # the small verified locator for the Worker, never binaries or credentials.
+    latest = {k: entry[k] for k in ('tag', 'assets', 'published_at', 'html_url')}
+    small = json.dumps({'repo': REPO, 'latest_tag': entry['tag'], 'releases': [latest]}, separators=(',', ':')).encode()
+    Path('desktop-latest.json').write_bytes(small + b'\n')
+
+
 def sync(channel, filename, blob):
     key = ROOT + f'updates/{filename}'
     try:
@@ -107,6 +116,8 @@ def sync(channel, filename, blob):
     # Recheck all objects daily, even when no new commit arrived.
     if (current.get('cos_source') == blob and current.get('cos_signed') == 1
             and time.time() - current.get('cos_checked', 0) < 86400):
+        if channel == 'stable':
+            publish_locator(current['releases'][0])
         print(f'{channel} up to date')
         return
     feed = json.loads(base64.b64decode(github('git/blobs/' + blob)['content']))
@@ -143,13 +154,12 @@ def sync(channel, filename, blob):
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         list(pool.map(upload, full + patches))
     feed.update(cos_slot=slot, cos_source=blob, cos_checked=int(time.time()), cos_signed=1)
-    if channel == 'stable':
-        # A small index for website requests from overseas Cloudflare PoPs.
-        latest = {k: entry[k] for k in ('tag', 'assets', 'published_at', 'html_url')}
-        small = json.dumps({'repo': REPO, 'latest_tag': tag, 'releases': [latest]}, separators=(',', ':')).encode()
-        put(ROOT + 'updates/latest.json', small, sha256_hex(small))
     data = json.dumps(feed, ensure_ascii=False, separators=(',', ':')).encode()
     put(key, data, sha256_hex(data))
+    if channel == 'stable':
+        publish_locator(entry)
+        small = Path('desktop-latest.json').read_bytes()
+        put(ROOT + 'updates/latest.json', small, sha256_hex(small))
     print(f"Published {channel} {tag}: {len(full)} installers and {len(patches)} patches")
 
 
