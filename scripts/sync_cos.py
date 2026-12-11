@@ -43,7 +43,7 @@ def cos_sign(secret_id: str, secret_key: str, method: str, path: str, host: str,
     )
 
 
-def cos_request(host: str, secret_id: str, secret_key: str, method: str, key: str, body: bytes = None, extra_headers=None):
+def cos_request(host: str, secret_id: str, secret_key: str, method: str, key: str, body: bytes = None, extra_headers=None, *, timeout=45):
     clean_key = "/" + key.lstrip("/")
     quoted_path = urllib.parse.quote(clean_key, safe="/-_.~")
     url = f"https://{host}{quoted_path}"
@@ -66,7 +66,7 @@ def cos_request(host: str, secret_id: str, secret_key: str, method: str, key: st
         headers["Authorization"] = cos_sign(secret_id, secret_key, method, clean_key, host)
         req = urllib.request.Request(url, data=body, headers=headers, method=method)
         try:
-            with urllib.request.urlopen(req, timeout=45) as resp:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.status, {k.lower(): v for k, v in resp.headers.items()}
         except urllib.error.HTTPError as err:
             if err.code < 500 and err.code != 429:

@@ -22,14 +22,14 @@ FILES = {'block-macos-arm64.dmg', 'block-macos-x64.dmg', 'block-windows-x64-setu
 CHANNELS = {'stable': 'feed.json', 'nightly': 'nightly-feed.json'}
 
 
-def get(url, limit, api=False):
+def get(url, limit, api=False, timeout=45):
     headers = {'User-Agent': 'Block-Desktop-Sync'}
     if api:
         url = f'https://api.github.com/repos/{REPO}/{url}'
         headers['Authorization'] = 'Bearer ' + os.environ['GH_TOKEN']
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=45) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout) as r:
                 data = r.read(limit + 1)
                 if len(data) > limit:
                     raise ValueError('response too large')
@@ -71,7 +71,7 @@ def put(key, data, digest, filename=None):
 
 def matches(key, digest, size):
     try:
-        _, h = cos_request(*COS, 'HEAD', key)
+        _, h = cos_request(*COS, 'HEAD', key, timeout=8)
     except urllib.error.HTTPError as exc:
         if exc.code == 404:
             return False
@@ -108,7 +108,7 @@ def publish_locator(entry):
 def sync(channel, filename, blob):
     key = ROOT + f'updates/{filename}'
     try:
-        current = json.loads(get(f'https://{HOST}/{key}', 4 << 20))
+        current = json.loads(get(f'https://{HOST}/{key}', 4 << 20, timeout=8))
     except urllib.error.HTTPError as exc:
         if exc.code != 404:
             raise
@@ -123,6 +123,8 @@ def sync(channel, filename, blob):
     feed = json.loads(base64.b64decode(github('git/blobs/' + blob)['content']))
     entry = feed['releases'][0]
     tag = entry['tag']
+    if current and current.get('cos_slot') not in ('a', 'b'):
+        raise ValueError('invalid active slot')
     if current and version(tag) < version(current['latest_tag']):
         raise ValueError('refusing mirror rollback')
     version(tag)
@@ -135,10 +137,13 @@ def sync(channel, filename, blob):
     full, patches = entry['assets'], entry.get('deltas', [])
     if len(full) != len(FILES) or {a['name'] for a in full} != FILES or len(patches) > 40:
         raise ValueError('unexpected desktop inventory')
-    # Write only the inactive slot until every byte is ready. Reuse the active
-    # slot for a daily integrity check of the identical manifest.
+    # A nightly release also refreshes the stable feed timestamp. Do not
+    # overwrite a second full set of binaries when only metadata changed.
     slot = current.get('cos_slot', 'b')
-    if current.get('cos_source') != blob:
+    previous = current.get('releases', [{}])[0]
+    def inventory(release):
+        return [(a['name'], a['sha256']) for a in release.get('assets', []) + release.get('deltas', [])]
+    if tag != previous.get('tag') or inventory(entry) != inventory(previous):
         slot = 'b' if slot == 'a' else 'a'
     for i, a in enumerate(full + patches):
         name = a['name']
@@ -166,14 +171,18 @@ def sync(channel, filename, blob):
 if __name__ == '__main__':
     files = {f['name']: f['sha'] for f in github('contents/updates?ref=main')}
     failures = []
-    for channel, name in CHANNELS.items():
-        try:
-            sync(channel, name, files[name])
-        except Exception as exc:
-            if isinstance(exc, urllib.error.HTTPError):
-                url = urllib.parse.urlsplit(exc.url)
-                print(f'HTTP {exc.code} on {url.hostname} {url.path[:100]}')
-            print(f'::error::{channel}: {exc}', flush=True)
-            failures.append(channel)
+    # Don't let a stalled trans-Pacific connection hold up the other channel.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        tasks = {pool.submit(sync, ch, name, files[name]): ch for ch, name in CHANNELS.items()}
+        for task in concurrent.futures.as_completed(tasks):
+            channel = tasks[task]
+            try:
+                task.result()
+            except Exception as exc:
+                if isinstance(exc, urllib.error.HTTPError):
+                    url = urllib.parse.urlsplit(exc.url)
+                    print(f'HTTP {exc.code} on {url.hostname} {url.path[:100]}')
+                print(f'::error::{channel}: {exc}', flush=True)
+                failures.append(channel)
     if failures:
         raise SystemExit('Failed: ' + ', '.join(failures))
