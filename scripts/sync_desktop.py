@@ -1,4 +1,4 @@
-"""Publish a bounded, double-buffered desktop mirror without touching api/store."""
+"""Publish Block desktop releases under a dedicated, bounded COS mirror prefix."""
 import base64
 import concurrent.futures
 import hashlib
@@ -11,6 +11,7 @@ import urllib.request
 
 from sync_cos import cos_request, sha256_hex
 
+ROOT = 'api/store/desktop/'
 REPO = 'eachann1024/block'
 HOST = f"{os.environ['COS_BUCKET']}.cos.{os.environ['COS_REGION']}.myqcloud.com"
 COS = (HOST, os.environ['COS_SECRET_ID'], os.environ['COS_SECRET_KEY'])
@@ -67,7 +68,7 @@ def matches(key, digest, size):
 
 
 def upload(asset):
-    key = 'api/block/' + asset['cos_path']
+    key = ROOT + asset['cos_path']
     size, digest = asset['size'], asset['sha256']
     if matches(key, digest, size):
         return
@@ -85,7 +86,7 @@ def version(tag):
 
 
 def sync(channel, filename, blob):
-    key = f'api/block/updates/{filename}'
+    key = ROOT + f'updates/{filename}'
     try:
         current = json.loads(get(f'https://{HOST}/{key}', 4 << 20))
     except urllib.error.HTTPError as exc:
@@ -142,6 +143,9 @@ if __name__ == '__main__':
         try:
             sync(channel, name, files[name])
         except Exception as exc:
+            if isinstance(exc, urllib.error.HTTPError):
+                url = urllib.parse.urlsplit(exc.url)
+                print(f'HTTP {exc.code} on {url.hostname} {url.path[:100]}')
             print(f'::error::{channel}: {exc}', flush=True)
             failures.append(channel)
     if failures:
