@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 import time
 import urllib.error
 import urllib.request
@@ -49,6 +50,16 @@ def put(key, data, digest, filename=None):
     headers = {'x-cos-meta-sha256': digest, 'Cache-Control': 'no-cache',
                'Content-MD5': base64.b64encode(hashlib.md5(data).digest()).decode(),
                'Content-Type': 'application/json; charset=utf-8'}
+    if not filename:
+        # Only sign validated manifests. Bind the channel/path too, so the
+        # nightly feed cannot be replayed at the stable URL.
+        headers['x-cos-meta-ed25519'] = subprocess.check_output(['node', '-e', '''
+            const crypto = require('node:crypto');
+            const seed = Buffer.from(process.env.DESKTOP_SIGNING_SEED, 'base64');
+            const key = crypto.createPrivateKey({format:'der', type:'pkcs8',
+              key: Buffer.concat([Buffer.from('302e020100300506032b657004220420','hex'), seed])});
+            process.stdout.write(crypto.sign(null, require('fs').readFileSync(0), key).toString('base64'));
+        '''], input=key.encode() + b'\n' + data).decode()
     if filename:
         headers.update({'Content-Disposition': f'attachment; filename="{filename}"',
                         'Content-Type': 'application/octet-stream'})
@@ -94,7 +105,8 @@ def sync(channel, filename, blob):
             raise
         current = {}
     # Recheck all objects daily, even when no new commit arrived.
-    if current.get('cos_source') == blob and time.time() - current.get('cos_checked', 0) < 86400:
+    if (current.get('cos_source') == blob and current.get('cos_signed') == 1
+            and time.time() - current.get('cos_checked', 0) < 86400):
         print(f'{channel} up to date')
         return
     feed = json.loads(base64.b64decode(github('git/blobs/' + blob)['content']))
@@ -130,7 +142,12 @@ def sync(channel, filename, blob):
         a['cos_path'] = f'{channel}/{slot}/{target}'
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         list(pool.map(upload, full + patches))
-    feed.update(cos_slot=slot, cos_source=blob, cos_checked=int(time.time()))
+    feed.update(cos_slot=slot, cos_source=blob, cos_checked=int(time.time()), cos_signed=1)
+    if channel == 'stable':
+        # A small index for website requests from overseas Cloudflare PoPs.
+        latest = {k: entry[k] for k in ('tag', 'assets', 'published_at', 'html_url')}
+        small = json.dumps({'repo': REPO, 'latest_tag': tag, 'releases': [latest]}, separators=(',', ':')).encode()
+        put(ROOT + 'updates/latest.json', small, sha256_hex(small))
     data = json.dumps(feed, ensure_ascii=False, separators=(',', ':')).encode()
     put(key, data, sha256_hex(data))
     print(f"Published {channel} {tag}: {len(full)} installers and {len(patches)} patches")
