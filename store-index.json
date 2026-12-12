@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T11:07:34Z",
+  "updated_at": "2026-12-12T11:12:28Z",
   "apps": [
     {
       "app": "blockmd",
@@ -403,19 +403,19 @@
         "zh": "自定义图标",
         "en": "Custom Icons"
       },
-      "version": "1.0.17",
+      "version": "1.0.22",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-file-icons",
       "summary": {
         "zh": "像 Notion 一样给笔记本、文件夹和笔记换上多彩小图标，在侧栏一眼认出它们",
         "en": "Give notebooks, folders, and notes custom icons and colors like Notion so you spot them fast"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.17/block-file-icons-v1.0.17.tar.gz",
-      "sha256": "b4930fb233c051096d1f83c216dd9ed721c802f7e542644b3bc426671e3db021",
+      "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.22/block-file-icons-v1.0.22.tar.gz",
+      "sha256": "3eccd15bf23ad316d8ed3af118f1c664b0478ae74624187ab93be3e0b076df30",
       "downloads": 131,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-08T08:28:05Z",
+      "updated_at": "2026-12-12T11:12:13Z",
       "permissions": [
         "storage",
         "ui:sidebar"
@@ -426,17 +426,17 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M5 4.25H13.5L17.75 8.5V18.25A1.5 1.5 0 0 1 16.25 19.75H5A1.5 1.5 0 0 1 3.5 18.25V5.75A1.5 1.5 0 0 1 5 4.25Z"
+          "M16.65 10.6V8.15L11.35 2.85H5.5Q2.85 2.85 2.85 5.5V18.5Q2.85 21.15 5.5 21.15H13.9Q16.65 21.15 16.65 18.5V10.6Z"
         ],
         "stroke_paths": [
-          "M5 4.25H13.5L17.75 8.5V18.25A1.5 1.5 0 0 1 16.25 19.75H5A1.5 1.5 0 0 1 3.5 18.25V5.75A1.5 1.5 0 0 1 5 4.25Z",
-          "M13.5 4.25V8.5H17.75",
-          "M7 12.25H12",
-          "M7 15.5H10.5"
+          "M16.65 10.6V8.15L11.35 2.85H5.5Q2.85 2.85 2.85 5.5V18.5Q2.85 21.15 5.5 21.15H13.9Q16.65 21.15 16.65 18.5",
+          "M6.5 12.15H11.25M6.5 15.95H9.5"
         ],
         "accent_paths": [
-          "M18.25 12.25V16.75M16 14.5H20.5",
-          "M18.25 4.25L18.85 5.65L20.25 6.25L18.85 6.85L18.25 8.25L17.65 6.85L16.25 6.25L17.65 5.65Z"
+          "M14.75 14.6h6.6M18.05 11.3v6.6"
+        ],
+        "accent_fill_paths": [
+          "M19.55 2.25q0.476 2.324 2.8 2.8q-2.324 0.476 -2.8 2.8q-0.476 -2.324 -2.8 -2.8q2.324 -0.476 2.8 -2.8Z"
         ]
       },
       "category": "appearance",
@@ -452,6 +452,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-file-icons.json",
       "changelog": [
+        {
+          "version": "1.0.22",
+          "tag": "v1.0.22",
+          "published_at": "2026-12-12T11:12:13Z",
+          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.22",
+          "zh": {
+            "improvements": [
+              "图标：重新绘制了文件图标和插件标识，已设置的图标和颜色保持不变。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Icons: File icons and the plugin logo have been redrawn, and your existing icon selections and colors are kept."
+            ]
+          }
+        },
         {
           "version": "1.0.17",
           "tag": "v1.0.17",
@@ -529,22 +545,6 @@
               "The plugin no longer requests exempt storage and UI permissions.",
               "The README now includes animated demonstrations of the icon picker.",
               "The plugin now runs block icon features in the built-in JavaScript sandbox."
-            ]
-          }
-        },
-        {
-          "version": "1.0.3",
-          "tag": "v1.0.3",
-          "published_at": "2026-11-23T18:28:51Z",
-          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.3",
-          "zh": {
-            "other": [
-              "本次为维护版本，没有面向用户的变化。"
-            ]
-          },
-          "en": {
-            "other": [
-              "This is a maintenance release with no user-facing changes."
             ]
           }
         }

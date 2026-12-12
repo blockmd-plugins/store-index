@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-file-icons",
   "repo": "blockmd-plugins/block-file-icons",
-  "updated_at": "2026-12-12T11:07:34Z",
-  "latest_version": "1.0.17",
+  "updated_at": "2026-12-12T11:12:28Z",
+  "latest_version": "1.0.22",
   "releases": [
+    {
+      "version": "1.0.22",
+      "tag": "v1.0.22",
+      "published_at": "2026-12-12T11:12:13Z",
+      "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.22",
+      "zh": {
+        "improvements": [
+          "图标：重新绘制了文件图标和插件标识，已设置的图标和颜色保持不变。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Icons: File icons and the plugin logo have been redrawn, and your existing icon selections and colors are kept."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Icons: File icons and the plugin logo have been redrawn, and your existing icon selections and colors are kept.\n\n---\n\n## 中文\n\n### 改进\n\n- 图标：重新绘制了文件图标和插件标识，已设置的图标和颜色保持不变。"
+    },
     {
       "version": "1.0.17",
       "tag": "v1.0.17",
