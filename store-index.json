@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T14:05:47Z",
+  "updated_at": "2026-12-12T18:03:23Z",
   "apps": [
     {
       "app": "blockmd",
@@ -769,19 +769,19 @@
         "zh": "海洋",
         "en": "Ocean"
       },
-      "version": "1.0.7",
+      "version": "1.0.8",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-ocean",
       "summary": {
         "zh": "让黑猫陪你看海。昼夜插画、侧栏海浪和空白页操作可单独开关，也可选海洋蓝、青野绿或陶土橙的纯色样式。",
         "en": "Write by the sea with a black cat. Toggle day and night art, waves and start page actions, or choose a plain Ocean, Meadow or Clay palette."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.7/block-ocean-v1.0.7.tar.gz",
-      "sha256": "d9d6085b337d3d96efdcaabb1917f222982664380f1c6a1b8628cce64b991a7b",
+      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.8/block-ocean-v1.0.8.tar.gz",
+      "sha256": "d82021ac6551e6c0b6a76e750fb885ba047266d6c8c6a58b309717ad4a814dc4",
       "downloads": 17,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T14:04:51Z",
+      "updated_at": "2026-12-12T18:02:06Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -810,6 +810,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-ocean.json",
       "changelog": [
+        {
+          "version": "1.0.8",
+          "tag": "v1.0.8",
+          "published_at": "2026-12-12T18:02:06Z",
+          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.8",
+          "zh": {
+            "new": [
+              "应用商店：海洋主题新增灯塔与海浪轮播图。"
+            ]
+          },
+          "en": {
+            "new": [
+              "App Store: The Ocean theme now includes a carousel of lighthouse and wave images."
+            ]
+          }
+        },
         {
           "version": "1.0.7",
           "tag": "v1.0.7",
@@ -879,22 +895,6 @@
           "en": {
             "improvements": [
               "Settings: The Sea Salt Blue selection path has been updated, and the legacy entry and glass shell are now clearly labeled."
-            ]
-          }
-        },
-        {
-          "version": "1.0.2",
-          "tag": "v1.0.2",
-          "published_at": "2026-12-12T11:34:09Z",
-          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.2",
-          "zh": {
-            "improvements": [
-              "主题：重新启用海洋时，会直接恢复上次使用的样式和强调色。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "Themes: Re-enabling Ocean now restores your last used style and accent color right away."
             ]
           }
         }
@@ -1699,5 +1699,8 @@
         }
       ]
     }
-  ]
+  ],
+  "bundled_downloads": {
+    "block-collab": 0
+  }
 }

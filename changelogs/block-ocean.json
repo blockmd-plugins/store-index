@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-12T14:05:47Z",
-  "latest_version": "1.0.7",
+  "updated_at": "2026-12-12T18:03:23Z",
+  "latest_version": "1.0.8",
   "releases": [
+    {
+      "version": "1.0.8",
+      "tag": "v1.0.8",
+      "published_at": "2026-12-12T18:02:06Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.8",
+      "zh": {
+        "new": [
+          "应用商店：海洋主题新增灯塔与海浪轮播图。"
+        ]
+      },
+      "en": {
+        "new": [
+          "App Store: The Ocean theme now includes a carousel of lighthouse and wave images."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- App Store: The Ocean theme now includes a carousel of lighthouse and wave images.\n\n---\n\n## 中文\n\n### 新功能\n\n- 应用商店：海洋主题新增灯塔与海浪轮播图。"
+    },
     {
       "version": "1.0.7",
       "tag": "v1.0.7",
