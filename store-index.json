@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T18:03:23Z",
+  "updated_at": "2026-12-12T19:05:44Z",
   "apps": [
     {
       "app": "blockmd",
@@ -978,19 +978,19 @@
         "zh": "同步",
         "en": "Sync"
       },
-      "version": "1.4.157",
+      "version": "1.4.159",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-sync",
       "summary": {
         "zh": "把笔记自动同步到自有云盘、WebDAV 网盘或 Git 仓库，无需买会员",
         "en": "Auto-sync notes to your own cloud folder, WebDAV, or Git repo with no extra subscription"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-sync/releases/download/v1.4.157/block-sync-v1.4.157.tar.gz",
-      "sha256": "4f3960cf5d203eb285e800f23542ab9aa1cbf7869fb1858ed01c998b51c663aa",
+      "download_url": "https://github.com/blockmd-plugins/block-sync/releases/download/v1.4.159/block-sync-v1.4.159.tar.gz",
+      "sha256": "be31a3f238a26f72fb67e398bcf9e48ee62ce4101ee96a5b4fbda0092aaca61f",
       "downloads": 1281,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T11:29:19Z",
+      "updated_at": "2026-12-12T19:05:23Z",
       "permissions": [
         "storage",
         "notes:read",
@@ -1069,6 +1069,22 @@
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-sync.json",
       "changelog": [
         {
+          "version": "1.4.159",
+          "tag": "v1.4.159",
+          "published_at": "2026-12-12T19:05:23Z",
+          "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.159",
+          "zh": {
+            "fixes": [
+              "同步日志：备份现在只保存在应用数据目录中，之前保存在子文件夹里的历史备份会自动迁移到该目录。"
+            ]
+          },
+          "en": {
+            "fixes": [
+              "Sync Log: Backups are now stored only in the app's data folder, and older backups saved in subfolders are moved there automatically."
+            ]
+          }
+        },
+        {
           "version": "1.4.157",
           "tag": "v1.4.157",
           "published_at": "2026-12-12T11:29:19Z",
@@ -1137,22 +1153,6 @@
           "en": {
             "improvements": [
               "Sync now uses a simpler commit-then-push flow for Git, migrates paths at startup, and verifies the mirror root before syncing."
-            ]
-          }
-        },
-        {
-          "version": "1.4.145",
-          "tag": "v1.4.145",
-          "published_at": "2026-11-27T20:57:01Z",
-          "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.145",
-          "zh": {
-            "fixes": [
-              "同步现在会校验 Git 仓库和镜像目录的根路径，重置尚未推送的 Git 提交，更新未经验证的同步基准，并隔离文件重命名迁移流程。"
-            ]
-          },
-          "en": {
-            "fixes": [
-              "Sync now validates the configured Git and mirror roots, resets unpushed Git commits, refreshes unverified sync baselines, and keeps file rename migrations isolated."
             ]
           }
         }
