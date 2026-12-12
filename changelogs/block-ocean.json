@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-12T11:41:52Z",
-  "latest_version": "1.0.3",
+  "updated_at": "2026-12-12T13:08:25Z",
+  "latest_version": "1.0.4",
   "releases": [
+    {
+      "version": "1.0.4",
+      "tag": "v1.0.4",
+      "published_at": "2026-12-12T13:06:13Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.4",
+      "zh": {
+        "new": [
+          "主题：保留当前配色，直接显示昼夜海景，并可单独开关图标、插画、海浪和空白页操作。"
+        ]
+      },
+      "en": {
+        "new": [
+          "Themes: Day and night ocean scenes now display directly with your current palette, and icons, illustrations, waves, and start page actions can each be toggled separately."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- Themes: Day and night ocean scenes now display directly with your current palette, and icons, illustrations, waves, and start page actions can each be toggled separately.\n\n---\n\n## 中文\n\n### 新功能\n\n- 主题：保留当前配色，直接显示昼夜海景，并可单独开关图标、插画、海浪和空白页操作。"
+    },
     {
       "version": "1.0.3",
       "tag": "v1.0.3",
