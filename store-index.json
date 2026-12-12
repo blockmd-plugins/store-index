@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T13:08:25Z",
+  "updated_at": "2026-12-12T13:58:35Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.53/block-canvas-dots-v1.2.53.tar.gz",
       "sha256": "737a46ecd4da91d7e3954115eb023d673d958c2f184a2c68bb7409fae525d947",
-      "downloads": 262,
+      "downloads": 263,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:21Z",
@@ -247,7 +247,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.48/block-tarot-v1.0.48.tar.gz",
       "sha256": "203668ef016c4390833142c31df1657fd07843cbc7ee309afea22b0a8eab9aae",
-      "downloads": 233,
+      "downloads": 234,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:32:34Z",
@@ -403,7 +403,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.23/block-file-icons-v1.0.23.tar.gz",
       "sha256": "1979a7f42d6a3dfc0c4dae273a104ba3cdb6b0ed6f9da951532be2179a711625",
-      "downloads": 150,
+      "downloads": 151,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:52Z",
@@ -541,7 +541,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.16/block-warm-paper-v1.0.16.tar.gz",
       "sha256": "5b573206d7e2f19eef271b4a20f82fd01d070e50a9719290cb301c395ad51ae8",
-      "downloads": 91,
+      "downloads": 92,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:57Z",
@@ -681,7 +681,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.12/block-solid-shell-v1.0.12.tar.gz",
       "sha256": "00251b9ab11ba8910c0c958c1f8038ef022c9da475d80f3101138659fe209ed7",
-      "downloads": 46,
+      "downloads": 47,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:30:05Z",
@@ -769,19 +769,19 @@
         "zh": "海洋",
         "en": "Ocean"
       },
-      "version": "1.0.4",
+      "version": "1.0.6",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-ocean",
       "summary": {
         "zh": "让黑猫陪你看海。昼夜插画、侧栏海浪和空白页操作可单独开关，也可选海洋蓝、青野绿或陶土橙的纯色样式。",
         "en": "Write by the sea with a black cat. Toggle day and night art, waves and start page actions, or choose a plain Ocean, Meadow or Clay palette."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.4/block-ocean-v1.0.4.tar.gz",
-      "sha256": "113ee8f03bf02d14b3644593fc4a2f396b11213aeffa6fcf2d0346fd41bc5c8e",
-      "downloads": 13,
+      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.6/block-ocean-v1.0.6.tar.gz",
+      "sha256": "02c5f7dc8d33ae6568dec389cc032601ee90f69f8d2ba69d8b5264ec79c5544a",
+      "downloads": 17,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T13:06:13Z",
+      "updated_at": "2026-12-12T13:56:52Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -810,6 +810,30 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-ocean.json",
       "changelog": [
+        {
+          "version": "1.0.6",
+          "tag": "v1.0.6",
+          "published_at": "2026-12-12T13:56:52Z",
+          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.6",
+          "zh": {
+            "new": [
+              "主题：新增海盐蓝纯色配色，可与原有的海洋蓝、青野绿、陶土橙一并选择。",
+              "主题：新增随昼夜变化的动态海景，应用原有的强调色保持不变。"
+            ],
+            "other": [
+              "发版流程：放宽了更新说明的格式校验，常见的格式问题会自动清理。"
+            ]
+          },
+          "en": {
+            "new": [
+              "Themes: A new Sea Salt Blue plain palette is available alongside the existing Ocean, Meadow and Clay options.",
+              "Themes: A dynamic seascape now changes with the time of day, and the app's accent color stays unchanged."
+            ],
+            "other": [
+              "Release: The release notes check is more lenient, and common formatting issues are cleaned up automatically."
+            ]
+          }
+        },
         {
           "version": "1.0.4",
           "tag": "v1.0.4",
@@ -892,7 +916,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 86,
+      "downloads": 87,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -1338,7 +1362,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.49/block-poop-everywhere-v1.0.49.tar.gz",
       "sha256": "f46e1e1263267f96d5d2eecf9fd36c6f9da3d5e982c33e4bcd7d64072081b3ef",
-      "downloads": 221,
+      "downloads": 222,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:27Z",
@@ -1537,7 +1561,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.26/block-copy-path-v1.0.26.tar.gz",
       "sha256": "e8bb90334a3c51cda4fafd5f9ab44e3941833a916bf62a223d3d5f62890aecdf",
-      "downloads": 179,
+      "downloads": 180,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:25Z",

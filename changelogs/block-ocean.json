@@ -3,9 +3,34 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-12T13:08:25Z",
-  "latest_version": "1.0.4",
+  "updated_at": "2026-12-12T13:58:35Z",
+  "latest_version": "1.0.6",
   "releases": [
+    {
+      "version": "1.0.6",
+      "tag": "v1.0.6",
+      "published_at": "2026-12-12T13:56:52Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.6",
+      "zh": {
+        "new": [
+          "主题：新增海盐蓝纯色配色，可与原有的海洋蓝、青野绿、陶土橙一并选择。",
+          "主题：新增随昼夜变化的动态海景，应用原有的强调色保持不变。"
+        ],
+        "other": [
+          "发版流程：放宽了更新说明的格式校验，常见的格式问题会自动清理。"
+        ]
+      },
+      "en": {
+        "new": [
+          "Themes: A new Sea Salt Blue plain palette is available alongside the existing Ocean, Meadow and Clay options.",
+          "Themes: A dynamic seascape now changes with the time of day, and the app's accent color stays unchanged."
+        ],
+        "other": [
+          "Release: The release notes check is more lenient, and common formatting issues are cleaned up automatically."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- Themes: A new Sea Salt Blue plain palette is available alongside the existing Ocean, Meadow and Clay options.\n- Themes: A dynamic seascape now changes with the time of day, and the app's accent color stays unchanged.\n\n### Other\n\n- Release: The release notes check is more lenient, and common formatting issues are cleaned up automatically.\n\n---\n\n## 中文\n\n### 新功能\n\n- 主题：新增海盐蓝纯色配色，可与原有的海洋蓝、青野绿、陶土橙一并选择。\n- 主题：新增随昼夜变化的动态海景，应用原有的强调色保持不变。\n\n### 其他\n\n- 发版流程：放宽了更新说明的格式校验，常见的格式问题会自动清理。"
+    },
     {
       "version": "1.0.4",
       "tag": "v1.0.4",
