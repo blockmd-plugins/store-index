@@ -3,6 +3,7 @@
 
 import hashlib
 import hmac
+import io
 import json
 import os
 import sys
@@ -64,7 +65,10 @@ def cos_request(host: str, secret_id: str, secret_key: str, method: str, key: st
             time.sleep(2 ** attempt)
         # Re-sign each attempt so a long backoff never outlives the signature.
         headers["Authorization"] = cos_sign(secret_id, secret_key, method, clean_key, host, query=query)
-        req = urllib.request.Request(url, data=body, headers=headers, method=method)
+        # urllib otherwise calls sendall once for the entire file. Keep the
+        # socket timeout as an inactivity limit instead of a whole-body limit.
+        payload = io.BytesIO(body) if body and len(body) > 65536 else body
+        req = urllib.request.Request(url, data=payload, headers=headers, method=method)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 if read_xml:

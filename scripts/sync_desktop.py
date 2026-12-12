@@ -48,7 +48,7 @@ def github(path):
     return json.loads(get(path, 4 << 20, api=True))
 
 
-PART_SIZE = 2 << 20
+PART_SIZE = 1 << 20
 
 
 def md5(data):
@@ -69,7 +69,7 @@ def multipart(key, data, headers):
         for number, pos in enumerate(range(0, len(data), PART_SIZE), 1):
             part = data[pos:pos + PART_SIZE]
             _, result = cos_request(*COS, 'PUT', key, part, {'Content-MD5': md5(part),
-                'Content-Type': 'application/octet-stream'}, query={**query, 'partNumber': number}, timeout=25)
+                'Content-Type': 'application/octet-stream'}, query={**query, 'partNumber': number}, timeout=20, attempts=3)
             item = ET.SubElement(manifest, 'Part')
             ET.SubElement(item, 'PartNumber').text = str(number)
             ET.SubElement(item, 'ETag').text = result['etag']
