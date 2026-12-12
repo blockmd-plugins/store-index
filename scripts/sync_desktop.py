@@ -6,7 +6,9 @@ import json
 import os
 from pathlib import Path
 import re
+import signal
 import subprocess
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -49,6 +51,7 @@ def github(path):
 
 
 PART_SIZE = 1 << 20
+STOP = threading.Event()
 
 
 def md5(data):
@@ -67,6 +70,8 @@ def multipart(key, data, headers):
     try:
         manifest = ET.Element('CompleteMultipartUpload')
         for number, pos in enumerate(range(0, len(data), PART_SIZE), 1):
+            if STOP.is_set():
+                raise InterruptedError('mirror sync stopping')
             part = data[pos:pos + PART_SIZE]
             _, result = cos_request(*COS, 'PUT', key, part, {'Content-MD5': md5(part),
                 'Content-Type': 'application/octet-stream'}, query={**query, 'partNumber': number}, timeout=20, attempts=3)
@@ -121,6 +126,8 @@ def matches(key, digest, size):
 
 
 def upload(asset):
+    if STOP.is_set():
+        raise InterruptedError('mirror sync stopping')
     key = ROOT + asset['cos_path']
     size, digest = asset['size'], asset['sha256']
     if matches(key, digest, size):
@@ -209,8 +216,11 @@ def sync(channel, filename, blob):
             raise ValueError(f'invalid asset {name}')
         target = name if i < len(full) else f'delta-{i - len(full)}.bpatch'
         a['cos_path'] = f'{channel}/{slot}/{target}'
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+    # Bound memory and allow independent uploads to progress on slow links.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         list(pool.map(upload, full + patches))
+    if STOP.is_set():
+        raise InterruptedError('mirror sync stopping')
     feed.update(cos_slot=slot, cos_source=blob, cos_checked=int(time.time()), cos_signed=1)
     data = json.dumps(feed, ensure_ascii=False, separators=(',', ':')).encode()
     put(key, data, sha256_hex(data))
@@ -225,6 +235,8 @@ def sync(channel, filename, blob):
 
 
 if __name__ == '__main__':
+    for sig in (signal.SIGTERM, signal.SIGINT):
+        signal.signal(sig, lambda *_: STOP.set())
     files = {f['name']: f['sha'] for f in github('contents/updates?ref=main')}
     failures = []
     # Don't let a stalled trans-Pacific connection hold up the other channel.
