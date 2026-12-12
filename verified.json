@@ -7,5 +7,6 @@
   "block-copy-path": "blockmd-plugins/block-copy-path",
   "block-file-icons": "blockmd-plugins/block-file-icons",
   "block-warm-paper": "blockmd-plugins/block-warm-paper",
+  "block-ocean": "blockmd-plugins/block-ocean",
   "block-solid-shell": "blockmd-plugins/block-solid-shell"
 }
