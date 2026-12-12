@@ -3,9 +3,28 @@
   "schema_version": 1,
   "id": "block-warm-paper",
   "repo": "blockmd-plugins/block-warm-paper",
-  "updated_at": "2026-12-12T19:55:09Z",
-  "latest_version": "1.0.16",
+  "updated_at": "2026-12-12T20:41:24Z",
+  "latest_version": "1.0.19",
   "releases": [
+    {
+      "version": "1.0.19",
+      "tag": "v1.0.19",
+      "published_at": "2026-12-12T20:40:14Z",
+      "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.19",
+      "zh": {
+        "improvements": [
+          "外观设置：主题选项会跟随当前的浅色或深色模式，使用对应的配色。",
+          "主题设置：切换配色时，所选配色会自动保存在插件中。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Appearance Settings: Theme options now follow the current light or dark mode color scheme.",
+          "Theme Settings: Your palette choice is now saved within the plugin when you switch color schemes."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Appearance Settings: Theme options now follow the current light or dark mode color scheme.\n- Theme Settings: Your palette choice is now saved within the plugin when you switch color schemes.\n\n---\n\n## 中文\n\n### 改进\n\n- 外观设置：主题选项会跟随当前的浅色或深色模式，使用对应的配色。\n- 主题设置：切换配色时，所选配色会自动保存在插件中。"
+    },
     {
       "version": "1.0.16",
       "tag": "v1.0.16",

@@ -3,9 +3,32 @@
   "schema_version": 1,
   "id": "block-solid-shell",
   "repo": "blockmd-plugins/block-solid-shell",
-  "updated_at": "2026-12-12T19:55:09Z",
-  "latest_version": "1.0.12",
+  "updated_at": "2026-12-12T20:41:24Z",
+  "latest_version": "1.0.15",
   "releases": [
+    {
+      "version": "1.0.15",
+      "tag": "v1.0.15",
+      "published_at": "2026-12-12T20:40:10Z",
+      "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.15",
+      "zh": {
+        "improvements": [
+          "外观设置：主题选项会跟随当前的浅色或深色模式，显示对应的配色。"
+        ],
+        "fixes": [
+          "主题：切换配色时，所选配色会同步保存在插件中。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Appearance: Theme options now follow the current light or dark mode palette."
+        ],
+        "fixes": [
+          "Themes: Switching palettes now saves your choice to the plugin."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Appearance: Theme options now follow the current light or dark mode palette.\n\n### Fixes\n\n- Themes: Switching palettes now saves your choice to the plugin.\n\n---\n\n## 中文\n\n### 改进\n\n- 外观设置：主题选项会跟随当前的浅色或深色模式，显示对应的配色。\n\n### 修复\n\n- 主题：切换配色时，所选配色会同步保存在插件中。"
+    },
     {
       "version": "1.0.12",
       "tag": "v1.0.12",

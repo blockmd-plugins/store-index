@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T19:55:09Z",
+  "updated_at": "2026-12-12T20:41:24Z",
   "apps": [
     {
       "app": "blockmd",
@@ -532,19 +532,19 @@
         "zh": "温暖纸质",
         "en": "Warm Paper"
       },
-      "version": "1.0.16",
+      "version": "1.0.19",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-warm-paper",
       "summary": {
         "zh": "将写作界面换上柔和的暖纸底色与暖陶土点缀，提供经典暖纸与柔光书纸两款纸面色调，久写更护眼",
         "en": "Wrap your editor in warm paper tones with terracotta accents, featuring Classic Paper and Soft Book Paper presets for comfortable reading"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.16/block-warm-paper-v1.0.16.tar.gz",
-      "sha256": "5b573206d7e2f19eef271b4a20f82fd01d070e50a9719290cb301c395ad51ae8",
+      "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.19/block-warm-paper-v1.0.19.tar.gz",
+      "sha256": "5c4ccf0256c687094e048053160dd4173dd9285096bf6aa222a7c0088308219d",
       "downloads": 92,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T11:29:57Z",
+      "updated_at": "2026-12-12T20:40:14Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -575,6 +575,24 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-warm-paper.json",
       "changelog": [
+        {
+          "version": "1.0.19",
+          "tag": "v1.0.19",
+          "published_at": "2026-12-12T20:40:14Z",
+          "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.19",
+          "zh": {
+            "improvements": [
+              "外观设置：主题选项会跟随当前的浅色或深色模式，使用对应的配色。",
+              "主题设置：切换配色时，所选配色会自动保存在插件中。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Appearance Settings: Theme options now follow the current light or dark mode color scheme.",
+              "Theme Settings: Your palette choice is now saved within the plugin when you switch color schemes."
+            ]
+          }
+        },
         {
           "version": "1.0.16",
           "tag": "v1.0.16",
@@ -646,22 +664,6 @@
               "The Classic Paper preset now uses a softer warm white for its surface."
             ]
           }
-        },
-        {
-          "version": "1.0.3",
-          "tag": "v1.0.3",
-          "published_at": "2026-12-02T06:31:58Z",
-          "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.3",
-          "zh": {
-            "fixes": [
-              "深色模式现在沿用 Block 原有的深色背景，同时保留陶土强调色。"
-            ]
-          },
-          "en": {
-            "fixes": [
-              "Dark mode now keeps Block’s original dark background while retaining the terracotta accent color."
-            ]
-          }
         }
       ]
     },
@@ -672,19 +674,19 @@
         "zh": "素笺",
         "en": "Vellum"
       },
-      "version": "1.0.12",
+      "version": "1.0.15",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-solid-shell",
       "summary": {
         "zh": "去除玻璃效果，用不透明的侧栏、面板和菜单专注书写。可选柔和与高对比两种风格。",
         "en": "A classic opaque theme with a full-width title bar, solid panels and menus. Choose Soft or High Contrast."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.12/block-solid-shell-v1.0.12.tar.gz",
-      "sha256": "00251b9ab11ba8910c0c958c1f8038ef022c9da475d80f3101138659fe209ed7",
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.15/block-solid-shell-v1.0.15.tar.gz",
+      "sha256": "21415db62669c0ab977e07959e8e3b712cf523321754223cfe0abc6b6ad53c4d",
       "downloads": 47,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T11:30:05Z",
+      "updated_at": "2026-12-12T20:40:10Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -712,6 +714,28 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
       "changelog": [
+        {
+          "version": "1.0.15",
+          "tag": "v1.0.15",
+          "published_at": "2026-12-12T20:40:10Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.15",
+          "zh": {
+            "improvements": [
+              "外观设置：主题选项会跟随当前的浅色或深色模式，显示对应的配色。"
+            ],
+            "fixes": [
+              "主题：切换配色时，所选配色会同步保存在插件中。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Appearance: Theme options now follow the current light or dark mode palette."
+            ],
+            "fixes": [
+              "Themes: Switching palettes now saves your choice to the plugin."
+            ]
+          }
+        },
         {
           "version": "1.0.12",
           "tag": "v1.0.12",
