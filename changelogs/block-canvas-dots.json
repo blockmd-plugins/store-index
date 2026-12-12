@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-canvas-dots",
   "repo": "blockmd-plugins/block-canvas-dots",
-  "updated_at": "2026-12-12T11:24:58Z",
-  "latest_version": "1.2.46",
+  "updated_at": "2026-12-12T11:33:05Z",
+  "latest_version": "1.2.53",
   "releases": [
+    {
+      "version": "1.2.53",
+      "tag": "v1.2.53",
+      "published_at": "2026-12-12T11:29:21Z",
+      "html_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/tag/v1.2.53",
+      "zh": {
+        "improvements": [
+          "图标：点阵与方格纸底纹的图标已更新。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Icons: The dot grid and grid paper icons have been updated."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Icons: The dot grid and grid paper icons have been updated.\n\n---\n\n## 中文\n\n### 改进\n\n- 图标：点阵与方格纸底纹的图标已更新。"
+    },
     {
       "version": "1.2.46",
       "tag": "v1.2.46",

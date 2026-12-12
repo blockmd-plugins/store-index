@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-copy-path",
   "repo": "blockmd-plugins/block-copy-path",
-  "updated_at": "2026-12-12T11:24:58Z",
-  "latest_version": "1.0.19",
+  "updated_at": "2026-12-12T11:33:05Z",
+  "latest_version": "1.0.26",
   "releases": [
+    {
+      "version": "1.0.26",
+      "tag": "v1.0.26",
+      "published_at": "2026-12-12T11:29:25Z",
+      "html_url": "https://github.com/blockmd-plugins/block-copy-path/releases/tag/v1.0.26",
+      "zh": {
+        "improvements": [
+          "右键菜单：更新了复制路径的入口和商店图标。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Context Menu: The Copy Path entry point and store icon have been updated."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Context Menu: The Copy Path entry point and store icon have been updated.\n\n---\n\n## 中文\n\n### 改进\n\n- 右键菜单：更新了复制路径的入口和商店图标。"
+    },
     {
       "version": "1.0.19",
       "tag": "v1.0.19",

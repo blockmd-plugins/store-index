@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-sync",
   "repo": "blockmd-plugins/block-sync",
-  "updated_at": "2026-12-12T11:24:58Z",
-  "latest_version": "1.4.154",
+  "updated_at": "2026-12-12T11:33:05Z",
+  "latest_version": "1.4.157",
   "releases": [
+    {
+      "version": "1.4.157",
+      "tag": "v1.4.157",
+      "published_at": "2026-12-12T11:29:19Z",
+      "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.157",
+      "zh": {
+        "improvements": [
+          "同步入口：同步入口已更新，插件商店中的图标也换成了新版。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Sync Entry: The sync entry point and the plugin store icon have been updated."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Sync Entry: The sync entry point and the plugin store icon have been updated.\n\n---\n\n## 中文\n\n### 改进\n\n- 同步入口：同步入口已更新，插件商店中的图标也换成了新版。"
+    },
     {
       "version": "1.4.154",
       "tag": "v1.4.154",
@@ -406,23 +423,6 @@
         ]
       },
       "body": "## English\n\n### New\n\n- Sync now supports simultaneous synchronization across multiple targets and displays independent real-time progress for each channel.\n\n### Fixes\n\n- Sync now rejects saving configuration changes that would clear the only remaining sync target, preventing all destinations from being accidentally removed.\n\n---\n\n## 中文\n\n### 新功能\n\n- 同步插件现已支持同时向多个目标执行同步，并为各个通道独立显示实时进度。\n\n### 修复\n\n- 同步插件现会在保存设置时拦截清空唯一同步目标的操作，防止所有同步目的地被意外移除。"
-    },
-    {
-      "version": "1.3.102",
-      "tag": "v1.3.102",
-      "published_at": "2026-11-21T09:24:53Z",
-      "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.3.102",
-      "zh": {
-        "other": [
-          "本次为维护版本，没有面向用户的变化。"
-        ]
-      },
-      "en": {
-        "other": [
-          "This is a maintenance release with no user-facing changes."
-        ]
-      },
-      "body": "## English\n\n### Other\n\n- This is a maintenance release with no user-facing changes.\n\n---\n\n## 中文\n\n### 其他\n\n- 本次为维护版本，没有面向用户的变化。"
     }
   ]
 }

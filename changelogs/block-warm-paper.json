@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-warm-paper",
   "repo": "blockmd-plugins/block-warm-paper",
-  "updated_at": "2026-12-12T11:24:58Z",
-  "latest_version": "1.0.11",
+  "updated_at": "2026-12-12T11:33:05Z",
+  "latest_version": "1.0.16",
   "releases": [
+    {
+      "version": "1.0.16",
+      "tag": "v1.0.16",
+      "published_at": "2026-12-12T11:29:57Z",
+      "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.16",
+      "zh": {
+        "improvements": [
+          "图标：纸张折角和书签图标已更新，界面中这两处图标的外观随之变化。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Icons: The page-corner fold and bookmark icons have been updated."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Icons: The page-corner fold and bookmark icons have been updated.\n\n---\n\n## 中文\n\n### 改进\n\n- 图标：纸张折角和书签图标已更新，界面中这两处图标的外观随之变化。"
+    },
     {
       "version": "1.0.11",
       "tag": "v1.0.11",

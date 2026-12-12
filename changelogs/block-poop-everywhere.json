@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-poop-everywhere",
   "repo": "blockmd-plugins/block-poop-everywhere",
-  "updated_at": "2026-12-12T11:24:58Z",
-  "latest_version": "1.0.48",
+  "updated_at": "2026-12-12T11:33:05Z",
+  "latest_version": "1.0.49",
   "releases": [
+    {
+      "version": "1.0.49",
+      "tag": "v1.0.49",
+      "published_at": "2026-12-12T11:29:27Z",
+      "html_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/tag/v1.0.49",
+      "zh": {
+        "improvements": [
+          "图标：顶栏、侧栏和清除操作的图标统一为一致的风格。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Icons: The top bar, sidebar, and clear action icons now share a consistent style."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Icons: The top bar, sidebar, and clear action icons now share a consistent style.\n\n---\n\n## 中文\n\n### 改进\n\n- 图标：顶栏、侧栏和清除操作的图标统一为一致的风格。"
+    },
     {
       "version": "1.0.48",
       "tag": "v1.0.48",

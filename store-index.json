@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T11:24:58Z",
+  "updated_at": "2026-12-12T11:33:05Z",
   "apps": [
     {
       "app": "blockmd",
@@ -97,19 +97,19 @@
         "zh": "编辑器背景",
         "en": "Editor Background"
       },
-      "version": "1.2.46",
+      "version": "1.2.53",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-canvas-dots",
       "summary": {
         "zh": "像纸质点阵手账本一样，给写作区铺上对齐文字的点阵或方格底纹，支持铺满整块编辑区",
         "en": "Give your editor a line-aligned dot or grid paper backdrop, in the text column or full editor"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
-      "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
+      "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.53/block-canvas-dots-v1.2.53.tar.gz",
+      "sha256": "737a46ecd4da91d7e3954115eb023d673d958c2f184a2c68bb7409fae525d947",
       "downloads": 251,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-11-27T20:06:59Z",
+      "updated_at": "2026-12-12T11:29:21Z",
       "permissions": [
         "storage",
         "ui:settings",
@@ -121,21 +121,13 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z"
+          "M6.3 3H17.7Q21 3 21 6.3V17.7Q21 21 17.7 21H6.3Q3 21 3 17.7V6.3Q3 3 6.3 3Z"
         ],
         "stroke_paths": [
-          "M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z",
-          "M8.5 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M12 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M15.5 8.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M8.5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M15.5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M8.5 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M12 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
-          "M15.5 15.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+          "M6.3 3H17.7Q21 3 21 6.3V17.7Q21 21 17.7 21H6.3Q3 21 3 17.7V6.3Q3 3 6.3 3Z"
         ],
-        "accent_paths": [
-          "M12 12m-1.2 0a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+        "accent_fill_paths": [
+          "M6.38 7.55a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0ZM10.83 7.55a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0ZM15.28 7.55a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0ZM6.38 12a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0ZM10.83 12a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0ZM15.28 12a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0ZM6.38 16.45a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0ZM10.83 16.45a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0ZM15.28 16.45a1.17 1.17 0 1 0 2.34 0a1.17 1.17 0 1 0 -2.34 0Z"
         ]
       },
       "category": "appearance",
@@ -155,6 +147,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-canvas-dots.json",
       "changelog": [
+        {
+          "version": "1.2.53",
+          "tag": "v1.2.53",
+          "published_at": "2026-12-12T11:29:21Z",
+          "html_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/tag/v1.2.53",
+          "zh": {
+            "improvements": [
+              "图标：点阵与方格纸底纹的图标已更新。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Icons: The dot grid and grid paper icons have been updated."
+            ]
+          }
+        },
         {
           "version": "1.2.46",
           "tag": "v1.2.46",
@@ -220,22 +228,6 @@
               "The plugin restores storage and interface permissions on older versions of the host application, resolving issues where background settings and controls failed to load or save."
             ]
           }
-        },
-        {
-          "version": "1.2.38",
-          "tag": "v1.2.38",
-          "published_at": "2026-11-24T03:52:54Z",
-          "html_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/tag/v1.2.38",
-          "zh": {
-            "other": [
-              "插件不再申请存储与用户界面的豁免权限，精简了安装与运行所需的系统授权范围。"
-            ]
-          },
-          "en": {
-            "other": [
-              "The plugin no longer requests exempt storage and user interface permissions, reducing the access privileges required during installation and operation."
-            ]
-          }
         }
       ]
     },
@@ -246,19 +238,19 @@
         "zh": "塔罗模式",
         "en": "Tarot Mode"
       },
-      "version": "1.0.42",
+      "version": "1.0.48",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-tarot",
       "summary": {
         "zh": "复古暗金塔罗主题与灵感抽卡工具，为写作换装并附带每日一牌与三张牌阵",
         "en": "Retro dark-gold Tarot theme with daily card prompts and a 3-card spread for writing inspiration"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.42/block-tarot-v1.0.42.tar.gz",
-      "sha256": "74ad2e5f61080f9f46dca0b53fac96dbdb84823f2065c755a0c231e296d204bc",
+      "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.48/block-tarot-v1.0.48.tar.gz",
+      "sha256": "203668ef016c4390833142c31df1657fd07843cbc7ee309afea22b0a8eab9aae",
       "downloads": 223,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-02T12:45:13Z",
+      "updated_at": "2026-12-12T11:32:34Z",
       "permissions": [
         "ui:appearance",
         "events:workspace",
@@ -272,15 +264,16 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M5.5 3.5h13a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19V5a1.5 1.5 0 0 1 1.5-1.5Z"
+          "M7.5 2.9H16.5Q19 2.9 19 5.4V18.6Q19 21.1 16.5 21.1H7.5Q5 21.1 5 18.6V5.4Q5 2.9 7.5 2.9Z"
         ],
         "stroke_paths": [
-          "M5.5 3.5h13a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19V5a1.5 1.5 0 0 1 1.5-1.5Z",
-          "M12 6.8l3.8 5.2-3.8 5.2L8.2 12 12 6.8Z"
+          "M7.5 2.9H16.5Q19 2.9 19 5.4V18.6Q19 21.1 16.5 21.1H7.5Q5 21.1 5 18.6V5.4Q5 2.9 7.5 2.9Z"
         ],
         "accent_paths": [
-          "M12 9.5v5",
-          "M9.5 12h5"
+          "M12 6.35L16.35 12L12 17.65L7.65 12Z"
+        ],
+        "accent_fill_paths": [
+          "M12 9.55q0.4165 2.0335 2.45 2.45q-2.0335 0.4165 -2.45 2.45q-0.4165 -2.0335 -2.45 -2.45q2.0335 -0.4165 2.45 -2.45Z"
         ]
       },
       "category": "appearance",
@@ -308,6 +301,24 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-tarot.json",
       "changelog": [
+        {
+          "version": "1.0.48",
+          "tag": "v1.0.48",
+          "published_at": "2026-12-12T11:32:34Z",
+          "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.48",
+          "zh": {
+            "improvements": [
+              "图标：入口、切换、保存和停止图标统一为一致的线条风格。",
+              "独立窗口：独立窗口现在使用与主界面相同的操作图标。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Icons: The entry, toggle, save, and stop icons now share a consistent line style.",
+              "Standalone Window: The standalone window now uses the same action icons as the main view."
+            ]
+          }
+        },
         {
           "version": "1.0.42",
           "tag": "v1.0.42",
@@ -373,26 +384,6 @@
               "Tarot Mode buttons now use a simpler visual style for a cleaner interface."
             ]
           }
-        },
-        {
-          "version": "1.0.33",
-          "tag": "v1.0.33",
-          "published_at": "2026-12-01T17:27:07Z",
-          "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.33",
-          "zh": {
-            "fixes": [
-              "顶栏现在会避开窗口控制按钮。",
-              "塔罗舞台的间距现在会正确应用内边距设置。",
-              "牌面现在能完整显示在桌面区域内，过大的控件也已缩小。"
-            ]
-          },
-          "en": {
-            "fixes": [
-              "The top bar now stays clear of the window controls.",
-              "Tarot stage spacing now uses the correct inset settings.",
-              "Cards now fit within the table, and oversized controls are smaller."
-            ]
-          }
         }
       ]
     },
@@ -403,19 +394,19 @@
         "zh": "自定义图标",
         "en": "Custom Icons"
       },
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-file-icons",
       "summary": {
         "zh": "像 Notion 一样给笔记本、文件夹和笔记换上多彩小图标，在侧栏一眼认出它们",
         "en": "Give notebooks, folders, and notes custom icons and colors like Notion so you spot them fast"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.22/block-file-icons-v1.0.22.tar.gz",
-      "sha256": "3eccd15bf23ad316d8ed3af118f1c664b0478ae74624187ab93be3e0b076df30",
+      "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.23/block-file-icons-v1.0.23.tar.gz",
+      "sha256": "1979a7f42d6a3dfc0c4dae273a104ba3cdb6b0ed6f9da951532be2179a711625",
       "downloads": 140,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T11:12:13Z",
+      "updated_at": "2026-12-12T11:29:52Z",
       "permissions": [
         "storage",
         "ui:sidebar"
@@ -426,17 +417,17 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M16.65 10.6V8.15L11.35 2.85H5.5Q2.85 2.85 2.85 5.5V18.5Q2.85 21.15 5.5 21.15H13.9Q16.65 21.15 16.65 18.5V10.6Z"
+          "M16.65 9.45V8.15L11.35 2.85H5.5Q2.85 2.85 2.85 5.5V18.5Q2.85 21.15 5.5 21.15H13.9Q16.65 21.15 16.65 19.75Z"
         ],
         "stroke_paths": [
-          "M16.65 10.6V8.15L11.35 2.85H5.5Q2.85 2.85 2.85 5.5V18.5Q2.85 21.15 5.5 21.15H13.9Q16.65 21.15 16.65 18.5",
+          "M16.65 9.45V8.15L11.35 2.85H5.5Q2.85 2.85 2.85 5.5V18.5Q2.85 21.15 5.5 21.15H13.9Q16.65 21.15 16.65 19.75",
           "M6.5 12.15H11.25M6.5 15.95H9.5"
         ],
         "accent_paths": [
-          "M14.75 14.6h6.6M18.05 11.3v6.6"
+          "M14.85 14.6h6.2M17.95 11.5v6.2"
         ],
         "accent_fill_paths": [
-          "M19.55 2.25q0.476 2.324 2.8 2.8q-2.324 0.476 -2.8 2.8q-0.476 -2.324 -2.8 -2.8q2.324 -0.476 2.8 -2.8Z"
+          "M19.65 2.25q0.425 2.075 2.5 2.5q-2.075 0.425 -2.5 2.5q-0.425 -2.075 -2.5 -2.5q2.075 -0.425 2.5 -2.5Z"
         ]
       },
       "category": "appearance",
@@ -452,6 +443,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-file-icons.json",
       "changelog": [
+        {
+          "version": "1.0.23",
+          "tag": "v1.0.23",
+          "published_at": "2026-12-12T11:29:52Z",
+          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.23",
+          "zh": {
+            "improvements": [
+              "图标：调整了加号与折角之间的间距，小尺寸图标显示得更清晰。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Icons: The spacing between the plus sign and the folded corner has been adjusted, so icons are clearer at small sizes."
+            ]
+          }
+        },
         {
           "version": "1.0.22",
           "tag": "v1.0.22",
@@ -515,38 +522,6 @@
               "The plugin store listing now includes a custom icon and featured artwork."
             ]
           }
-        },
-        {
-          "version": "1.0.12",
-          "tag": "v1.0.12",
-          "published_at": "2026-11-27T11:21:02Z",
-          "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.12",
-          "zh": {
-            "new": [
-              "现在可以为每个笔记本选择图标，并在笔记本摘要中查看所选图标。"
-            ],
-            "fixes": [
-              "旧版宿主现在可以使用插件所需的存储和界面权限。"
-            ],
-            "other": [
-              "插件现在不再申请可豁免的存储和界面权限。",
-              "README 现已加入图标选择器的动态演示。",
-              "插件现在通过内置的 JavaScript 沙箱运行区块图标功能。"
-            ]
-          },
-          "en": {
-            "new": [
-              "You can now choose an icon for each notebook and see the selected icon in notebook summaries."
-            ],
-            "fixes": [
-              "Older hosts can now access the storage and UI permissions required by the plugin."
-            ],
-            "other": [
-              "The plugin no longer requests exempt storage and UI permissions.",
-              "The README now includes animated demonstrations of the icon picker.",
-              "The plugin now runs block icon features in the built-in JavaScript sandbox."
-            ]
-          }
         }
       ]
     },
@@ -557,19 +532,19 @@
         "zh": "温暖纸质",
         "en": "Warm Paper"
       },
-      "version": "1.0.11",
+      "version": "1.0.16",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-warm-paper",
       "summary": {
         "zh": "将写作界面换上柔和的暖纸底色与暖陶土点缀，提供经典暖纸与柔光书纸两款纸面色调，久写更护眼",
         "en": "Wrap your editor in warm paper tones with terracotta accents, featuring Classic Paper and Soft Book Paper presets for comfortable reading"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.11/block-warm-paper-v1.0.11.tar.gz",
-      "sha256": "6eac28322231105eb77943ab275eaf1e6899a66bba320efa7ae8030bfaf5223b",
+      "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.16/block-warm-paper-v1.0.16.tar.gz",
+      "sha256": "5b573206d7e2f19eef271b4a20f82fd01d070e50a9719290cb301c395ad51ae8",
       "downloads": 82,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-06T09:24:44Z",
+      "updated_at": "2026-12-12T11:29:57Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -579,16 +554,16 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M5 4.5A1.5 1.5 0 0 1 6.5 3h8.25L19 7.25V19.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-15Z"
+          "M7.5 2.8H14L19.5 8.3V18.2Q19.5 21.2 16.5 21.2H7.5Q4.5 21.2 4.5 18.2V5.8Q4.5 2.8 7.5 2.8Z"
         ],
         "stroke_paths": [
-          "M5 4.5A1.5 1.5 0 0 1 6.5 3h8.25L19 7.25V19.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-15Z",
-          "M14.5 3v4.5H19",
-          "M8.5 11.5h7",
-          "M8.5 15h5"
+          "M7.5 2.8H14L19.5 8.3V18.2Q19.5 21.2 16.5 21.2H7.5Q4.5 21.2 4.5 18.2V5.8Q4.5 2.8 7.5 2.8Z"
         ],
         "accent_paths": [
-          "M14.5 3L19 7.5h-4.5V3Z"
+          "M8.25 11.85H15.65M8.25 15.85H13.2"
+        ],
+        "accent_fill_paths": [
+          "M14 2.8L19.5 8.3H16Q14 8.3 14 6.3Z"
         ]
       },
       "category": "appearance",
@@ -600,6 +575,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-warm-paper.json",
       "changelog": [
+        {
+          "version": "1.0.16",
+          "tag": "v1.0.16",
+          "published_at": "2026-12-12T11:29:57Z",
+          "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.16",
+          "zh": {
+            "improvements": [
+              "图标：纸张折角和书签图标已更新，界面中这两处图标的外观随之变化。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Icons: The page-corner fold and bookmark icons have been updated."
+            ]
+          }
+        },
         {
           "version": "1.0.11",
           "tag": "v1.0.11",
@@ -671,24 +662,6 @@
               "Dark mode now keeps Block’s original dark background while retaining the terracotta accent color."
             ]
           }
-        },
-        {
-          "version": "1.0.0",
-          "tag": "v1.0.0",
-          "published_at": "2026-12-01T15:35:11Z",
-          "html_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/tag/v1.0.0",
-          "zh": {
-            "new": [
-              "新增「温暖纸质」主题插件，提供「经典暖纸」与「柔光书纸」两套暖纸陶土色板，完整适配浅色与深色模式下的全界面元素。",
-              "提供简洁的设置页用于即时切换纸面色调或一键恢复默认，开启插件自动生效，关闭后自动还原。"
-            ]
-          },
-          "en": {
-            "new": [
-              "Added the Warm Paper theme plugin with two warm paper-and-terracotta presets: Classic Paper and Soft Book Paper, supporting both light and dark modes across the entire interface.",
-              "Added a minimal Settings page to switch between paper tones or reset to defaults, applying immediately upon activation and restoring cleanly when disabled."
-            ]
-          }
         }
       ]
     },
@@ -699,19 +672,19 @@
         "zh": "素笺",
         "en": "Vellum"
       },
-      "version": "1.0.11",
+      "version": "1.0.12",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-solid-shell",
       "summary": {
         "zh": "去除玻璃效果，用不透明的侧栏、面板和菜单专注书写。可选柔和与高对比两种风格。",
         "en": "A classic opaque theme with a full-width title bar, solid panels and menus. Choose Soft or High Contrast."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.11/block-solid-shell-v1.0.11.tar.gz",
-      "sha256": "1c7ec2a6dc05678847f45f69d6128f71f39f8370c82947e7bdb72e5589bad036",
-      "downloads": 32,
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.12/block-solid-shell-v1.0.12.tar.gz",
+      "sha256": "00251b9ab11ba8910c0c958c1f8038ef022c9da475d80f3101138659fe209ed7",
+      "downloads": 38,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T11:17:44Z",
+      "updated_at": "2026-12-12T11:30:05Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -721,15 +694,13 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M4.5 5.5A2 2 0 0 1 6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13Z"
+          "M9.1 3V21H6.3Q3 21 3 17.7V6.3Q3 3 6.3 3Z"
         ],
         "stroke_paths": [
-          "M4.5 5.5A2 2 0 0 1 6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13Z",
-          "M9.25 3.5v17",
-          "M4.5 8h15"
+          "M6.3 3H17.7Q21 3 21 6.3V17.7Q21 21 17.7 21H6.3Q3 21 3 17.7V6.3Q3 3 6.3 3ZM9.1 3.2V20.8"
         ],
         "accent_paths": [
-          "M4.5 5.5A2 2 0 0 1 6.5 3.5h2.75V20.5H6.5a2 2 0 0 1-2-2v-13Z"
+          "M3.2 8.85H20.8"
         ]
       },
       "category": "appearance",
@@ -741,6 +712,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
       "changelog": [
+        {
+          "version": "1.0.12",
+          "tag": "v1.0.12",
+          "published_at": "2026-12-12T11:30:05Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.12",
+          "zh": {
+            "improvements": [
+              "图标：窗口图标已更新为新的实心外壳样式。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Icons: The window icon now uses an updated solid-shell design."
+            ]
+          }
+        },
         {
           "version": "1.0.11",
           "tag": "v1.0.11",
@@ -919,19 +906,19 @@
         "zh": "同步",
         "en": "Sync"
       },
-      "version": "1.4.154",
+      "version": "1.4.157",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-sync",
       "summary": {
         "zh": "把笔记自动同步到自有云盘、WebDAV 网盘或 Git 仓库，无需买会员",
         "en": "Auto-sync notes to your own cloud folder, WebDAV, or Git repo with no extra subscription"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-sync/releases/download/v1.4.154/block-sync-v1.4.154.tar.gz",
-      "sha256": "5adeae474cc346b78e7716f2a8041b415bf127ed8827eafd43065aea13cbba69",
+      "download_url": "https://github.com/blockmd-plugins/block-sync/releases/download/v1.4.157/block-sync-v1.4.157.tar.gz",
+      "sha256": "4f3960cf5d203eb285e800f23542ab9aa1cbf7869fb1858ed01c998b51c663aa",
       "downloads": 1281,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-10T14:55:37Z",
+      "updated_at": "2026-12-12T11:29:19Z",
       "permissions": [
         "storage",
         "notes:read",
@@ -951,15 +938,13 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16Z"
+          "M3.95 12a8.05 8.05 0 1 0 16.1 0a8.05 8.05 0 1 0 -16.1 0Z"
         ],
         "stroke_paths": [
-          "M7.5 10.5A5 5 0 0 1 16.2 8.5",
-          "M16.5 13.5A5 5 0 0 1 7.8 15.5"
+          "M4.05 10.1A8.1 8.1 0 0 1 18.45 7.25L19.8 9.35M19.95 13.9A8.1 8.1 0 0 1 5.55 16.75L4.2 14.65"
         ],
         "accent_paths": [
-          "M16.5 5.8V8.8H13.5",
-          "M7.5 18.2V15.2H10.5"
+          "M19.8 4.05V9.35H14.55M4.2 19.95V14.65H9.45"
         ]
       },
       "category": "tools",
@@ -1011,6 +996,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-sync.json",
       "changelog": [
+        {
+          "version": "1.4.157",
+          "tag": "v1.4.157",
+          "published_at": "2026-12-12T11:29:19Z",
+          "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.157",
+          "zh": {
+            "improvements": [
+              "同步入口：同步入口已更新，插件商店中的图标也换成了新版。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Sync Entry: The sync entry point and the plugin store icon have been updated."
+            ]
+          }
+        },
         {
           "version": "1.4.154",
           "tag": "v1.4.154",
@@ -1082,22 +1083,6 @@
               "Sync now validates the configured Git and mirror roots, resets unpushed Git commits, refreshes unverified sync baselines, and keeps file rename migrations isolated."
             ]
           }
-        },
-        {
-          "version": "1.4.144",
-          "tag": "v1.4.144",
-          "published_at": "2026-11-27T20:04:46Z",
-          "html_url": "https://github.com/blockmd-plugins/block-sync/releases/tag/v1.4.144",
-          "zh": {
-            "fixes": [
-              "同步到 Git 时会保护删除操作的推送，合并不完整的同步基线，并检查根目录身份是否符合预期。"
-            ]
-          },
-          "en": {
-            "fixes": [
-              "Sync now guards Git deletion pushes, merges partial sync baselines, and checks that the root identity matches the expected value."
-            ]
-          }
         }
       ]
     },
@@ -1108,19 +1093,19 @@
         "zh": "图床上传",
         "en": "Image Host"
       },
-      "version": "1.2.59",
+      "version": "1.2.66",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-image-host",
       "summary": {
         "zh": "自动把本地图片传到云端图床并换好链接，发博客或换电脑都不裂图",
         "en": "Auto-upload note images to your own cloud storage and swap in live links like PicGo"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-image-host/releases/download/v1.2.59/block-image-host-v1.2.59.tar.gz",
-      "sha256": "90fc7d0fa080e3e9cf329876faa4f63e41af3b6772fcab8e05bd51b0d7f3e3f1",
+      "download_url": "https://github.com/blockmd-plugins/block-image-host/releases/download/v1.2.66/block-image-host-v1.2.66.tar.gz",
+      "sha256": "244f3d6b7daf6585dc1c74638bce190e7174fc3930090f6b53b887c66518ae4e",
       "downloads": 941,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-11-28T06:40:34Z",
+      "updated_at": "2026-12-12T11:29:18Z",
       "permissions": [
         "storage",
         "notes:read",
@@ -1139,16 +1124,16 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Z"
+          "M5.75 4.05H18.25Q21.25 4.05 21.25 7.05V16.95Q21.25 19.95 18.25 19.95H5.75Q2.75 19.95 2.75 16.95V7.05Q2.75 4.05 5.75 4.05Z"
         ],
         "stroke_paths": [
-          "M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Z",
-          "M4.5 16.5l4.2-4.2a1.4 1.4 0 0 1 2 0L14 15.6"
+          "M5.75 4.05H18.25Q21.25 4.05 21.25 7.05V16.95Q21.25 19.95 18.25 19.95H5.75Q2.75 19.95 2.75 16.95V7.05Q2.75 4.05 5.75 4.05ZM3.1 17.65L8.6 12.2L14.1 17.65"
         ],
         "accent_paths": [
-          "M16.5 14V7.5",
-          "M14 10l2.5-2.5L19 10",
-          "M9 9.25a1.25 1.25 0 1 0 0 .01"
+          "M15.7 14.25V7.8M13 10.5L15.7 7.8L18.4 10.5"
+        ],
+        "accent_fill_paths": [
+          "M6.07 8.15a1.33 1.33 0 1 0 2.66 0a1.33 1.33 0 1 0 -2.66 0Z"
         ]
       },
       "category": "edit",
@@ -1197,6 +1182,22 @@
       "beta": true,
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-image-host.json",
       "changelog": [
+        {
+          "version": "1.2.66",
+          "tag": "v1.2.66",
+          "published_at": "2026-12-12T11:29:18Z",
+          "html_url": "https://github.com/blockmd-plugins/block-image-host/releases/tag/v1.2.66",
+          "zh": {
+            "improvements": [
+              "图标：上传入口和菜单栏的图标已更新。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Icons: The upload entry point and the menu bar icon have been updated."
+            ]
+          }
+        },
         {
           "version": "1.2.59",
           "tag": "v1.2.59",
@@ -1270,22 +1271,6 @@
               "The plugin now saves configuration automatically and tests the connection whenever credentials change."
             ]
           }
-        },
-        {
-          "version": "1.2.51",
-          "tag": "v1.2.51",
-          "published_at": "2026-11-27T09:24:12Z",
-          "html_url": "https://github.com/blockmd-plugins/block-image-host/releases/tag/v1.2.51",
-          "zh": {
-            "improvements": [
-              "插件已迁移至应用内置的沙箱环境中运行，提升了图片上传时的稳定性和安全性。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "The plugin now runs in the application's built-in sandbox, improving stability and security during image uploads."
-            ]
-          }
         }
       ]
     },
@@ -1296,19 +1281,19 @@
         "zh": "到处拉屎",
         "en": "Poop Everywhere"
       },
-      "version": "1.0.48",
+      "version": "1.0.49",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-poop-everywhere",
       "summary": {
         "zh": "趣味整蛊彩蛋插件：在顶栏、背景和笔记里到处留痕，玩够一键冲水，兼作官方示例",
         "en": "Playful prank plugin to drop marks across Block and flush them clean, also an official UI showcase"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.48/block-poop-everywhere-v1.0.48.tar.gz",
-      "sha256": "69dafc99e1bcec7a8cd7b26fd433003b2f69d7de4f9044a1bddc1e857083fa17",
+      "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.49/block-poop-everywhere-v1.0.49.tar.gz",
+      "sha256": "f46e1e1263267f96d5d2eecf9fd36c6f9da3d5e982c33e4bcd7d64072081b3ef",
       "downloads": 211,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T11:07:03Z",
+      "updated_at": "2026-12-12T11:29:27Z",
       "permissions": [
         "storage",
         "notes:read",
@@ -1332,14 +1317,13 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M12 3c1.6 1 2.4 2.2 2.2 3.6 1.7.3 2.8 1.4 2.8 2.9 0 .5-.1 1-.4 1.4 1.5.4 2.4 1.5 2.4 2.9 0 .6-.2 1.2-.5 1.7 1 .5 1.5 1.3 1.5 2.3 0 1.6-1.3 2.7-3 2.7H7c-1.7 0-3-1.1-3-2.7 0-1 .5-1.8 1.5-2.3-.3-.5-.5-1.1-.5-1.7 0-1.4.9-2.5 2.4-2.9-.3-.4-.4-.9-.4-1.4 0-1.5 1.1-2.6 2.8-2.9C10.6 5.5 11 4.2 12 3Z"
+          "M10 6.65Q11.2 5.3 10.95 2.75Q15.35 3.7 15 7Q19 7.45 18.25 11.1Q21 12.3 19.55 15.6C22.3 17.5 20.65 21 17.6 21H6.4C3.35 21 1.7 17.5 4.45 15.6Q3 12.3 5.75 11.1Q5.1 7.3 10 6.65Z"
         ],
         "stroke_paths": [
-          "M12 3c1.6 1 2.4 2.2 2.2 3.6 1.7.3 2.8 1.4 2.8 2.9 0 .5-.1 1-.4 1.4 1.5.4 2.4 1.5 2.4 2.9 0 .6-.2 1.2-.5 1.7 1 .5 1.5 1.3 1.5 2.3 0 1.6-1.3 2.7-3 2.7H7c-1.7 0-3-1.1-3-2.7 0-1 .5-1.8 1.5-2.3-.3-.5-.5-1.1-.5-1.7 0-1.4.9-2.5 2.4-2.9-.3-.4-.4-.9-.4-1.4 0-1.5 1.1-2.6 2.8-2.9C10.6 5.5 11 4.2 12 3Z"
+          "M10 6.65Q11.2 5.3 10.95 2.75Q15.35 3.7 15 7Q19 7.45 18.25 11.1Q21 12.3 19.55 15.6C22.3 17.5 20.65 21 17.6 21H6.4C3.35 21 1.7 17.5 4.45 15.6Q3 12.3 5.75 11.1Q5.1 7.3 10 6.65Z"
         ],
         "accent_paths": [
-          "M9.2 10.9h4.2",
-          "M7.4 15.5h6.6"
+          "M5.75 11.1H11.3M13.45 15.6H19.5"
         ]
       },
       "category": "tools",
@@ -1408,6 +1392,22 @@
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-poop-everywhere.json",
       "changelog": [
         {
+          "version": "1.0.49",
+          "tag": "v1.0.49",
+          "published_at": "2026-12-12T11:29:27Z",
+          "html_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/tag/v1.0.49",
+          "zh": {
+            "improvements": [
+              "图标：顶栏、侧栏和清除操作的图标统一为一致的风格。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Icons: The top bar, sidebar, and clear action icons now share a consistent style."
+            ]
+          }
+        },
+        {
           "version": "1.0.48",
           "tag": "v1.0.48",
           "published_at": "2026-12-12T11:07:03Z",
@@ -1470,28 +1470,6 @@
               "The plugin now restores legacy storage and interface permissions, ensuring that all UI elements and saved data function reliably on older versions of the host application."
             ]
           }
-        },
-        {
-          "version": "1.0.36",
-          "tag": "v1.0.36",
-          "published_at": "2026-11-24T03:54:05Z",
-          "html_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/tag/v1.0.36",
-          "zh": {
-            "improvements": [
-              "右上角的通知横幅现已改为显示插件默认图标。"
-            ],
-            "other": [
-              "插件不再申请存储与界面的豁免权限，缩减了运行所需的权限范围。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "Notification banners in the top-right corner now display the default plugin icon."
-            ],
-            "other": [
-              "The plugin no longer requests exempt storage and user interface permissions, reducing the required access scope."
-            ]
-          }
         }
       ]
     },
@@ -1502,19 +1480,19 @@
         "zh": "复制路径",
         "en": "Copy Path"
       },
-      "version": "1.0.19",
+      "version": "1.0.26",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-copy-path",
       "summary": {
         "zh": "像 VS Code 一样一键复制笔记或文件夹路径，方便贴给终端或 AI 助手",
         "en": "Copy a note or folder path in one click like VS Code, ready to paste into terminals or AI"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
-      "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
+      "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.26/block-copy-path-v1.0.26.tar.gz",
+      "sha256": "e8bb90334a3c51cda4fafd5f9ab44e3941833a916bf62a223d3d5f62890aecdf",
       "downloads": 169,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-11-28T06:56:28Z",
+      "updated_at": "2026-12-12T11:29:25Z",
       "permissions": [
         "storage",
         "ui:commands",
@@ -1528,14 +1506,16 @@
       "icon": {
         "view_box": "0 0 24 24",
         "fill_paths": [
-          "M10.25 8.25h7.5a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2h-7.5a2 2 0 0 1-2-2v-7.5a2 2 0 0 1 2-2Z"
+          "M10.05 7.4H18.4Q21.05 7.4 21.05 10.05V18.4Q21.05 21.05 18.4 21.05H10.05Q7.4 21.05 7.4 18.4V10.05Q7.4 7.4 10.05 7.4Z"
         ],
         "stroke_paths": [
-          "M10.25 8.25h7.5a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2h-7.5a2 2 0 0 1-2-2v-7.5a2 2 0 0 1 2-2Z",
-          "M15.75 8.25V5.75a1.5 1.5 0 0 0-1.5-1.5h-8.5a1.5 1.5 0 0 0-1.5 1.5v8.5a1.5 1.5 0 0 0 1.5 1.5h2.5"
+          "M4.75 16.3Q2.95 16.3 2.95 14.4V5.45Q2.95 2.95 5.45 2.95H14.4Q16.3 2.95 16.3 4.75M10.05 7.4H18.4Q21.05 7.4 21.05 10.05V18.4Q21.05 21.05 18.4 21.05H10.05Q7.4 21.05 7.4 18.4V10.05Q7.4 7.4 10.05 7.4Z"
         ],
         "accent_paths": [
-          "M11.5 14h5"
+          "M12.35 17.45L15.65 11.2"
+        ],
+        "accent_fill_paths": [
+          "M16.17 16.65a1.03 1.03 0 1 0 2.06 0a1.03 1.03 0 1 0 -2.06 0Z"
         ]
       },
       "category": "tools",
@@ -1563,6 +1543,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-copy-path.json",
       "changelog": [
+        {
+          "version": "1.0.26",
+          "tag": "v1.0.26",
+          "published_at": "2026-12-12T11:29:25Z",
+          "html_url": "https://github.com/blockmd-plugins/block-copy-path/releases/tag/v1.0.26",
+          "zh": {
+            "improvements": [
+              "右键菜单：更新了复制路径的入口和商店图标。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Context Menu: The Copy Path entry point and store icon have been updated."
+            ]
+          }
+        },
         {
           "version": "1.0.19",
           "tag": "v1.0.19",
@@ -1626,22 +1622,6 @@
           "en": {
             "fixes": [
               "The plugin now restores the required storage and user interface permissions to ensure it runs properly on older versions of the host application."
-            ]
-          }
-        },
-        {
-          "version": "1.0.13",
-          "tag": "v1.0.13",
-          "published_at": "2026-11-24T03:53:44Z",
-          "html_url": "https://github.com/blockmd-plugins/block-copy-path/releases/tag/v1.0.13",
-          "zh": {
-            "other": [
-              "复制路径插件不再申请豁免存储权限或界面权限。"
-            ]
-          },
-          "en": {
-            "other": [
-              "Copy Path no longer requests exempt storage or UI permissions."
             ]
           }
         }

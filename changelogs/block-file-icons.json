@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-file-icons",
   "repo": "blockmd-plugins/block-file-icons",
-  "updated_at": "2026-12-12T11:24:58Z",
-  "latest_version": "1.0.22",
+  "updated_at": "2026-12-12T11:33:05Z",
+  "latest_version": "1.0.23",
   "releases": [
+    {
+      "version": "1.0.23",
+      "tag": "v1.0.23",
+      "published_at": "2026-12-12T11:29:52Z",
+      "html_url": "https://github.com/blockmd-plugins/block-file-icons/releases/tag/v1.0.23",
+      "zh": {
+        "improvements": [
+          "图标：调整了加号与折角之间的间距，小尺寸图标显示得更清晰。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Icons: The spacing between the plus sign and the folded corner has been adjusted, so icons are clearer at small sizes."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Icons: The spacing between the plus sign and the folded corner has been adjusted, so icons are clearer at small sizes.\n\n---\n\n## 中文\n\n### 改进\n\n- 图标：调整了加号与折角之间的间距，小尺寸图标显示得更清晰。"
+    },
     {
       "version": "1.0.22",
       "tag": "v1.0.22",

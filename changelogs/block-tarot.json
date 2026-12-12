@@ -3,9 +3,28 @@
   "schema_version": 1,
   "id": "block-tarot",
   "repo": "blockmd-plugins/block-tarot",
-  "updated_at": "2026-12-12T11:24:58Z",
-  "latest_version": "1.0.42",
+  "updated_at": "2026-12-12T11:33:05Z",
+  "latest_version": "1.0.48",
   "releases": [
+    {
+      "version": "1.0.48",
+      "tag": "v1.0.48",
+      "published_at": "2026-12-12T11:32:34Z",
+      "html_url": "https://github.com/blockmd-plugins/block-tarot/releases/tag/v1.0.48",
+      "zh": {
+        "improvements": [
+          "图标：入口、切换、保存和停止图标统一为一致的线条风格。",
+          "独立窗口：独立窗口现在使用与主界面相同的操作图标。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Icons: The entry, toggle, save, and stop icons now share a consistent line style.",
+          "Standalone Window: The standalone window now uses the same action icons as the main view."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Icons: The entry, toggle, save, and stop icons now share a consistent line style.\n- Standalone Window: The standalone window now uses the same action icons as the main view.\n\n---\n\n## 中文\n\n### 改进\n\n- 图标：入口、切换、保存和停止图标统一为一致的线条风格。\n- 独立窗口：独立窗口现在使用与主界面相同的操作图标。"
+    },
     {
       "version": "1.0.42",
       "tag": "v1.0.42",

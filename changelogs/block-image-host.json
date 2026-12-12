@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-image-host",
   "repo": "blockmd-plugins/block-image-host",
-  "updated_at": "2026-12-12T11:24:58Z",
-  "latest_version": "1.2.59",
+  "updated_at": "2026-12-12T11:33:05Z",
+  "latest_version": "1.2.66",
   "releases": [
+    {
+      "version": "1.2.66",
+      "tag": "v1.2.66",
+      "published_at": "2026-12-12T11:29:18Z",
+      "html_url": "https://github.com/blockmd-plugins/block-image-host/releases/tag/v1.2.66",
+      "zh": {
+        "improvements": [
+          "图标：上传入口和菜单栏的图标已更新。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Icons: The upload entry point and the menu bar icon have been updated."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Icons: The upload entry point and the menu bar icon have been updated.\n\n---\n\n## 中文\n\n### 改进\n\n- 图标：上传入口和菜单栏的图标已更新。"
+    },
     {
       "version": "1.2.59",
       "tag": "v1.2.59",
@@ -306,18 +323,6 @@
         ]
       },
       "body": "## Changes\n\n- chore: mark plugin as beta in manifest (`cd42d3d`)\n- feat: support multi-notebook image scanning, HTML img tags, and action feedback (`a606f4c`)"
-    },
-    {
-      "version": "1.2.9",
-      "tag": "v1.2.9",
-      "published_at": "2026-11-19T10:09:43Z",
-      "html_url": "https://github.com/blockmd-plugins/block-image-host/releases/tag/v1.2.9",
-      "en": {
-        "other": [
-          "feat: streamline image host to 2 cards with unified config save and aligned logs (v1.2.0) (`4a4faa5`)"
-        ]
-      },
-      "body": "## Changes\n\n- feat: streamline image host to 2 cards with unified config save and aligned logs (v1.2.0) (`4a4faa5`)"
     }
   ]
 }
