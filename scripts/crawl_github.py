@@ -824,7 +824,7 @@ def build_index(search_items, prev_dl, blocklist, id_to_repo, repo_to_id, fetch_
                 "summary": m["summary"],
                 "download_url": dl_url,
                 "sha256": sha_hex,
-                "downloads": max(prev_dl.get(pid, 0), gh_downloads),
+                "downloads": prev_dl.get(pid, 0),
                 "stars": int(repo.get("stargazers_count") or 0),
                 "verified": is_verified,
                 "updated_at": updated,
@@ -911,8 +911,6 @@ def fetch_github_repo(repo, now_iso, release_tag=None):
             break
         fetched_any = True
         for r in rels:
-            for ast in r.get("assets", []):
-                gh_downloads += int(ast.get("download_count") or 0)
             if not r.get("draft") and not r.get("prerelease"):
                 if latest is None:
                     latest = r
@@ -1017,12 +1015,26 @@ def write_changelog_files(index, now_iso, out_dir="changelogs"):
 def main():
     blocklist = load_set("blocklist.json")
     id_to_repo, repo_to_id = load_verified_map("verified.json")
-    prev_dl = {}
+    # Freeze the legacy asset counts once. Never add cumulative totals to a
+    # previous crawl or count CDN fetches, retries and release updates.
+    with open("download-baseline.json", encoding="utf-8") as f:
+        baseline = json.load(f)
+    prev_dl = dict(baseline)
     if os.path.exists("store-index.json"):
         with open("store-index.json", encoding="utf-8") as previous:
             previous_index = json.load(previous)
+        prev_dl.update(previous_index.get("bundled_downloads", {}))
         for a in previous_index.get("apps", []) + previous_index.get("system_apps", []):
             prev_dl[a.get("id")] = max(prev_dl.get(a.get("id"), 0), int(a.get("downloads") or 0))
+
+    try:
+        with urllib.request.urlopen("https://block.cooool.top/api/store/installs.json", timeout=12) as response:
+            totals = json.load(response)
+        for pid, count in totals.items():
+            if PLUGIN_ID_RE.fullmatch(pid) and type(count) is int and 0 <= count <= 2**31 - 1:
+                prev_dl[pid] = max(prev_dl.get(pid, 0), baseline.get(pid, 0) + count)
+    except (OSError, ValueError, AttributeError) as exc:
+        print(f"[WARN] keeping previous store counts: {exc}", file=sys.stderr)
 
     search = json.loads(gh_api_get(f"{API}/search/repositories?q=topic:blockmd-plugin+fork:false+archived:false&sort=stars&order=desc&per_page=100"))
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -1037,6 +1049,7 @@ def main():
         now_iso,
     )
     add_system_apps(out, {repo["full_name"].lower(): repo for repo in repositories}, blocklist, now_iso)
+    out["bundled_downloads"] = {"block-collab": prev_dl.get("block-collab", 0)}
     write_changelog_files(out, now_iso)
     tmp_path = "store-index.json.tmp"
     with open(tmp_path, "w", encoding="utf-8") as f:
