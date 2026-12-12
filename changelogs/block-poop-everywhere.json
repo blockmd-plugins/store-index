@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-poop-everywhere",
   "repo": "blockmd-plugins/block-poop-everywhere",
-  "updated_at": "2026-12-12T11:06:40Z",
-  "latest_version": "1.0.41",
+  "updated_at": "2026-12-12T11:07:34Z",
+  "latest_version": "1.0.48",
   "releases": [
+    {
+      "version": "1.0.48",
+      "tag": "v1.0.48",
+      "published_at": "2026-12-12T11:07:03Z",
+      "html_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/tag/v1.0.48",
+      "zh": {
+        "improvements": [
+          "顶栏：现在只保留一个按钮，点击即可标记选中的文字，或在光标处直接插入标记，所有笔记本都可以使用。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Top Bar: The top bar now has a single button. Click it to mark the selected text or insert a mark at the cursor, in every notebook."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Top Bar: The top bar now has a single button. Click it to mark the selected text or insert a mark at the cursor, in every notebook.\n\n---\n\n## 中文\n\n### 改进\n\n- 顶栏：现在只保留一个按钮，点击即可标记选中的文字，或在光标处直接插入标记，所有笔记本都可以使用。"
+    },
     {
       "version": "1.0.41",
       "tag": "v1.0.41",

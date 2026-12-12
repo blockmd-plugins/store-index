@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T11:06:40Z",
+  "updated_at": "2026-12-12T11:07:34Z",
   "apps": [
     {
       "app": "blockmd",
@@ -1214,19 +1214,19 @@
         "zh": "到处拉屎",
         "en": "Poop Everywhere"
       },
-      "version": "1.0.41",
+      "version": "1.0.48",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-poop-everywhere",
       "summary": {
         "zh": "趣味整蛊彩蛋插件：在顶栏、背景和笔记里到处留痕，玩够一键冲水，兼作官方示例",
         "en": "Playful prank plugin to drop marks across Block and flush them clean, also an official UI showcase"
       },
-      "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.41/block-poop-everywhere-v1.0.41.tar.gz",
-      "sha256": "d0f57c09c7d277573ee3f4f621942593be0f4a4b92035e15f4357e53be4f365a",
+      "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.48/block-poop-everywhere-v1.0.48.tar.gz",
+      "sha256": "69dafc99e1bcec7a8cd7b26fd433003b2f69d7de4f9044a1bddc1e857083fa17",
       "downloads": 202,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-11-28T06:06:36Z",
+      "updated_at": "2026-12-12T11:07:03Z",
       "permissions": [
         "storage",
         "notes:read",
@@ -1283,8 +1283,8 @@
           "en": "Export the extension reference guide into your chosen archive folder or Downloads"
         },
         "ui:titlebar": {
-          "zh": "在顶栏放上开关面板、一键留痕和「冲水」按钮，并实时显示数量",
-          "en": "Add board, quick-drop, and flush buttons with live counts to the top bar"
+          "zh": "在顶栏显示一个按钮，点击即可标记选中文字或在光标处留痕，并显示总数",
+          "en": "Show a single top bar button to mark selected text or drop at the cursor, with a live count"
         },
         "ui:commands": {
           "zh": "把留痕和冲水动作放进命令面板、快捷键以及笔记和右键菜单里",
@@ -1325,6 +1325,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-poop-everywhere.json",
       "changelog": [
+        {
+          "version": "1.0.48",
+          "tag": "v1.0.48",
+          "published_at": "2026-12-12T11:07:03Z",
+          "html_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/tag/v1.0.48",
+          "zh": {
+            "improvements": [
+              "顶栏：现在只保留一个按钮，点击即可标记选中的文字，或在光标处直接插入标记，所有笔记本都可以使用。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Top Bar: The top bar now has a single button. Click it to mark the selected text or insert a mark at the cursor, in every notebook."
+            ]
+          }
+        },
         {
           "version": "1.0.41",
           "tag": "v1.0.41",
@@ -1392,17 +1408,6 @@
             ],
             "other": [
               "The plugin no longer requests exempt storage and user interface permissions, reducing the required access scope."
-            ]
-          }
-        },
-        {
-          "version": "1.0.28",
-          "tag": "v1.0.28",
-          "published_at": "2026-11-21T07:39:42Z",
-          "html_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/tag/v1.0.28",
-          "en": {
-            "other": [
-              "chore: simplify status copy and remove redundant counts (`f94ee08`)"
             ]
           }
         }
