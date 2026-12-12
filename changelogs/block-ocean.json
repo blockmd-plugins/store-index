@@ -3,9 +3,28 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-12T19:05:44Z",
-  "latest_version": "1.0.8",
+  "updated_at": "2026-12-12T19:51:34Z",
+  "latest_version": "1.0.10",
   "releases": [
+    {
+      "version": "1.0.10",
+      "tag": "v1.0.10",
+      "published_at": "2026-12-12T19:51:07Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.10",
+      "zh": {
+        "improvements": [
+          "主题：海盐蓝配色已固定，白天与夜晚的海景保持一致，侧栏海景也经过校验，显示更稳定。",
+          "设置页：页面已精简，内容更清爽。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Themes: Sea Salt Blue now uses a fixed color scheme, and the day and night sea scenery stays consistent. The sidebar scenery has also been checked to make sure it displays correctly.",
+          "Settings: The settings page has been simplified."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Themes: Sea Salt Blue now uses a fixed color scheme, and the day and night sea scenery stays consistent. The sidebar scenery has also been checked to make sure it displays correctly.\n- Settings: The settings page has been simplified.\n\n---\n\n## 中文\n\n### 改进\n\n- 主题：海盐蓝配色已固定，白天与夜晚的海景保持一致，侧栏海景也经过校验，显示更稳定。\n- 设置页：页面已精简，内容更清爽。"
+    },
     {
       "version": "1.0.8",
       "tag": "v1.0.8",

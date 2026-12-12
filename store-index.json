@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T19:05:44Z",
+  "updated_at": "2026-12-12T19:51:34Z",
   "apps": [
     {
       "app": "blockmd",
@@ -769,19 +769,19 @@
         "zh": "海洋",
         "en": "Ocean"
       },
-      "version": "1.0.8",
+      "version": "1.0.10",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-ocean",
       "summary": {
-        "zh": "让黑猫陪你看海。昼夜插画、侧栏海浪和空白页操作可单独开关，也可选海洋蓝、青野绿或陶土橙的纯色样式。",
-        "en": "Write by the sea with a black cat. Toggle day and night art, waves and start page actions, or choose a plain Ocean, Meadow or Clay palette."
+        "zh": "让黑猫陪你看海。海盐蓝配色搭配昼夜海景，保留应用的强调色。",
+        "en": "Write by the sea with a black cat. Sea Salt Blue pairs day and night scenery with your app accent."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.8/block-ocean-v1.0.8.tar.gz",
-      "sha256": "d82021ac6551e6c0b6a76e750fb885ba047266d6c8c6a58b309717ad4a814dc4",
+      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.10/block-ocean-v1.0.10.tar.gz",
+      "sha256": "466026e7199b66ce448b60d7f12358d9702d94c17fe08ab25fd417e714347256",
       "downloads": 17,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T18:02:06Z",
+      "updated_at": "2026-12-12T19:51:07Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -810,6 +810,24 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-ocean.json",
       "changelog": [
+        {
+          "version": "1.0.10",
+          "tag": "v1.0.10",
+          "published_at": "2026-12-12T19:51:07Z",
+          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.10",
+          "zh": {
+            "improvements": [
+              "主题：海盐蓝配色已固定，白天与夜晚的海景保持一致，侧栏海景也经过校验，显示更稳定。",
+              "设置页：页面已精简，内容更清爽。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Themes: Sea Salt Blue now uses a fixed color scheme, and the day and night sea scenery stays consistent. The sidebar scenery has also been checked to make sure it displays correctly.",
+              "Settings: The settings page has been simplified."
+            ]
+          }
+        },
         {
           "version": "1.0.8",
           "tag": "v1.0.8",
@@ -879,22 +897,6 @@
           "en": {
             "new": [
               "Themes: Day and night ocean scenes now display directly with your current palette, and icons, illustrations, waves, and start page actions can each be toggled separately."
-            ]
-          }
-        },
-        {
-          "version": "1.0.3",
-          "tag": "v1.0.3",
-          "published_at": "2026-12-12T11:41:36Z",
-          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.3",
-          "zh": {
-            "improvements": [
-              "设置页：海盐蓝的选择路径已更新，旧版入口和玻璃外壳现在有明确标注。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "Settings: The Sea Salt Blue selection path has been updated, and the legacy entry and glass shell are now clearly labeled."
             ]
           }
         }
