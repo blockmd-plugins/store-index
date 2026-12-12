@@ -1,6 +1,11 @@
 name: Mirror Block desktop releases
 on:
   workflow_dispatch:
+    inputs:
+      alternate:
+        description: Use the alternate standard runner network
+        type: boolean
+        default: false
   schedule:
     - cron: '8,23,38,53 * * * *'
 
@@ -12,7 +17,7 @@ concurrency:
 jobs:
   sync:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-24.04
+    runs-on: ${{ (inputs.alternate || github.run_attempt > 1) && 'macos-15' || 'ubuntu-24.04' }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
