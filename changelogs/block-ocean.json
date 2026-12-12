@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-12T19:51:34Z",
-  "latest_version": "1.0.10",
+  "updated_at": "2026-12-12T19:55:09Z",
+  "latest_version": "1.0.11",
   "releases": [
+    {
+      "version": "1.0.11",
+      "tag": "v1.0.11",
+      "published_at": "2026-12-12T19:54:30Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.11",
+      "zh": {
+        "improvements": [
+          "主题：应用主题的提示文字已更新，并移除了已取消的插件管理入口的过时说明。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Themes: The app theme prompt has been updated, and outdated notes about a plugin management entry that is no longer available have been removed."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Themes: The app theme prompt has been updated, and outdated notes about a plugin management entry that is no longer available have been removed.\n\n---\n\n## 中文\n\n### 改进\n\n- 主题：应用主题的提示文字已更新，并移除了已取消的插件管理入口的过时说明。"
+    },
     {
       "version": "1.0.10",
       "tag": "v1.0.10",
