@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T20:41:24Z",
+  "updated_at": "2026-12-12T20:58:16Z",
   "apps": [
     {
       "app": "blockmd",
@@ -674,19 +674,19 @@
         "zh": "素笺",
         "en": "Vellum"
       },
-      "version": "1.0.15",
+      "version": "1.0.16",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-solid-shell",
       "summary": {
-        "zh": "去除玻璃效果，用不透明的侧栏、面板和菜单专注书写。可选柔和与高对比两种风格。",
-        "en": "A classic opaque theme with a full-width title bar, solid panels and menus. Choose Soft or High Contrast."
+        "zh": "在柔和的实心界面和透明模式之间切换，浅色与深色可分别设置。",
+        "en": "Choose soft, solid panels or a translucent window for each light and dark appearance."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.15/block-solid-shell-v1.0.15.tar.gz",
-      "sha256": "21415db62669c0ab977e07959e8e3b712cf523321754223cfe0abc6b6ad53c4d",
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.16/block-solid-shell-v1.0.16.tar.gz",
+      "sha256": "590ed2161ae8730d0bf1212469313066dd7cf6c4b782a05fe1ac15820645fdf0",
       "downloads": 47,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T20:40:10Z",
+      "updated_at": "2026-12-12T20:57:33Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -708,12 +708,40 @@
       "category": "appearance",
       "permission_reasons": {
         "ui:appearance": {
-          "zh": "关闭玻璃效果，并在柔和与高对比两种界面风格之间切换。",
-          "en": "Remove glass effects and switch between Soft and High Contrast."
+          "zh": "切换柔和与透明模式，调整侧栏和面板的外观。",
+          "en": "Switch between Soft and Transparent Mode for the sidebar and panels."
         }
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
       "changelog": [
+        {
+          "version": "1.0.16",
+          "tag": "v1.0.16",
+          "published_at": "2026-12-12T20:57:33Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.16",
+          "zh": {
+            "new": [
+              "外观：可以分别为浅色和深色模式选择透明窗口样式，或继续使用柔和的实心面板。"
+            ],
+            "improvements": [
+              "侧边栏：开启透明模式后，侧边栏和面板会呈现毛玻璃效果。"
+            ],
+            "fixes": [
+              "外观：高对比配色已被新的透明模式取代，界面观感更加柔和。"
+            ]
+          },
+          "en": {
+            "new": [
+              "Appearance: You can now choose a translucent window style or soft, solid panels, set separately for light and dark appearance."
+            ],
+            "improvements": [
+              "Sidebar: With translucent mode on, the sidebar and panels show a frosted glass look."
+            ],
+            "fixes": [
+              "Appearance: The high-contrast color scheme has been replaced by the new translucent mode, which looks softer."
+            ]
+          }
+        },
         {
           "version": "1.0.15",
           "tag": "v1.0.15",
