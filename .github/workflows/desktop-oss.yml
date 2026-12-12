@@ -1,0 +1,28 @@
+name: Mirror verified desktop releases to Hong Kong
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Mirror Block desktop releases]
+    branches: [main]
+    types: [completed]
+permissions:
+  contents: read
+concurrency:
+  group: block-desktop-oss
+  cancel-in-progress: false
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      # Read the published inventories on main, never an upstream run artifact.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Verify and stage desktop files in private OSS
+        env:
+          OSS_AK: ${{ secrets.BLOCK_OSS_AK }}
+          OSS_SK: ${{ secrets.BLOCK_OSS_SK }}
+        run: python3 scripts/sync_oss.py
