@@ -1,0 +1,27 @@
+{
+  "app": "blockmd",
+  "schema_version": 1,
+  "id": "block-ocean",
+  "repo": "blockmd-plugins/block-ocean",
+  "updated_at": "2026-12-12T11:24:58Z",
+  "latest_version": "1.0.1",
+  "releases": [
+    {
+      "version": "1.0.1",
+      "tag": "v1.0.1",
+      "published_at": "2026-12-12T11:24:13Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.1",
+      "zh": {
+        "new": [
+          "主题：保留内置海景，新增海洋蓝、青野绿、陶土橙三种纯色配色，浅色和深色随外观切换；同时新增快速笔记与 AI 进度提示。"
+        ]
+      },
+      "en": {
+        "new": [
+          "Themes: The built-in coast scene is kept, and solid-color Ocean Blue, Meadow Green and Clay Orange palettes are added, switching between light and dark with the app appearance. Quick notes and AI progress indicators are also added."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- Themes: The built-in coast scene is kept, and solid-color Ocean Blue, Meadow Green and Clay Orange palettes are added, switching between light and dark with the app appearance. Quick notes and AI progress indicators are also added.\n\n---\n\n## 中文\n\n### 新功能\n\n- 主题：保留内置海景，新增海洋蓝、青野绿、陶土橙三种纯色配色，浅色和深色随外观切换；同时新增快速笔记与 AI 进度提示。"
+    }
+  ]
+}
