@@ -10,6 +10,7 @@ import subprocess
 import time
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 
 from sync_cos import cos_request, sha256_hex
 
@@ -47,9 +48,46 @@ def github(path):
     return json.loads(get(path, 4 << 20, api=True))
 
 
+PART_SIZE = 2 << 20
+
+
+def md5(data):
+    return base64.b64encode(hashlib.md5(data).digest()).decode()
+
+
+def multipart(key, data, headers):
+    # Only the inactive slot is uploaded. Commit atomically after every part
+    # has passed COS's Content-MD5 check, preserving successful parts on retry.
+    init = cos_request(*COS, 'POST', key, b'', headers, query={'uploads': ''},
+                       timeout=12, attempts=2, read_xml=True)
+    uid = ET.fromstring(init).findtext('{*}UploadId')
+    if not uid:
+        raise ValueError('COS did not return an upload ID')
+    query = {'uploadId': uid}
+    try:
+        manifest = ET.Element('CompleteMultipartUpload')
+        for number, pos in enumerate(range(0, len(data), PART_SIZE), 1):
+            part = data[pos:pos + PART_SIZE]
+            _, result = cos_request(*COS, 'PUT', key, part, {'Content-MD5': md5(part),
+                'Content-Type': 'application/octet-stream'}, query={**query, 'partNumber': number}, timeout=25)
+            item = ET.SubElement(manifest, 'Part')
+            ET.SubElement(item, 'PartNumber').text = str(number)
+            ET.SubElement(item, 'ETag').text = result['etag']
+        xml = ET.tostring(manifest, encoding='utf-8')
+        response = cos_request(*COS, 'POST', key, xml, {'Content-Type': 'application/xml',
+            'Content-MD5': md5(xml)}, query=query, read_xml=True)
+        if not ET.fromstring(response).tag.endswith('CompleteMultipartUploadResult'):
+            raise ValueError('COS multipart completion failed')
+    except Exception:
+        try:
+            cos_request(*COS, 'DELETE', key, query=query, timeout=10, attempts=2)
+        except OSError:
+            print(f'Could not cancel unfinished parts for {key}', flush=True)
+        raise
+
+
 def put(key, data, digest, filename=None):
     headers = {'x-cos-meta-sha256': digest, 'Cache-Control': 'no-cache',
-               'Content-MD5': base64.b64encode(hashlib.md5(data).digest()).decode(),
                'Content-Type': 'application/json; charset=utf-8'}
     if not filename:
         # Only sign validated manifests. Bind the channel/path too, so the
@@ -64,7 +102,10 @@ def put(key, data, digest, filename=None):
     if filename:
         headers.update({'Content-Disposition': f'attachment; filename="{filename}"',
                         'Content-Type': 'application/octet-stream'})
-    cos_request(*COS, 'PUT', key, data, headers)
+    if filename and len(data) > PART_SIZE:
+        multipart(key, data, headers)
+    else:
+        cos_request(*COS, 'PUT', key, data, {**headers, 'Content-MD5': md5(data)})
     if not matches(key, digest, len(data)):
         raise ValueError(f'COS verification failed for {key}')
 

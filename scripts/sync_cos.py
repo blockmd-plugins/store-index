@@ -19,15 +19,18 @@ def sha256_hex(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def cos_sign(secret_id: str, secret_key: str, method: str, path: str, host: str, expires: int = 300) -> str:
+def cos_sign(secret_id: str, secret_key: str, method: str, path: str, host: str, expires: int = 300, query=None) -> str:
     now = int(time.time())
     key_time = f"{now - 60};{now + expires}"
     sign_key = hmac.new(secret_key.encode("utf-8"), key_time.encode("utf-8"), hashlib.sha1).hexdigest()
 
-    # Standard COS V5 signature signing only the host header.
+    # V5 canonicalizes query names in lowercase, including multipart IDs.
+    params = sorted((k.lower(), str(v)) for k, v in (query or {}).items())
+    names = ';'.join(k for k, _ in params)
+    canonical = urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
     header_list = "host"
     http_headers = f"host={urllib.parse.quote(host, safe='')}"
-    http_string = f"{method.lower()}\n{path}\n\n{http_headers}\n"
+    http_string = f"{method.lower()}\n{path}\n{canonical}\n{http_headers}\n"
     http_string_sha1 = hashlib.sha1(http_string.encode("utf-8")).hexdigest()
     string_to_sign = f"sha1\n{key_time}\n{http_string_sha1}\n"
     signature = hmac.new(sign_key.encode("utf-8"), string_to_sign.encode("utf-8"), hashlib.sha1).hexdigest()
@@ -38,35 +41,34 @@ def cos_sign(secret_id: str, secret_key: str, method: str, path: str, host: str,
         f"&q-sign-time={key_time}"
         f"&q-key-time={key_time}"
         f"&q-header-list={header_list}"
-        f"&q-url-param-list="
+        f"&q-url-param-list={names}"
         f"&q-signature={signature}"
     )
 
 
-def cos_request(host: str, secret_id: str, secret_key: str, method: str, key: str, body: bytes = None, extra_headers=None, *, timeout=45):
+def cos_request(host: str, secret_id: str, secret_key: str, method: str, key: str, body: bytes = None, extra_headers=None, *, timeout=45, query=None, read_xml=False, attempts=5):
     clean_key = "/" + key.lstrip("/")
     quoted_path = urllib.parse.quote(clean_key, safe="/-_.~")
     url = f"https://{host}{quoted_path}"
-    auth = cos_sign(secret_id, secret_key, method, clean_key, host)
-    headers = {
-        "Host": host,
-        "Authorization": auth,
-        "User-Agent": UA,
-    }
+    if query:
+        url += '?' + urllib.parse.urlencode(query, quote_via=urllib.parse.quote)
+    headers = {"Host": host, "User-Agent": UA}
     if extra_headers:
         headers.update(extra_headers)
     if body is not None:
         headers["Content-Length"] = str(len(body))
     # GitHub runners -> COS Guangzhou occasionally stall on the TLS handshake; retry transient failures.
     last_err = None
-    for attempt in range(5):
+    for attempt in range(attempts):
         if attempt:
             time.sleep(2 ** attempt)
         # Re-sign each attempt so a long backoff never outlives the signature.
-        headers["Authorization"] = cos_sign(secret_id, secret_key, method, clean_key, host)
+        headers["Authorization"] = cos_sign(secret_id, secret_key, method, clean_key, host, query=query)
         req = urllib.request.Request(url, data=body, headers=headers, method=method)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
+                if read_xml:
+                    return resp.read(65536)
                 return resp.status, {k.lower(): v for k, v in resp.headers.items()}
         except urllib.error.HTTPError as err:
             if err.code < 500 and err.code != 429:
@@ -74,7 +76,7 @@ def cos_request(host: str, secret_id: str, secret_key: str, method: str, key: st
             last_err = err
         except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as err:
             last_err = err
-        print(f"[retry] {method} {clean_key} attempt {attempt + 1} failed: {last_err}")
+        print(f"[retry] {method} {clean_key} attempt {attempt + 1} failed: {last_err}", flush=True)
     raise last_err
 
 
