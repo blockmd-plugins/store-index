@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T11:34:48Z",
+  "updated_at": "2026-12-12T11:41:52Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.53/block-canvas-dots-v1.2.53.tar.gz",
       "sha256": "737a46ecd4da91d7e3954115eb023d673d958c2f184a2c68bb7409fae525d947",
-      "downloads": 251,
+      "downloads": 253,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:21Z",
@@ -247,7 +247,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.48/block-tarot-v1.0.48.tar.gz",
       "sha256": "203668ef016c4390833142c31df1657fd07843cbc7ee309afea22b0a8eab9aae",
-      "downloads": 223,
+      "downloads": 225,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:32:34Z",
@@ -403,7 +403,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.23/block-file-icons-v1.0.23.tar.gz",
       "sha256": "1979a7f42d6a3dfc0c4dae273a104ba3cdb6b0ed6f9da951532be2179a711625",
-      "downloads": 140,
+      "downloads": 142,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:52Z",
@@ -541,7 +541,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.16/block-warm-paper-v1.0.16.tar.gz",
       "sha256": "5b573206d7e2f19eef271b4a20f82fd01d070e50a9719290cb301c395ad51ae8",
-      "downloads": 82,
+      "downloads": 84,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:57Z",
@@ -769,19 +769,19 @@
         "zh": "海洋",
         "en": "Ocean"
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-ocean",
       "summary": {
         "zh": "搭配内置海景，或用纯色海洋安静写作。浅色和深色随外观切换，支持海洋蓝、青野绿和陶土橙。",
         "en": "Pair with the built-in coast or write on a plain page. Light and dark palettes come in Ocean, Meadow and Clay."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.2/block-ocean-v1.0.2.tar.gz",
-      "sha256": "d9014a78b3a5a9ca52723913d1a313d6f875eac5591f2b03256764a8dbfa69bf",
-      "downloads": 0,
+      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.3/block-ocean-v1.0.3.tar.gz",
+      "sha256": "bd0902041c2fe5582ae0b20295ca8fa20eb61358aacb943289aabbb8f9643f84",
+      "downloads": 4,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T11:34:09Z",
+      "updated_at": "2026-12-12T11:41:36Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -810,6 +810,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-ocean.json",
       "changelog": [
+        {
+          "version": "1.0.3",
+          "tag": "v1.0.3",
+          "published_at": "2026-12-12T11:41:36Z",
+          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.3",
+          "zh": {
+            "improvements": [
+              "设置页：海盐蓝的选择路径已更新，旧版入口和玻璃外壳现在有明确标注。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Settings: The Sea Salt Blue selection path has been updated, and the legacy entry and glass shell are now clearly labeled."
+            ]
+          }
+        },
         {
           "version": "1.0.2",
           "tag": "v1.0.2",
@@ -860,7 +876,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 80,
+      "downloads": 82,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -1306,7 +1322,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.49/block-poop-everywhere-v1.0.49.tar.gz",
       "sha256": "f46e1e1263267f96d5d2eecf9fd36c6f9da3d5e982c33e4bcd7d64072081b3ef",
-      "downloads": 211,
+      "downloads": 213,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:27Z",
@@ -1505,7 +1521,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.26/block-copy-path-v1.0.26.tar.gz",
       "sha256": "e8bb90334a3c51cda4fafd5f9ab44e3941833a916bf62a223d3d5f62890aecdf",
-      "downloads": 169,
+      "downloads": 171,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:25Z",

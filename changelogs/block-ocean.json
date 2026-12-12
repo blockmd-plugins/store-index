@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-12T11:34:48Z",
-  "latest_version": "1.0.2",
+  "updated_at": "2026-12-12T11:41:52Z",
+  "latest_version": "1.0.3",
   "releases": [
+    {
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "published_at": "2026-12-12T11:41:36Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.3",
+      "zh": {
+        "improvements": [
+          "设置页：海盐蓝的选择路径已更新，旧版入口和玻璃外壳现在有明确标注。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Settings: The Sea Salt Blue selection path has been updated, and the legacy entry and glass shell are now clearly labeled."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Settings: The Sea Salt Blue selection path has been updated, and the legacy entry and glass shell are now clearly labeled.\n\n---\n\n## 中文\n\n### 改进\n\n- 设置页：海盐蓝的选择路径已更新，旧版入口和玻璃外壳现在有明确标注。"
+    },
     {
       "version": "1.0.2",
       "tag": "v1.0.2",
