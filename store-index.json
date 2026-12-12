@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T13:58:35Z",
+  "updated_at": "2026-12-12T14:05:47Z",
   "apps": [
     {
       "app": "blockmd",
@@ -769,19 +769,19 @@
         "zh": "海洋",
         "en": "Ocean"
       },
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-ocean",
       "summary": {
         "zh": "让黑猫陪你看海。昼夜插画、侧栏海浪和空白页操作可单独开关，也可选海洋蓝、青野绿或陶土橙的纯色样式。",
         "en": "Write by the sea with a black cat. Toggle day and night art, waves and start page actions, or choose a plain Ocean, Meadow or Clay palette."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.6/block-ocean-v1.0.6.tar.gz",
-      "sha256": "02c5f7dc8d33ae6568dec389cc032601ee90f69f8d2ba69d8b5264ec79c5544a",
+      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.7/block-ocean-v1.0.7.tar.gz",
+      "sha256": "d9d6085b337d3d96efdcaabb1917f222982664380f1c6a1b8628cce64b991a7b",
       "downloads": 17,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T13:56:52Z",
+      "updated_at": "2026-12-12T14:04:51Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -810,6 +810,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-ocean.json",
       "changelog": [
+        {
+          "version": "1.0.7",
+          "tag": "v1.0.7",
+          "published_at": "2026-12-12T14:04:51Z",
+          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.7",
+          "zh": {
+            "fixes": [
+              "海洋设置：重启后切换海景和纯色样式时，会分别恢复各自上次使用的配色。"
+            ]
+          },
+          "en": {
+            "fixes": [
+              "Ocean Settings: Switching between the ocean and plain palettes now restores the last color scheme used for each after a restart."
+            ]
+          }
+        },
         {
           "version": "1.0.6",
           "tag": "v1.0.6",
@@ -879,22 +895,6 @@
           "en": {
             "improvements": [
               "Themes: Re-enabling Ocean now restores your last used style and accent color right away."
-            ]
-          }
-        },
-        {
-          "version": "1.0.1",
-          "tag": "v1.0.1",
-          "published_at": "2026-12-12T11:24:13Z",
-          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.1",
-          "zh": {
-            "new": [
-              "主题：保留内置海景，新增海洋蓝、青野绿、陶土橙三种纯色配色，浅色和深色随外观切换；同时新增快速笔记与 AI 进度提示。"
-            ]
-          },
-          "en": {
-            "new": [
-              "Themes: The built-in coast scene is kept, and solid-color Ocean Blue, Meadow Green and Clay Orange palettes are added, switching between light and dark with the app appearance. Quick notes and AI progress indicators are also added."
             ]
           }
         }

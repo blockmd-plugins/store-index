@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-12T13:58:35Z",
-  "latest_version": "1.0.6",
+  "updated_at": "2026-12-12T14:05:47Z",
+  "latest_version": "1.0.7",
   "releases": [
+    {
+      "version": "1.0.7",
+      "tag": "v1.0.7",
+      "published_at": "2026-12-12T14:04:51Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.7",
+      "zh": {
+        "fixes": [
+          "海洋设置：重启后切换海景和纯色样式时，会分别恢复各自上次使用的配色。"
+        ]
+      },
+      "en": {
+        "fixes": [
+          "Ocean Settings: Switching between the ocean and plain palettes now restores the last color scheme used for each after a restart."
+        ]
+      },
+      "body": "## English\n\n### Fixes\n\n- Ocean Settings: Switching between the ocean and plain palettes now restores the last color scheme used for each after a restart.\n\n---\n\n## 中文\n\n### 修复\n\n- 海洋设置：重启后切换海景和纯色样式时，会分别恢复各自上次使用的配色。"
+    },
     {
       "version": "1.0.6",
       "tag": "v1.0.6",
