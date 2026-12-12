@@ -3,9 +3,28 @@
   "schema_version": 1,
   "id": "block-solid-shell",
   "repo": "blockmd-plugins/block-solid-shell",
-  "updated_at": "2026-12-12T20:58:16Z",
-  "latest_version": "1.0.16",
+  "updated_at": "2026-12-12T21:09:46Z",
+  "latest_version": "1.0.17",
   "releases": [
+    {
+      "version": "1.0.17",
+      "tag": "v1.0.17",
+      "published_at": "2026-12-12T21:08:59Z",
+      "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.17",
+      "zh": {
+        "improvements": [
+          "主题：插件现在只提供柔和主题，外观保持统一，不再需要在多个主题之间选择。",
+          "外观设置：窗口透明度统一在外观设置中调整，插件各处的表现保持一致。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Themes: The plugin now offers only the soft theme, so there is one consistent look to choose from.",
+          "Appearance Settings: Window transparency is now controlled only from Appearance Settings, so it behaves the same everywhere in the plugin."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Themes: The plugin now offers only the soft theme, so there is one consistent look to choose from.\n- Appearance Settings: Window transparency is now controlled only from Appearance Settings, so it behaves the same everywhere in the plugin.\n\n---\n\n## 中文\n\n### 改进\n\n- 主题：插件现在只提供柔和主题，外观保持统一，不再需要在多个主题之间选择。\n- 外观设置：窗口透明度统一在外观设置中调整，插件各处的表现保持一致。"
+    },
     {
       "version": "1.0.16",
       "tag": "v1.0.16",

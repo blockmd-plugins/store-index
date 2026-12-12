@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T20:58:16Z",
+  "updated_at": "2026-12-12T21:09:46Z",
   "apps": [
     {
       "app": "blockmd",
@@ -674,19 +674,19 @@
         "zh": "素笺",
         "en": "Vellum"
       },
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-solid-shell",
       "summary": {
-        "zh": "在柔和的实心界面和透明模式之间切换，浅色与深色可分别设置。",
-        "en": "Choose soft, solid panels or a translucent window for each light and dark appearance."
+        "zh": "柔和的分隔线和经典通栏布局，适合阅读与写作。",
+        "en": "A classic full-width title bar and subtle dividers for reading and writing."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.16/block-solid-shell-v1.0.16.tar.gz",
-      "sha256": "590ed2161ae8730d0bf1212469313066dd7cf6c4b782a05fe1ac15820645fdf0",
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.17/block-solid-shell-v1.0.17.tar.gz",
+      "sha256": "dc0be4cb404748c2ef25e8e3762c4b554927401f11fa7b004fa440786cb42817",
       "downloads": 47,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T20:57:33Z",
+      "updated_at": "2026-12-12T21:08:59Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -708,12 +708,30 @@
       "category": "appearance",
       "permission_reasons": {
         "ui:appearance": {
-          "zh": "切换柔和与透明模式，调整侧栏和面板的外观。",
-          "en": "Switch between Soft and Transparent Mode for the sidebar and panels."
+          "zh": "应用素笺的经典布局和柔和分隔线。",
+          "en": "Apply Vellum’s classic layout and subtle dividers."
         }
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
       "changelog": [
+        {
+          "version": "1.0.17",
+          "tag": "v1.0.17",
+          "published_at": "2026-12-12T21:08:59Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.17",
+          "zh": {
+            "improvements": [
+              "主题：插件现在只提供柔和主题，外观保持统一，不再需要在多个主题之间选择。",
+              "外观设置：窗口透明度统一在外观设置中调整，插件各处的表现保持一致。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Themes: The plugin now offers only the soft theme, so there is one consistent look to choose from.",
+              "Appearance Settings: Window transparency is now controlled only from Appearance Settings, so it behaves the same everywhere in the plugin."
+            ]
+          }
+        },
         {
           "version": "1.0.16",
           "tag": "v1.0.16",
@@ -793,22 +811,6 @@
           "en": {
             "new": [
               "Themes: The classic opaque theme is now called Vellum, and you can choose either a Soft or a High Contrast style."
-            ]
-          }
-        },
-        {
-          "version": "1.0.0",
-          "tag": "v1.0.0",
-          "published_at": "2026-12-09T07:42:29Z",
-          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.0",
-          "zh": {
-            "new": [
-              "Initial official release of the Classic Solid appearance plugin, disabling the Liquid Glass shell to restore the classic solid Ocean Paper interface.",
-              "Includes Classic Solid and High-Contrast Solid presets with instant switching in plugin settings; disabling the plugin automatically restores Liquid Glass."
-            ],
-            "other": [
-              "发布「经典实心」外观插件首个正式版本，关闭液态玻璃外壳，恢复经典实心 Ocean Paper 界面。",
-              "提供「经典实心」与「高对比实心」两套外观预设，在插件设置页即时切换，禁用插件即自动恢复玻璃外观。"
             ]
           }
         }
