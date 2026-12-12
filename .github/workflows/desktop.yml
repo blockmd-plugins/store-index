@@ -25,11 +25,12 @@ jobs:
           DESKTOP_SIGNING_SEED: ${{ secrets.DESKTOP_SIGNING_SEED }}
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/sync_desktop.py
-      - name: Publish verified stable locator for overseas edge nodes
+      - name: Publish verified download locations for both channels
         if: ${{ !cancelled() }}
         run: |
-          if [ ! -s desktop-latest.json ]; then exit 0; fi
-          git add -f desktop-latest.json
+          for locator in desktop-latest.json desktop-nightly.json; do
+            if [ -s "$locator" ]; then git add -f "$locator"; fi
+          done
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

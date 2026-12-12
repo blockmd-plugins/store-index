@@ -97,29 +97,41 @@ def version(tag):
     return tuple(map(int, tag[1:].split('.')))
 
 
-def publish_locator(entry):
+def locator_file(channel):
+    return Path('desktop-latest.json' if channel == 'stable' else 'desktop-nightly.json')
+
+
+def publish_locator(channel, entry):
     # Cloudflare's overseas PoPs can't always reach Guangzhou. Replicate only
     # the small verified locator for the Worker, never binaries or credentials.
     latest = {k: entry[k] for k in ('tag', 'assets', 'published_at', 'html_url')}
+    latest['deltas'] = [{k: a[k] for k in ('name', 'size', 'cos_path', 'sha256')}
+                        for a in entry.get('deltas', [])]
     small = json.dumps({'repo': REPO, 'latest_tag': entry['tag'], 'releases': [latest]}, separators=(',', ':')).encode()
-    Path('desktop-latest.json').write_bytes(small + b'\n')
+    locator_file(channel).write_bytes(small + b'\n')
 
 
 def sync(channel, filename, blob):
     key = ROOT + f'updates/{filename}'
+    # Commit this tiny signed marker last. Only fetch the full manifest on
+    # change, daily integrity check, or recovery from a partial publication.
+    marker = key.replace('feed.json', 'version.json')
+    try:
+        head = json.loads(get(f'https://{HOST}/{marker}', 1024, timeout=8))
+        local = locator_file(channel)
+        if (head.get('cos_source') == blob and 0 <= time.time() - head.get('cos_checked', 0) < 86400
+                and local.is_file() and sha256_hex(local.read_bytes()) == head.get('locator_sha256')):
+            print(f'{channel} up to date')
+            return
+    except urllib.error.HTTPError as exc:
+        if exc.code != 404:
+            raise
     try:
         current = json.loads(get(f'https://{HOST}/{key}', 4 << 20, timeout=8))
     except urllib.error.HTTPError as exc:
         if exc.code != 404:
             raise
         current = {}
-    # Recheck all objects daily, even when no new commit arrived.
-    if (current.get('cos_source') == blob and current.get('cos_signed') == 1
-            and time.time() - current.get('cos_checked', 0) < 86400):
-        if channel == 'stable':
-            publish_locator(current['releases'][0])
-        print(f'{channel} up to date')
-        return
     feed = json.loads(base64.b64decode(github('git/blobs/' + blob)['content']))
     entry = feed['releases'][0]
     tag = entry['tag']
@@ -161,10 +173,13 @@ def sync(channel, filename, blob):
     feed.update(cos_slot=slot, cos_source=blob, cos_checked=int(time.time()), cos_signed=1)
     data = json.dumps(feed, ensure_ascii=False, separators=(',', ':')).encode()
     put(key, data, sha256_hex(data))
+    publish_locator(channel, entry)
+    small = locator_file(channel).read_bytes()
     if channel == 'stable':
-        publish_locator(entry)
-        small = Path('desktop-latest.json').read_bytes()
         put(ROOT + 'updates/latest.json', small, sha256_hex(small))
+    head = json.dumps({'latest_tag': tag, 'cos_checked': feed['cos_checked'], 'cos_source': blob,
+                       'locator_sha256': sha256_hex(small)}, separators=(',', ':')).encode()
+    put(marker, head, sha256_hex(head))
     print(f"Published {channel} {tag}: {len(full)} installers and {len(patches)} patches")
 
 
