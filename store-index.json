@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-12T11:15:17Z",
+  "updated_at": "2026-12-12T11:18:00Z",
   "apps": [
     {
       "app": "blockmd",
@@ -106,7 +106,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.46/block-canvas-dots-v1.2.46.tar.gz",
       "sha256": "9480ff8a6e585e07011542a68c233a30967b26b61ef46bd379f2aaf1be736dc1",
-      "downloads": 243,
+      "downloads": 246,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-27T20:06:59Z",
@@ -255,7 +255,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.42/block-tarot-v1.0.42.tar.gz",
       "sha256": "74ad2e5f61080f9f46dca0b53fac96dbdb84823f2065c755a0c231e296d204bc",
-      "downloads": 215,
+      "downloads": 218,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-02T12:45:13Z",
@@ -412,7 +412,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.22/block-file-icons-v1.0.22.tar.gz",
       "sha256": "3eccd15bf23ad316d8ed3af118f1c664b0478ae74624187ab93be3e0b076df30",
-      "downloads": 131,
+      "downloads": 134,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:12:13Z",
@@ -566,7 +566,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.11/block-warm-paper-v1.0.11.tar.gz",
       "sha256": "6eac28322231105eb77943ab275eaf1e6899a66bba320efa7ae8030bfaf5223b",
-      "downloads": 74,
+      "downloads": 77,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-06T09:24:44Z",
@@ -696,22 +696,22 @@
       "app": "blockmd",
       "id": "block-solid-shell",
       "name": {
-        "zh": "经典实心",
-        "en": "Classic Solid"
+        "zh": "素笺",
+        "en": "Vellum"
       },
-      "version": "1.0.0",
+      "version": "1.0.11",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-solid-shell",
       "summary": {
-        "zh": "关闭液态玻璃外壳，切回经典实心 Ocean Paper 界面，提供经典实心与高对比实心两套外观，禁用即恢复玻璃",
-        "en": "Disable the Liquid Glass shell and restore the classic solid Ocean Paper interface with Classic Solid and High-Contrast presets"
+        "zh": "去除玻璃效果，用不透明的侧栏、面板和菜单专注书写。可选柔和与高对比两种风格。",
+        "en": "A classic opaque theme with a full-width title bar, solid panels and menus. Choose Soft or High Contrast."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.0/block-solid-shell-v1.0.0.tar.gz",
-      "sha256": "f6f55c546e3c85b700b2c7b56e40a3f2e68eb068577531bf3bfe7ece5236425b",
-      "downloads": 26,
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.11/block-solid-shell-v1.0.11.tar.gz",
+      "sha256": "1c7ec2a6dc05678847f45f69d6128f71f39f8370c82947e7bdb72e5589bad036",
+      "downloads": 29,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-09T07:42:29Z",
+      "updated_at": "2026-12-12T11:17:44Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -735,12 +735,28 @@
       "category": "appearance",
       "permission_reasons": {
         "ui:appearance": {
-          "zh": "将应用界面切换为经典实心外壳，并在经典实心与高对比实心外观间实时切换",
-          "en": "Switch the app chrome to the classic solid shell and toggle between Classic Solid and High-Contrast presets"
+          "zh": "关闭玻璃效果，并在柔和与高对比两种界面风格之间切换。",
+          "en": "Remove glass effects and switch between Soft and High Contrast."
         }
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
       "changelog": [
+        {
+          "version": "1.0.11",
+          "tag": "v1.0.11",
+          "published_at": "2026-12-12T11:17:44Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.11",
+          "zh": {
+            "new": [
+              "主题：经典实心主题更名为素笺，可在柔和与高对比两种风格之间选择。"
+            ]
+          },
+          "en": {
+            "new": [
+              "Themes: The classic opaque theme is now called Vellum, and you can choose either a Soft or a High Contrast style."
+            ]
+          }
+        },
         {
           "version": "1.0.0",
           "tag": "v1.0.0",
@@ -775,7 +791,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 72,
+      "downloads": 75,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -1223,7 +1239,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-poop-everywhere/releases/download/v1.0.48/block-poop-everywhere-v1.0.48.tar.gz",
       "sha256": "69dafc99e1bcec7a8cd7b26fd433003b2f69d7de4f9044a1bddc1e857083fa17",
-      "downloads": 202,
+      "downloads": 205,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:07:03Z",
@@ -1429,7 +1445,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.19/block-copy-path-v1.0.19.tar.gz",
       "sha256": "502bb38a539c54cfd49fbaa4488fd6d1b91761e23f97113aaeb14b38614393a2",
-      "downloads": 161,
+      "downloads": 164,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-11-28T06:56:28Z",

@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-solid-shell",
   "repo": "blockmd-plugins/block-solid-shell",
-  "updated_at": "2026-12-12T11:15:17Z",
-  "latest_version": "1.0.0",
+  "updated_at": "2026-12-12T11:18:00Z",
+  "latest_version": "1.0.11",
   "releases": [
+    {
+      "version": "1.0.11",
+      "tag": "v1.0.11",
+      "published_at": "2026-12-12T11:17:44Z",
+      "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.11",
+      "zh": {
+        "new": [
+          "主题：经典实心主题更名为素笺，可在柔和与高对比两种风格之间选择。"
+        ]
+      },
+      "en": {
+        "new": [
+          "Themes: The classic opaque theme is now called Vellum, and you can choose either a Soft or a High Contrast style."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- Themes: The classic opaque theme is now called Vellum, and you can choose either a Soft or a High Contrast style.\n\n---\n\n## 中文\n\n### 新功能\n\n- 主题：经典实心主题更名为素笺，可在柔和与高对比两种风格之间选择。"
+    },
     {
       "version": "1.0.0",
       "tag": "v1.0.0",
