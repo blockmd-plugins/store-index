@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-13T17:43:21Z",
-  "latest_version": "1.0.11",
+  "updated_at": "2026-12-13T19:01:22Z",
+  "latest_version": "1.0.12",
   "releases": [
+    {
+      "version": "1.0.12",
+      "tag": "v1.0.12",
+      "published_at": "2026-12-13T19:00:43Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.12",
+      "zh": {
+        "new": [
+          "商店封面：新增中英文昼夜界面动图预览，安装前即可看到海洋插件白天与夜晚的真实效果。"
+        ]
+      },
+      "en": {
+        "new": [
+          "Store Cover: Added animated previews of the plugin's day and night interfaces, in both Chinese and English, so you can see how Ocean looks before installing."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- Store Cover: Added animated previews of the plugin's day and night interfaces, in both Chinese and English, so you can see how Ocean looks before installing.\n\n---\n\n## 中文\n\n### 新功能\n\n- 商店封面：新增中英文昼夜界面动图预览，安装前即可看到海洋插件白天与夜晚的真实效果。"
+    },
     {
       "version": "1.0.11",
       "tag": "v1.0.11",

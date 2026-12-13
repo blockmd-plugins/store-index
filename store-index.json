@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-13T17:43:21Z",
+  "updated_at": "2026-12-13T19:01:22Z",
   "apps": [
     {
       "app": "blockmd",
@@ -679,19 +679,19 @@
         "zh": "素笺",
         "en": "Vellum"
       },
-      "version": "1.0.18",
+      "version": "1.0.19",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-solid-shell",
       "summary": {
         "zh": "柔和的分隔线和经典通栏布局，适合阅读与写作。",
         "en": "A classic full-width title bar and subtle dividers for reading and writing."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.18/block-solid-shell-v1.0.18.tar.gz",
-      "sha256": "5ea2e0009da0b457720c5211470823839e7710fc24f3886a12044e4b253370e9",
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.19/block-solid-shell-v1.0.19.tar.gz",
+      "sha256": "25cd1aa174ab3bdc6013e1b120f3dfcc60afbe89aa08515aab3b0ec792aaa2ff",
       "downloads": 47,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-13T08:56:12Z",
+      "updated_at": "2026-12-13T19:01:06Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -719,6 +719,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
       "changelog": [
+        {
+          "version": "1.0.19",
+          "tag": "v1.0.19",
+          "published_at": "2026-12-13T19:01:06Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.19",
+          "zh": {
+            "new": [
+              "商店封面：新增中英文版本的昼夜真实界面动图预览，可在商店封面中直接看到插件在白天和夜间模式下的实际界面效果。"
+            ]
+          },
+          "en": {
+            "new": [
+              "Store Cover: Added animated previews of the real interface in both day and night modes, with English and Chinese versions."
+            ]
+          }
+        },
         {
           "version": "1.0.18",
           "tag": "v1.0.18",
@@ -802,22 +818,6 @@
               "Themes: Switching palettes now saves your choice to the plugin."
             ]
           }
-        },
-        {
-          "version": "1.0.12",
-          "tag": "v1.0.12",
-          "published_at": "2026-12-12T11:30:05Z",
-          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.12",
-          "zh": {
-            "improvements": [
-              "图标：窗口图标已更新为新的实心外壳样式。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "Icons: The window icon now uses an updated solid-shell design."
-            ]
-          }
         }
       ],
       "published_at": "2026-12-02T10:32:21Z"
@@ -829,19 +829,19 @@
         "zh": "海洋",
         "en": "Ocean"
       },
-      "version": "1.0.11",
+      "version": "1.0.12",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-ocean",
       "summary": {
         "zh": "让黑猫陪你看海。海盐蓝配色搭配昼夜海景，保留应用的强调色。",
         "en": "Write by the sea with a black cat. Sea Salt Blue pairs day and night scenery with your app accent."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.11/block-ocean-v1.0.11.tar.gz",
-      "sha256": "d847c4a1ae44a203b9a10e172bdf672bb66816cd11de50b23a5000fdc6ca8a54",
+      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.12/block-ocean-v1.0.12.tar.gz",
+      "sha256": "44ca33df36235f2ea0b555f58d28e65924f73b2f87630d3edcee2d0d6ca85e21",
       "downloads": 17,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T19:54:30Z",
+      "updated_at": "2026-12-13T19:00:43Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -870,6 +870,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-ocean.json",
       "changelog": [
+        {
+          "version": "1.0.12",
+          "tag": "v1.0.12",
+          "published_at": "2026-12-13T19:00:43Z",
+          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.12",
+          "zh": {
+            "new": [
+              "商店封面：新增中英文昼夜界面动图预览，安装前即可看到海洋插件白天与夜晚的真实效果。"
+            ]
+          },
+          "en": {
+            "new": [
+              "Store Cover: Added animated previews of the plugin's day and night interfaces, in both Chinese and English, so you can see how Ocean looks before installing."
+            ]
+          }
+        },
         {
           "version": "1.0.11",
           "tag": "v1.0.11",
@@ -933,30 +949,6 @@
           "en": {
             "fixes": [
               "Ocean Settings: Switching between the ocean and plain palettes now restores the last color scheme used for each after a restart."
-            ]
-          }
-        },
-        {
-          "version": "1.0.6",
-          "tag": "v1.0.6",
-          "published_at": "2026-12-12T13:56:52Z",
-          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.6",
-          "zh": {
-            "new": [
-              "主题：新增海盐蓝纯色配色，可与原有的海洋蓝、青野绿、陶土橙一并选择。",
-              "主题：新增随昼夜变化的动态海景，应用原有的强调色保持不变。"
-            ],
-            "other": [
-              "发版流程：放宽了更新说明的格式校验，常见的格式问题会自动清理。"
-            ]
-          },
-          "en": {
-            "new": [
-              "Themes: A new Sea Salt Blue plain palette is available alongside the existing Ocean, Meadow and Clay options.",
-              "Themes: A dynamic seascape now changes with the time of day, and the app's accent color stays unchanged."
-            ],
-            "other": [
-              "Release: The release notes check is more lenient, and common formatting issues are cleaned up automatically."
             ]
           }
         }

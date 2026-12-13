@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-solid-shell",
   "repo": "blockmd-plugins/block-solid-shell",
-  "updated_at": "2026-12-13T17:43:21Z",
-  "latest_version": "1.0.18",
+  "updated_at": "2026-12-13T19:01:22Z",
+  "latest_version": "1.0.19",
   "releases": [
+    {
+      "version": "1.0.19",
+      "tag": "v1.0.19",
+      "published_at": "2026-12-13T19:01:06Z",
+      "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.19",
+      "zh": {
+        "new": [
+          "商店封面：新增中英文版本的昼夜真实界面动图预览，可在商店封面中直接看到插件在白天和夜间模式下的实际界面效果。"
+        ]
+      },
+      "en": {
+        "new": [
+          "Store Cover: Added animated previews of the real interface in both day and night modes, with English and Chinese versions."
+        ]
+      },
+      "body": "## English\n\n### New\n\n- Store Cover: Added animated previews of the real interface in both day and night modes, with English and Chinese versions.\n\n---\n\n## 中文\n\n### 新功能\n\n- 商店封面：新增中英文版本的昼夜真实界面动图预览，可在商店封面中直接看到插件在白天和夜间模式下的实际界面效果。"
+    },
     {
       "version": "1.0.18",
       "tag": "v1.0.18",
