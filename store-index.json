@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-13T08:16:12Z",
+  "updated_at": "2026-12-13T08:56:26Z",
   "apps": [
     {
       "app": "blockmd",
@@ -679,19 +679,19 @@
         "zh": "素笺",
         "en": "Vellum"
       },
-      "version": "1.0.17",
+      "version": "1.0.18",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-solid-shell",
       "summary": {
         "zh": "柔和的分隔线和经典通栏布局，适合阅读与写作。",
         "en": "A classic full-width title bar and subtle dividers for reading and writing."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.17/block-solid-shell-v1.0.17.tar.gz",
-      "sha256": "dc0be4cb404748c2ef25e8e3762c4b554927401f11fa7b004fa440786cb42817",
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.18/block-solid-shell-v1.0.18.tar.gz",
+      "sha256": "5ea2e0009da0b457720c5211470823839e7710fc24f3886a12044e4b253370e9",
       "downloads": 47,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-12T21:08:59Z",
+      "updated_at": "2026-12-13T08:56:12Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -719,6 +719,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
       "changelog": [
+        {
+          "version": "1.0.18",
+          "tag": "v1.0.18",
+          "published_at": "2026-12-13T08:56:12Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.18",
+          "zh": {
+            "improvements": [
+              "主题：主题设置中的中文和英文说明现在统一使用简化后的名称。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Themes: Theme settings descriptions now use the shortened plugin name consistently in both Chinese and English."
+            ]
+          }
+        },
         {
           "version": "1.0.17",
           "tag": "v1.0.17",
@@ -800,22 +816,6 @@
           "en": {
             "improvements": [
               "Icons: The window icon now uses an updated solid-shell design."
-            ]
-          }
-        },
-        {
-          "version": "1.0.11",
-          "tag": "v1.0.11",
-          "published_at": "2026-12-12T11:17:44Z",
-          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.11",
-          "zh": {
-            "new": [
-              "主题：经典实心主题更名为素笺，可在柔和与高对比两种风格之间选择。"
-            ]
-          },
-          "en": {
-            "new": [
-              "Themes: The classic opaque theme is now called Vellum, and you can choose either a Soft or a High Contrast style."
             ]
           }
         }
