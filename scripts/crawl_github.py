@@ -1012,6 +1012,21 @@ def write_changelog_files(index, now_iso, out_dir="changelogs"):
             os.remove(os.path.join(out_dir, existing))
 
 
+def stamp_publication_dates(index, previous, now_iso):
+    # Keep history even when a repository is temporarily absent or delisted.
+    # Versions and release dates must never bump an existing plugin into New.
+    history = dict(previous.get("first_published", {}))
+    for entry in previous.get("apps", []) + previous.get("system_apps", []):
+        key = f"{entry['repo'].lower()}:{entry['id']}"
+        published = entry.get("published_at") or previous.get("updated_at")
+        if published:
+            history.setdefault(key, published)
+    for entry in index.get("apps", []) + index.get("system_apps", []):
+        key = f"{entry['repo'].lower()}:{entry['id']}"
+        entry["published_at"] = history.setdefault(key, now_iso)
+    index["first_published"] = history
+
+
 def main():
     blocklist = load_set("blocklist.json")
     id_to_repo, repo_to_id = load_verified_map("verified.json")
@@ -1020,6 +1035,7 @@ def main():
     with open("download-baseline.json", encoding="utf-8") as f:
         baseline = json.load(f)
     prev_dl = dict(baseline)
+    previous_index = {}
     if os.path.exists("store-index.json"):
         with open("store-index.json", encoding="utf-8") as previous:
             previous_index = json.load(previous)
@@ -1049,6 +1065,7 @@ def main():
         now_iso,
     )
     add_system_apps(out, {repo["full_name"].lower(): repo for repo in repositories}, blocklist, now_iso)
+    stamp_publication_dates(out, previous_index, now_iso)
     out["bundled_downloads"] = {"block-collab": prev_dl.get("block-collab", 0)}
     write_changelog_files(out, now_iso)
     tmp_path = "store-index.json.tmp"

@@ -88,7 +88,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-18T12:32:07Z"
     },
     {
       "app": "blockmd",
@@ -229,7 +230,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-23T18:13:41Z"
     },
     {
       "app": "blockmd",
@@ -385,7 +387,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-23T18:13:41Z"
     },
     {
       "app": "blockmd",
@@ -523,7 +526,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-23T18:32:06Z"
     },
     {
       "app": "blockmd",
@@ -665,7 +669,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-12-01T15:36:01Z"
     },
     {
       "app": "blockmd",
@@ -814,7 +819,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-12-02T10:32:21Z"
     },
     {
       "app": "blockmd",
@@ -954,7 +960,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-12-12T11:24:58Z"
     },
     {
       "app": "blockmd",
@@ -1023,7 +1030,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-28T11:45:17Z"
     }
   ],
   "system_apps": [
@@ -1212,7 +1220,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-18T12:32:07Z"
     },
     {
       "app": "blockmd",
@@ -1400,7 +1409,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-18T12:32:07Z"
     },
     {
       "app": "blockmd",
@@ -1599,7 +1609,8 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-20T10:47:23Z"
     },
     {
       "app": "blockmd",
@@ -1753,10 +1764,37 @@
             ]
           }
         }
-      ]
+      ],
+      "published_at": "2026-11-23T18:13:41Z"
     }
   ],
   "bundled_downloads": {
     "block-collab": 0
+  },
+  "first_published": {
+    "blockmd-plugins/block-sync:block-sync": "2026-11-18T12:32:07Z",
+    "blockmd-plugins/block-image-host:block-image-host": "2026-11-18T12:32:07Z",
+    "blockmd-plugins/block-publisher:block-publisher": "2026-11-18T12:32:07Z",
+    "blockmd-plugins/block-migrator:block-migrator": "2026-11-18T12:32:07Z",
+    "blockmd-plugins/block-diagnostics:block-diagnostics": "2026-11-18T12:32:07Z",
+    "maotiaosan/block-dot-matrix:block-dot-matrix": "2026-11-19T13:07:45Z",
+    "eachann1024/block-canvas-dots:block-canvas-dots": "2026-11-19T15:36:16Z",
+    "eachann1024/block-image-host:block-image-host": "2026-11-19T18:17:14Z",
+    "eachann1024/block-migrator:block-migrator": "2026-11-19T18:17:14Z",
+    "blockmd-plugins/block-titlebar:block-titlebar": "2026-11-19T18:17:14Z",
+    "eachann1024/block-titlebar:block-titlebar": "2026-11-19T18:20:07Z",
+    "eachann1024/block-tarot:block-tarot": "2026-11-20T07:06:37Z",
+    "blockmd-plugins/block-poop-everywhere:block-poop-everywhere": "2026-11-20T10:47:23Z",
+    "blockmd-plugins/block-lang-gomod:block-lang-gomod": "2026-11-20T14:01:03Z",
+    "blockmd-plugins/block-lang-plist:block-lang-plist": "2026-11-20T14:01:03Z",
+    "eachann1024/block-copy-path:block-copy-path": "2026-11-21T07:09:35Z",
+    "blockmd-plugins/block-canvas-dots:block-canvas-dots": "2026-11-23T18:13:41Z",
+    "blockmd-plugins/block-tarot:block-tarot": "2026-11-23T18:13:41Z",
+    "blockmd-plugins/block-copy-path:block-copy-path": "2026-11-23T18:13:41Z",
+    "blockmd-plugins/block-file-icons:block-file-icons": "2026-11-23T18:32:06Z",
+    "itjun/block-tag-manager:block-tag-manager": "2026-11-28T11:45:17Z",
+    "blockmd-plugins/block-warm-paper:block-warm-paper": "2026-12-01T15:36:01Z",
+    "blockmd-plugins/block-solid-shell:block-solid-shell": "2026-12-02T10:32:21Z",
+    "blockmd-plugins/block-ocean:block-ocean": "2026-12-12T11:24:58Z"
   }
 }
