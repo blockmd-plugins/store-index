@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-13T02:55:12Z",
+  "updated_at": "2026-12-13T08:16:12Z",
   "apps": [
     {
       "app": "blockmd",
@@ -1768,9 +1768,6 @@
       "published_at": "2026-11-23T18:13:41Z"
     }
   ],
-  "bundled_downloads": {
-    "block-collab": 0
-  },
   "first_published": {
     "blockmd-plugins/block-sync:block-sync": "2026-11-18T12:32:07Z",
     "blockmd-plugins/block-image-host:block-image-host": "2026-11-18T12:32:07Z",
@@ -1796,5 +1793,8 @@
     "blockmd-plugins/block-warm-paper:block-warm-paper": "2026-12-01T15:36:01Z",
     "blockmd-plugins/block-solid-shell:block-solid-shell": "2026-12-02T10:32:21Z",
     "blockmd-plugins/block-ocean:block-ocean": "2026-12-12T11:24:58Z"
+  },
+  "bundled_downloads": {
+    "block-collab": 0
   }
 }
