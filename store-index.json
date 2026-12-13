@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-13T19:01:22Z",
+  "updated_at": "2026-12-13T19:10:48Z",
   "apps": [
     {
       "app": "blockmd",
@@ -829,19 +829,19 @@
         "zh": "海洋",
         "en": "Ocean"
       },
-      "version": "1.0.12",
+      "version": "1.0.13",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-ocean",
       "summary": {
         "zh": "让黑猫陪你看海。海盐蓝配色搭配昼夜海景，保留应用的强调色。",
         "en": "Write by the sea with a black cat. Sea Salt Blue pairs day and night scenery with your app accent."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.12/block-ocean-v1.0.12.tar.gz",
-      "sha256": "44ca33df36235f2ea0b555f58d28e65924f73b2f87630d3edcee2d0d6ca85e21",
+      "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.13/block-ocean-v1.0.13.tar.gz",
+      "sha256": "e3bea3d005951311866750a4baaab91f358a32937a02b5f5e856308995c5bb8c",
       "downloads": 17,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-13T19:00:43Z",
+      "updated_at": "2026-12-13T19:10:34Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -870,6 +870,22 @@
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-ocean.json",
       "changelog": [
+        {
+          "version": "1.0.13",
+          "tag": "v1.0.13",
+          "published_at": "2026-12-13T19:10:34Z",
+          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.13",
+          "zh": {
+            "other": [
+              "发版流程：发布包现已包含商店封面动图资源，商店页面中的封面动图可以正常显示。"
+            ]
+          },
+          "en": {
+            "other": [
+              "Release: Store cover assets now ship with the release package, so the animated cover displays correctly in the store listing."
+            ]
+          }
+        },
         {
           "version": "1.0.12",
           "tag": "v1.0.12",
@@ -933,22 +949,6 @@
           "en": {
             "new": [
               "App Store: The Ocean theme now includes a carousel of lighthouse and wave images."
-            ]
-          }
-        },
-        {
-          "version": "1.0.7",
-          "tag": "v1.0.7",
-          "published_at": "2026-12-12T14:04:51Z",
-          "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.7",
-          "zh": {
-            "fixes": [
-              "海洋设置：重启后切换海景和纯色样式时，会分别恢复各自上次使用的配色。"
-            ]
-          },
-          "en": {
-            "fixes": [
-              "Ocean Settings: Switching between the ocean and plain palettes now restores the last color scheme used for each after a restart."
             ]
           }
         }

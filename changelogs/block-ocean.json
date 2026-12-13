@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-ocean",
   "repo": "blockmd-plugins/block-ocean",
-  "updated_at": "2026-12-13T19:01:22Z",
-  "latest_version": "1.0.12",
+  "updated_at": "2026-12-13T19:10:48Z",
+  "latest_version": "1.0.13",
   "releases": [
+    {
+      "version": "1.0.13",
+      "tag": "v1.0.13",
+      "published_at": "2026-12-13T19:10:34Z",
+      "html_url": "https://github.com/blockmd-plugins/block-ocean/releases/tag/v1.0.13",
+      "zh": {
+        "other": [
+          "发版流程：发布包现已包含商店封面动图资源，商店页面中的封面动图可以正常显示。"
+        ]
+      },
+      "en": {
+        "other": [
+          "Release: Store cover assets now ship with the release package, so the animated cover displays correctly in the store listing."
+        ]
+      },
+      "body": "## English\n\n### Other\n\n- Release: Store cover assets now ship with the release package, so the animated cover displays correctly in the store listing.\n\n---\n\n## 中文\n\n### 其他\n\n- 发版流程：发布包现已包含商店封面动图资源，商店页面中的封面动图可以正常显示。"
+    },
     {
       "version": "1.0.12",
       "tag": "v1.0.12",
