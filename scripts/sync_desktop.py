@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import signal
 import subprocess
+import sys
 import threading
 import time
 import urllib.error
@@ -134,7 +135,7 @@ def upload(asset):
         return
     data = get(asset['browser_download_url'], size)
     if len(data) != size or sha256_hex(data) != digest:
-        raise ValueError(f'GitHub digest mismatch: {key}')
+        raise ValueError(f'Source digest mismatch: {key}')
     put(key, data, digest, asset['name'])
     print(f"Verified {asset['name']} ({size} bytes)", flush=True)
 
@@ -234,9 +235,24 @@ def sync(channel, filename, blob):
     print(f"Published {channel} {tag}: {len(full)} installers and {len(patches)} patches")
 
 
+def mirror_intro():
+    # Only this fixed inventory can use the private video prefix. Never accept a caller-supplied URL.
+    films = {
+        'zh': (9735783, 'd28b14f2db9016b3407e092d0d77cd85e970f57e752f36d1606128518baa0c42'),
+        'en': (9719528, 'e7c8394f2b7e59802beb9f35a0dcd8261bf7c1bd36d781c3009363c9e7e45bba'),
+    }
+    for lang, (size, digest) in films.items():
+        name = f'block-mindmap-v1-{lang}.mp4'
+        upload({'name': name, 'size': size, 'sha256': digest, 'cos_path': 'stable/intro/' + name,
+                'browser_download_url': 'https://block.cooool.top/assets/' + name})
+
+
 if __name__ == '__main__':
     for sig in (signal.SIGTERM, signal.SIGINT):
         signal.signal(sig, lambda *_: STOP.set())
+    if sys.argv[1:] == ['--intro']:
+        mirror_intro()
+        raise SystemExit(0)
     files = {f['name']: f['sha'] for f in github('contents/updates?ref=main')}
     failures = []
     # Don't let a stalled trans-Pacific connection hold up the other channel.
