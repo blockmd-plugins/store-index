@@ -1,6 +1,5 @@
 {
   "block-sync": "blockmd-plugins/block-sync",
-  "block-poop-everywhere": "blockmd-plugins/block-poop-everywhere",
   "block-image-host": "blockmd-plugins/block-image-host",
   "block-canvas-dots": "blockmd-plugins/block-canvas-dots",
   "block-tarot": "blockmd-plugins/block-tarot",
