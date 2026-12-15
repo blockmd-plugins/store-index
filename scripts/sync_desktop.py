@@ -160,6 +160,25 @@ def publish_locator(channel, entry):
     locator_file(channel).write_bytes(small + b'\n')
 
 
+def publish_feed(key, feed, slot, blob, pending=False):
+    feed.update(cos_slot=slot, cos_source=blob, cos_checked=int(time.time()), cos_signed=1)
+    if pending:
+        feed['cos_pending'] = True
+    else:
+        feed.pop('cos_pending', None)
+    data = json.dumps(feed, ensure_ascii=False, separators=(',', ':')).encode()
+    put(key, data, sha256_hex(data))
+
+
+def publish_marker(marker, feed, locator=None):
+    head = {k: feed[k] for k in ('latest_tag', 'cos_checked', 'cos_source')}
+    # Without a verified locator hash the next run must resume copying files.
+    if locator is not None:
+        head['locator_sha256'] = sha256_hex(locator)
+    data = json.dumps(head, separators=(',', ':')).encode()
+    put(marker, data, sha256_hex(data))
+
+
 def sync(channel, filename, blob):
     key = ROOT + f'updates/{filename}'
     # Commit this tiny signed marker last. Only fetch the full manifest on
@@ -204,7 +223,9 @@ def sync(channel, filename, blob):
     previous = current.get('releases', [{}])[0]
     def inventory(release):
         return [(a['name'], a['sha256']) for a in release.get('assets', []) + release.get('deltas', [])]
-    if tag != previous.get('tag') or inventory(entry) != inventory(previous):
+    changed = tag != previous.get('tag') or inventory(entry) != inventory(previous)
+    # Keep using the inactive slot across retries, even if a newer tag arrives.
+    if changed and not current.get('cos_pending'):
         slot = 'b' if slot == 'a' else 'a'
     for i, a in enumerate(full + patches):
         name = a['name']
@@ -215,6 +236,16 @@ def sync(channel, filename, blob):
                 or not 0 < a['size'] == ref['size'] <= 64 << 20
                 or a['browser_download_url'] != f'https://github.com/{REPO}/releases/download/{tag}/{name}'):
             raise ValueError(f'invalid asset {name}')
+        a.pop('cos_path', None)
+    # A slow or failed copy must not strand clients on a full-only release.
+    # The signed manifest already binds every download to its GitHub digest.
+    # Omit every slot until verified: clients use the edge/GitHub in the meantime.
+    if changed or current.get('cos_pending'):
+        publish_feed(key, feed, slot, blob, pending=True)
+        publish_marker(marker, feed)
+        print(f'Published verified {channel} {tag} metadata with {len(patches)} patches before caching', flush=True)
+    for i, a in enumerate(full + patches):
+        name = a['name']
         target = name if i < len(full) else f'delta-{i - len(full)}.bpatch'
         a['cos_path'] = f'{channel}/{slot}/{target}'
     # Bound memory and allow independent uploads to progress on slow links.
@@ -222,16 +253,12 @@ def sync(channel, filename, blob):
         list(pool.map(upload, full + patches))
     if STOP.is_set():
         raise InterruptedError('mirror sync stopping')
-    feed.update(cos_slot=slot, cos_source=blob, cos_checked=int(time.time()), cos_signed=1)
-    data = json.dumps(feed, ensure_ascii=False, separators=(',', ':')).encode()
-    put(key, data, sha256_hex(data))
+    publish_feed(key, feed, slot, blob)
     publish_locator(channel, entry)
     small = locator_file(channel).read_bytes()
     if channel == 'stable':
         put(ROOT + 'updates/latest.json', small, sha256_hex(small))
-    head = json.dumps({'latest_tag': tag, 'cos_checked': feed['cos_checked'], 'cos_source': blob,
-                       'locator_sha256': sha256_hex(small)}, separators=(',', ':')).encode()
-    put(marker, head, sha256_hex(head))
+    publish_marker(marker, feed, small)
     print(f"Published {channel} {tag}: {len(full)} installers and {len(patches)} patches")
 
 

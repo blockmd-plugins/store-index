@@ -92,8 +92,13 @@ def inventory(channel):
         if (not re.fullmatch(fr'{channel}/[ab]/{re.escape(target)}', asset['cos_path'])
                 or not re.fullmatch(r'block-[a-zA-Z0-9.-]+', asset['name'])
                 or not re.fullmatch('[0-9a-f]{64}', asset['sha256'])
-                or not 0 < asset['size'] <= (48 if i < 5 else 22) << 20):
+                or not 0 < asset['size'] <= 64 << 20):
             raise ValueError(f'Invalid or oversized object in {channel}')
+        # Larger verified assets still have their COS and edge routes. Keep
+        # the per-slot budget without blocking all other incremental updates.
+        if asset['size'] > (48 if i < 5 else 22) << 20:
+            print(f"Using COS/edge for {asset['name']} (outside OSS slot budget)", flush=True)
+            continue
         yield tag, asset
 
 
