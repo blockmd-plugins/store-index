@@ -3,9 +3,26 @@
   "schema_version": 1,
   "id": "block-solid-shell",
   "repo": "blockmd-plugins/block-solid-shell",
-  "updated_at": "2026-12-16T01:12:09Z",
-  "latest_version": "1.0.19",
+  "updated_at": "2026-12-16T10:39:00Z",
+  "latest_version": "1.0.21",
   "releases": [
+    {
+      "version": "1.0.21",
+      "tag": "v1.0.21",
+      "published_at": "2026-12-16T10:38:38Z",
+      "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.21",
+      "zh": {
+        "improvements": [
+          "主题：主题的中文名称已改为「留白」。"
+        ]
+      },
+      "en": {
+        "improvements": [
+          "Themes: The theme’s Chinese name now matches the plugin’s Chinese name."
+        ]
+      },
+      "body": "## English\n\n### Improvements\n\n- Themes: The theme’s Chinese name now matches the plugin’s Chinese name.\n\n---\n\n## 中文\n\n### 改进\n\n- 主题：主题的中文名称已改为「留白」。"
+    },
     {
       "version": "1.0.19",
       "tag": "v1.0.19",

@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-16T01:12:09Z",
+  "updated_at": "2026-12-16T10:39:00Z",
   "apps": [
     {
       "app": "blockmd",
@@ -676,22 +676,22 @@
       "app": "blockmd",
       "id": "block-solid-shell",
       "name": {
-        "zh": "素笺",
+        "zh": "留白",
         "en": "Vellum"
       },
-      "version": "1.0.19",
+      "version": "1.0.21",
       "author": "Block Community",
       "repo": "blockmd-plugins/block-solid-shell",
       "summary": {
         "zh": "柔和的分隔线和经典通栏布局，适合阅读与写作。",
         "en": "A classic full-width title bar and subtle dividers for reading and writing."
       },
-      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.19/block-solid-shell-v1.0.19.tar.gz",
-      "sha256": "25cd1aa174ab3bdc6013e1b120f3dfcc60afbe89aa08515aab3b0ec792aaa2ff",
+      "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.21/block-solid-shell-v1.0.21.tar.gz",
+      "sha256": "71e045bd85236bc5dbd3c1ff88ed82d36f82fe7f25402c92f993a8d8a6fc2a70",
       "downloads": 47,
       "stars": 0,
       "verified": true,
-      "updated_at": "2026-12-13T19:01:06Z",
+      "updated_at": "2026-12-16T10:38:38Z",
       "permissions": [
         "ui:appearance"
       ],
@@ -713,12 +713,28 @@
       "category": "appearance",
       "permission_reasons": {
         "ui:appearance": {
-          "zh": "应用素笺的经典布局和柔和分隔线。",
+          "zh": "应用留白的经典布局和柔和分隔线。",
           "en": "Apply Vellum’s classic layout and subtle dividers."
         }
       },
       "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/block-solid-shell.json",
       "changelog": [
+        {
+          "version": "1.0.21",
+          "tag": "v1.0.21",
+          "published_at": "2026-12-16T10:38:38Z",
+          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.21",
+          "zh": {
+            "improvements": [
+              "主题：主题的中文名称已改为「留白」。"
+            ]
+          },
+          "en": {
+            "improvements": [
+              "Themes: The theme’s Chinese name now matches the plugin’s Chinese name."
+            ]
+          }
+        },
         {
           "version": "1.0.19",
           "tag": "v1.0.19",
@@ -794,28 +810,6 @@
             ],
             "fixes": [
               "Appearance: The high-contrast color scheme has been replaced by the new translucent mode, which looks softer."
-            ]
-          }
-        },
-        {
-          "version": "1.0.15",
-          "tag": "v1.0.15",
-          "published_at": "2026-12-12T20:40:10Z",
-          "html_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/tag/v1.0.15",
-          "zh": {
-            "improvements": [
-              "外观设置：主题选项会跟随当前的浅色或深色模式，显示对应的配色。"
-            ],
-            "fixes": [
-              "主题：切换配色时，所选配色会同步保存在插件中。"
-            ]
-          },
-          "en": {
-            "improvements": [
-              "Appearance: Theme options now follow the current light or dark mode palette."
-            ],
-            "fixes": [
-              "Themes: Switching palettes now saves your choice to the plugin."
             ]
           }
         }
