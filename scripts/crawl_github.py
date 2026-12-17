@@ -824,7 +824,9 @@ def build_index(search_items, prev_dl, blocklist, id_to_repo, repo_to_id, fetch_
                 "summary": m["summary"],
                 "download_url": dl_url,
                 "sha256": sha_hex,
-                "downloads": prev_dl.get(pid, 0),
+                # Total downloads only ever grow: historical baseline plus in-app
+                # installs, or GitHub's cumulative release asset count if larger.
+                "downloads": max(prev_dl.get(pid, 0), int(gh_downloads or 0)),
                 "stars": int(repo.get("stargazers_count") or 0),
                 "verified": is_verified,
                 "updated_at": updated,
@@ -911,6 +913,8 @@ def fetch_github_repo(repo, now_iso, release_tag=None):
             break
         fetched_any = True
         for r in rels:
+            for ast in r.get("assets", []):
+                gh_downloads += int(ast.get("download_count") or 0)
             if not r.get("draft") and not r.get("prerelease"):
                 if latest is None:
                     latest = r
@@ -1030,8 +1034,8 @@ def stamp_publication_dates(index, previous, now_iso):
 def main():
     blocklist = load_set("blocklist.json")
     id_to_repo, repo_to_id = load_verified_map("verified.json")
-    # Freeze the legacy asset counts once. Never add cumulative totals to a
-    # previous crawl or count CDN fetches, retries and release updates.
+    # Counts are cumulative and never decrease: legacy baseline + in-app
+    # installs, raised to GitHub's all-time release asset downloads.
     with open("download-baseline.json", encoding="utf-8") as f:
         baseline = json.load(f)
     prev_dl = dict(baseline)
