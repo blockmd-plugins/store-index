@@ -2,7 +2,7 @@
   "app": "blockmd",
   "schema_version": 1,
   "topic": "blockmd-plugin",
-  "updated_at": "2026-12-31T10:55:36Z",
+  "updated_at": "2026-12-31T18:46:12Z",
   "apps": [
     {
       "app": "blockmd",
@@ -107,7 +107,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-canvas-dots/releases/download/v1.2.53/block-canvas-dots-v1.2.53.tar.gz",
       "sha256": "737a46ecd4da91d7e3954115eb023d673d958c2f184a2c68bb7409fae525d947",
-      "downloads": 433,
+      "downloads": 435,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:21Z",
@@ -249,7 +249,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-tarot/releases/download/v1.0.48/block-tarot-v1.0.48.tar.gz",
       "sha256": "203668ef016c4390833142c31df1657fd07843cbc7ee309afea22b0a8eab9aae",
-      "downloads": 403,
+      "downloads": 405,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:32:34Z",
@@ -406,7 +406,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-file-icons/releases/download/v1.0.23/block-file-icons-v1.0.23.tar.gz",
       "sha256": "1979a7f42d6a3dfc0c4dae273a104ba3cdb6b0ed6f9da951532be2179a711625",
-      "downloads": 321,
+      "downloads": 323,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:52Z",
@@ -545,7 +545,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-warm-paper/releases/download/v1.0.19/block-warm-paper-v1.0.19.tar.gz",
       "sha256": "5c4ccf0256c687094e048053160dd4173dd9285096bf6aa222a7c0088308219d",
-      "downloads": 270,
+      "downloads": 272,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T20:40:14Z",
@@ -688,7 +688,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-solid-shell/releases/download/v1.0.21/block-solid-shell-v1.0.21.tar.gz",
       "sha256": "71e045bd85236bc5dbd3c1ff88ed82d36f82fe7f25402c92f993a8d8a6fc2a70",
-      "downloads": 234,
+      "downloads": 236,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-16T10:38:38Z",
@@ -832,7 +832,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-ocean/releases/download/v1.0.13/block-ocean-v1.0.13.tar.gz",
       "sha256": "e3bea3d005951311866750a4baaab91f358a32937a02b5f5e856308995c5bb8c",
-      "downloads": 207,
+      "downloads": 210,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-13T19:10:34Z",
@@ -965,7 +965,7 @@
       },
       "download_url": "https://github.com/itjun/block-tag-manager/releases/download/v1.0.0/block-tag-manager-v1.0.0.tar.gz",
       "sha256": "3059be13006b6cf2f4ba5f94f4ed5801772f9676bf5d3ba9c4a87278d0f8bb0e",
-      "downloads": 260,
+      "downloads": 262,
       "stars": 0,
       "verified": false,
       "updated_at": "2026-11-28T11:40:09Z",
@@ -1414,7 +1414,7 @@
       },
       "download_url": "https://github.com/blockmd-plugins/block-copy-path/releases/download/v1.0.26/block-copy-path-v1.0.26.tar.gz",
       "sha256": "e8bb90334a3c51cda4fafd5f9ab44e3941833a916bf62a223d3d5f62890aecdf",
-      "downloads": 355,
+      "downloads": 356,
       "stars": 0,
       "verified": true,
       "updated_at": "2026-12-12T11:29:25Z",
@@ -1552,6 +1552,113 @@
         }
       ],
       "published_at": "2026-11-23T18:13:41Z"
+    },
+    {
+      "app": "blockmd",
+      "id": "web-block-lite",
+      "name": {
+        "zh": "Web Block Lite",
+        "en": "Web Block Lite"
+      },
+      "version": "1.0.1",
+      "author": "Zack-Cuitianze",
+      "repo": "Zack-Cuitianze/block-web-block-lite",
+      "summary": {
+        "zh": "用书签侧栏管理 HTTPS 链接，一键插入笔记并交给 Block 原生展开。",
+        "en": "Manage HTTPS bookmarks in the sidebar, insert them into notes, and let Block embed the page."
+      },
+      "download_url": "https://github.com/Zack-Cuitianze/block-web-block-lite/releases/download/v1.0.1/web-block-lite-1.0.1.tar.gz",
+      "sha256": "6e99af324d194836d81a529715354320fd081d95bbafc95dbd15f675d8ecac1a",
+      "downloads": 5,
+      "stars": 0,
+      "verified": false,
+      "updated_at": "2026-12-31T15:13:12Z",
+      "permissions": [
+        "editor:write",
+        "system:open"
+      ],
+      "surfaces": [
+        "settings_page"
+      ],
+      "icon": {
+        "view_box": "0 0 24 24",
+        "stroke_paths": [
+          "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18Z",
+          "M3 12h18",
+          "M12 3c3.5 3.2 3.5 14.8 0 18M12 3c-3.5 3.2-3.5 14.8 0 18"
+        ]
+      },
+      "category": "tools",
+      "permission_reasons": {
+        "editor:write": {
+          "zh": "把选中的书签或新网址插入当前笔记。",
+          "en": "Insert the selected bookmark or a new link into the current note."
+        },
+        "system:open": {
+          "zh": "在你点击浏览器按钮时，用系统默认浏览器打开网页。",
+          "en": "Open a page in the default browser when you choose the browser action."
+        }
+      },
+      "changelog_url": "https://raw.githubusercontent.com/blockmd-plugins/store-index/main/changelogs/web-block-lite.json",
+      "changelog": [
+        {
+          "version": "1.0.1",
+          "tag": "v1.0.1",
+          "published_at": "2026-12-31T15:13:12Z",
+          "html_url": "https://github.com/Zack-Cuitianze/block-web-block-lite/releases/tag/v1.0.1",
+          "zh": {
+            "fixes": [
+              "修复添加或删除书签后，右侧书签栏可能仍显示旧数量、旧列表，必须重启 Block 才更新的问题。",
+              "书签增删改现在由当前面板操作直接返回最新页面，不再依赖跨界面异步刷新。列表、计数和操作提示会立即更新。",
+              "将 Markdown 斜杠菜单的“网页预览链接”统一为打开右侧书签侧栏，移除不再需要的独立快捷对话框。",
+              "保留已有书签数据；更新插件不会清空已保存的网址。",
+              "Fixed the right bookmark sidebar showing a stale count and list after adding or removing a page, which previously required restarting Block.",
+              "Bookmark mutations now return the updated page directly from the active panel action. They no longer rely on asynchronous cross-surface refresh, so the list, count, and action feedback update immediately.",
+              "The Markdown slash command \"Web Preview Link\" now consistently opens the right bookmark sidebar; the separate quick-add dialog was removed.",
+              "Existing bookmark data is preserved across the update.",
+              "Still requests only `editor:write` and `system:open`; no network permission is requested.",
+              "Documentation now explains the bare-domain cross-site redirect case for sites such as Desmos and recommends saving `https://www.desmos.com/calculator` directly.",
+              "Verified with the official strict plugin checker, Node unit tests, and live sidebar refresh checks in official `v1.0.1760`."
+            ],
+            "other": [
+              "仍只申请 `editor:write` 和 `system:open` 两项权限，不申请联网权限。",
+              "文档补充了 Desmos 等裸域名跨站重定向的处理方式，建议直接保存 `https://www.desmos.com/calculator`。",
+              "已通过官方插件严格校验与 Node 单元测试，并在官方 `v1.0.1760` 中验证侧栏操作后的即时更新。"
+            ]
+          }
+        },
+        {
+          "version": "1.0.0",
+          "tag": "v1.0.0",
+          "published_at": "2026-12-31T14:53:37Z",
+          "html_url": "https://github.com/Zack-Cuitianze/block-web-block-lite/releases/tag/v1.0.0",
+          "zh": {
+            "new": [
+              "First release of Web Block Lite, adding a bookmark panel and quick insertion for official Block inline HTTPS pages.",
+              "Open the bookmark panel from the titlebar globe button or the Open Web Block Lite command; save up to 50 bookmarks.",
+              "The command palette and Markdown slash menu open an Insert Web Page Link dialog with an optional display name and save toggle.",
+              "Bookmarks support insert, insert and save, save only, and a default-browser fallback for pages that cannot be embedded.",
+              "Chinese and English interfaces follow the Block language setting.",
+              "Requests only `editor:write` and `system:open`; no network permission is requested.",
+              "Links are written as ordinary Markdown in their own paragraph and remain usable if the plugin is disabled.",
+              "Validation and clear errors cover non-HTTPS URLs, credentials, control characters, oversized input, and changing note selections.",
+              "Verified in an isolated official `v1.0.1760` preview: slash command, quick insert, bookmark saving, and panel Insert & Save all work, and the host exposes the inserted link with its Link / Expand web actions."
+            ],
+            "other": [
+              "首个 Web Block Lite 版本，为官方 Block 的正文内嵌 HTTPS 网页提供书签面板与快捷插入。",
+              "顶栏地球按钮和“打开 Web Block Lite”命令可以打开书签面板，最多保存 50 个书签。",
+              "命令面板和 Markdown 斜杠菜单提供“插入网页链接”对话框，支持可选名称和“同时收藏”开关。",
+              "书签支持插入、插入并收藏、仅收藏，以及无法内嵌时在系统默认浏览器打开。",
+              "跟随 Block 语言设置提供中文和英文界面。",
+              "只申请 `editor:write` 和 `system:open` 两项权限，不申请联网权限。",
+              "链接会写成独立段落的普通 Markdown；插件停用后链接仍然有效。",
+              "对非 HTTPS、带凭据、含控制字符、超长网址和正在变化的笔记选区提供校验与错误提示。",
+              "已在官方 `v1.0.1760` 隔离预览中验证斜杠命令、快捷插入、书签保存和面板“插入并收藏”；插入的链接由官方宿主显示“Link / Expand”网页入口。"
+            ]
+          }
+        }
+      ],
+      "published_at": "2026-12-31T18:46:12Z"
     }
   ],
   "first_published": {
@@ -1578,7 +1685,8 @@
     "itjun/block-tag-manager:block-tag-manager": "2026-11-28T11:45:17Z",
     "blockmd-plugins/block-warm-paper:block-warm-paper": "2026-12-01T15:36:01Z",
     "blockmd-plugins/block-solid-shell:block-solid-shell": "2026-12-02T10:32:21Z",
-    "blockmd-plugins/block-ocean:block-ocean": "2026-12-12T11:24:58Z"
+    "blockmd-plugins/block-ocean:block-ocean": "2026-12-12T11:24:58Z",
+    "zack-cuitianze/block-web-block-lite:web-block-lite": "2026-12-31T18:46:12Z"
   },
   "bundled_downloads": {
     "block-collab": 0
